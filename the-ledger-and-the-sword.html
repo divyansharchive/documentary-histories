@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>The Ledger and the Sword — British rule in India, 1757–1947</title>
+<meta name="description" content="A free reading edition of The Ledger and the Sword: British rule in India, 1757–1947, in nine parts, from the Company’s own papers.">
+<style>
+:root{
+  --paper:#f6f2e8; --paper-2:#fbf8f1; --ink:#16140f; --ink-2:#4a463c; --ink-3:#7d7666;
+  --rule:#ddd5c2; --rule-2:#c9bfa8; --accent:#7c1d1d; --accent-2:#a63a2a; --gold:#8a6a2f;
+  --measure:40rem; --nav-w:19rem;
+  --serif:"Hoefler Text","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+[data-theme="dark"]{
+  --paper:#14130f; --paper-2:#1a1915; --ink:#ece6d8; --ink-2:#b8b0a0; --ink-3:#8a8375;
+  --rule:#2e2b23; --rule-2:#413c31; --accent:#d4886f; --accent-2:#c26a52; --gold:#c8a460;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.66;
+  font-kerning:normal;text-rendering:optimizeLegibility;font-feature-settings:"liga" 1,"onum" 1}
+@media (max-width:560px){body{font-size:17.5px}}
+::selection{background:var(--accent);color:var(--paper-2)}
+a{color:inherit}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;z-index:99;background:var(--paper-2);padding:.6rem 1rem;border:1px solid var(--rule-2)}
+
+/* progress + topbar */
+.progress{position:fixed;inset:0 0 auto 0;height:2px;background:transparent;z-index:60}
+.progress span{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+.topbar{position:fixed;top:0;left:0;right:0;height:3.25rem;display:flex;align-items:center;gap:.75rem;
+  padding:0 .9rem;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--rule);z-index:50;font-family:var(--sans)}
+.tb-btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;height:2.1rem;padding:0 .55rem;
+  border:1px solid transparent;border-radius:.3rem;background:none;color:var(--ink-2);cursor:pointer;font:inherit;font-size:.78rem;letter-spacing:.04em}
+.tb-btn:hover{background:var(--paper-2);border-color:var(--rule);color:var(--ink)}
+.tb-btn svg{width:1.05rem;height:1.05rem;stroke:currentColor;fill:none;stroke-width:1.5}
+.tb-mid{flex:1;min-width:0;display:flex;align-items:baseline;gap:.6rem;overflow:hidden}
+.tb-label{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
+.tb-now{font-size:.82rem;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-now:before{content:"·";margin-right:.6rem;color:var(--rule-2)}
+.pct{font-size:.72rem;color:var(--ink-3);font-variant-numeric:tabular-nums;min-width:2.4rem;text-align:right}
+
+/* shell */
+.shell{display:flex;align-items:flex-start}
+.sidebar{position:fixed;top:3.25rem;bottom:0;left:0;width:var(--nav-w);overflow-y:auto;overscroll-behavior:contain;
+  padding:1.5rem 1.1rem 3rem;border-right:1px solid var(--rule);background:var(--paper);z-index:45;font-family:var(--sans)}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:var(--rule-2);border-radius:4px}
+.nv-top{display:block;padding:.32rem .5rem;font-size:.8rem;letter-spacing:.05em;color:var(--ink-2);text-decoration:none;border-radius:.25rem}
+.nv-top:hover{background:var(--paper-2);color:var(--ink)}
+.nv-part{margin-top:.15rem}
+.nv-h{display:flex;gap:.55rem;align-items:baseline;padding:.42rem .5rem;text-decoration:none;border-radius:.25rem;color:var(--ink-2)}
+.nv-h:hover{background:var(--paper-2);color:var(--ink)}
+.nv-h .rn{font-size:.68rem;letter-spacing:.06em;color:var(--ink-3);min-width:1.9rem;font-variant-numeric:tabular-nums}
+.nv-t{font-size:.85rem;line-height:1.3}
+.nv-part ul{list-style:none;margin:.1rem 0 .5rem 2.45rem;padding:0;border-left:1px solid var(--rule);display:none}
+.nv-part ul a{display:block;padding:.18rem 0 .18rem .7rem;font-size:.75rem;line-height:1.35;color:var(--ink-3);text-decoration:none;border-left:2px solid transparent;margin-left:-1px}
+.nv-part ul a:hover{color:var(--ink)}
+.nv-part.open ul{display:block}
+.nv-part.open .nv-h{color:var(--ink)}
+.nv-part.active .nv-h{background:var(--paper-2);color:var(--ink);font-weight:600}
+.nv-part.active .nv-h .rn{color:var(--accent)}
+.nv-part ul a.active{color:var(--accent);border-left-color:var(--accent);font-weight:600}
+.scrim{position:fixed;inset:3.25rem 0 0 0;background:rgba(20,18,14,.4);opacity:0;pointer-events:none;transition:opacity .2s;z-index:44}
+
+main{margin-left:var(--nav-w);flex:1;min-width:0;padding:3.25rem 0 0}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.6rem}
+@media (max-width:900px){
+  main{margin-left:0}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;box-shadow:0 0 40px rgba(0,0,0,.2);width:min(20rem,86vw)}
+  body.nav-open .sidebar{transform:none}
+  body.nav-open .scrim{opacity:1;pointer-events:auto}
+  .tb-label{display:none}
+}
+
+/* hero */
+.hero{position:relative;padding:5.5rem 0 4rem;border-bottom:1px solid var(--rule);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:
+  radial-gradient(120% 80% at 85% -10%,color-mix(in srgb,var(--gold) 14%,transparent),transparent 60%),
+  radial-gradient(90% 60% at 0% 100%,color-mix(in srgb,var(--accent) 8%,transparent),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 1.4rem}
+h1{font-size:clamp(2.6rem,6.6vw,4.4rem);line-height:1.02;letter-spacing:-.015em;margin:0 0 1.1rem;font-weight:600}
+h1 em{font-style:italic;color:var(--accent)}
+.hero-sub{font-size:clamp(1.05rem,2.2vw,1.32rem);line-height:1.45;color:var(--ink-2);margin:0 0 1.8rem;max-width:32rem;font-style:italic}
+.hero-names{font-family:var(--sans);font-size:.76rem;letter-spacing:.09em;color:var(--ink-3);line-height:2;margin:0 0 2rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font-family:var(--sans);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 2.2rem}
+.hero-meta b{color:var(--ink-2);font-weight:600}
+.cta{display:inline-flex;align-items:center;gap:.6rem;background:var(--ink);color:var(--paper-2);text-decoration:none;
+  font-family:var(--sans);font-size:.86rem;letter-spacing:.06em;padding:.85rem 1.5rem;border-radius:.25rem;transition:transform .15s,background .15s}
+.cta:hover{background:var(--accent);transform:translateY(-1px)}
+.cta.ghost{background:none;color:var(--ink-2);border:1px solid var(--rule-2);margin-left:.6rem}
+.cta.ghost:hover{background:var(--paper-2);color:var(--ink);transform:none}
+
+/* contents cards */
+.contents{padding:3.5rem 0 1rem}
+.contents h2{font-family:var(--sans);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);margin:0 0 1.4rem;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+@media (max-width:820px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.cards{grid-template-columns:1fr}}
+.card{display:block;text-decoration:none;padding:1rem 1.05rem 1.1rem;border:1px solid var(--rule);border-radius:.3rem;background:var(--paper-2);transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card-rn{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.16em;color:var(--accent);margin-bottom:.45rem}
+.card-t{display:block;font-size:1.02rem;line-height:1.25;margin-bottom:.35rem}
+.card-d{display:block;font-size:.76rem;line-height:1.45;color:var(--ink-3);font-family:var(--sans)}
+
+/* article body */
+article.part, .preface-sec{padding:3.2rem 0 0}
+.part-head{position:relative;margin:0 0 2.6rem;padding:2.6rem 0 1.6rem;border-top:3px double var(--rule-2);border-bottom:1px solid var(--rule)}
+.part-num{position:absolute;right:-.4rem;top:.4rem;font-size:clamp(5rem,14vw,9rem);line-height:1;color:var(--rule);font-weight:600;letter-spacing:-.03em;pointer-events:none;user-select:none}
+.part-label{position:relative;font-family:var(--sans);font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin:0 0 .7rem}
+.part-head h2{position:relative;font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.08;letter-spacing:-.012em;margin:0 0 1rem;max-width:24ch}
+.standfirst{position:relative;font-size:1.12rem;line-height:1.5;color:var(--ink-2);margin:0 0 1.2rem;max-width:34rem}
+.sources{position:relative;font-family:var(--sans);font-size:.74rem;line-height:1.6;color:var(--ink-3);margin:0;max-width:36rem}
+.sources em{font-style:italic}
+.sec{margin:0 0 2.4rem}
+.sec h3{font-family:var(--sans);font-size:1.02rem;line-height:1.35;letter-spacing:.01em;font-weight:600;color:var(--ink);
+  margin:2.8rem 0 1rem;padding-top:1.1rem;border-top:1px solid var(--rule);scroll-margin-top:4.5rem}
+p{margin:0 0 1.15rem;hyphens:auto;hyphenate-limit-chars:7 3 3}
+p+p{text-indent:0}
+blockquote{margin:1.6rem 0 1.8rem;padding:.15rem 0 .15rem 1.25rem;border-left:2px solid var(--accent-2);color:var(--ink)}
+blockquote p{font-style:italic;font-size:1.02rem;line-height:1.58;margin:0 0 .55rem}
+blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-size:.76rem;line-height:1.5;color:var(--ink-3)}
+blockquote cite:before{content:"— ";}
+
+/* tables */
+.tbl{margin:2rem 0 2.2rem}
+@media (min-width:1120px){
+  .tbl{width:calc(100% + 11rem);margin-left:-5.5rem}
+  .tbl figcaption,.tbl .tbl-scroll{margin-left:0}
+}
+.tbl figcaption{font-family:var(--sans);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:.7rem;line-height:1.4}
+.tbl-scroll{overflow-x:auto;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--paper-2)}
+table{border-collapse:collapse;width:100%;font-family:var(--sans);font-size:.78rem;line-height:1.45;min-width:34rem}
+th{text-align:left;font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);
+  padding:.7rem .8rem;border-bottom:1px solid var(--rule-2);vertical-align:bottom}
+td{padding:.62rem .8rem;border-bottom:1px solid var(--rule);vertical-align:top;color:var(--ink-2)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:color-mix(in srgb,var(--gold) 7%,transparent)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.nowrap{white-space:nowrap}
+th.num{text-align:right}
+
+/* part nav */
+.partnav{display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;padding:1.4rem 0 0;border-top:1px solid var(--rule)}
+.pn{display:flex;flex-direction:column;gap:.2rem;text-decoration:none;font-family:var(--sans);font-size:.82rem;color:var(--ink);padding:.5rem 0;max-width:45%}
+.pn span{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.pn:hover span{color:var(--accent)}
+.pn.next{text-align:right;margin-left:auto}
+
+/* colophon */
+.colophon{margin-top:5rem;padding:3rem 0 4rem;border-top:3px double var(--rule-2)}
+.colophon h2{font-family:var(--sans);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);margin:0 0 1rem;font-weight:600}
+.colophon p{font-size:.92rem;color:var(--ink-2);max-width:36rem}
+.colophon .stamp{font-family:var(--mono);font-size:.7rem;color:var(--ink-3);margin-top:2rem;letter-spacing:.04em}
+
+/* to top */
+.totop{position:fixed;right:1.1rem;bottom:1.1rem;width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--rule-2);
+  background:var(--paper-2);color:var(--ink-2);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.totop.show{opacity:1;pointer-events:auto}
+.totop svg{width:1rem;height:1rem;stroke:currentColor;fill:none;stroke-width:1.6}
+
+@media (max-width:640px){
+  .tbl-scroll{position:relative;box-shadow:inset -18px 0 18px -18px rgba(0,0,0,.35)}
+  .tbl figcaption:after{content:" · swipe the table for all columns";color:var(--ink-3);text-transform:none;letter-spacing:0}
+}
+@media print{
+  .topbar,.sidebar,.progress,.totop,.partnav,.scrim{display:none!important}
+  main{margin:0;padding:0}
+  body{font-size:11pt;background:#fff;color:#000}
+  .part-head{page-break-before:always}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<div class="progress"><span id="bar"></span></div>
+
+<header class="topbar">
+  <button class="tb-btn" id="navToggle" aria-label="Open contents">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <div class="tb-mid">
+    <span class="tb-label">The Ledger and the Sword</span>
+    <span class="tb-now" id="tbNow">Contents</span>
+  </div>
+  <span class="pct" id="pct">0%</span>
+  <button class="tb-btn" id="themeBtn" aria-label="Toggle dark mode">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+  </button>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Contents">
+    <nav><a class="nv-top" href="#cover">Cover</a>
+<a class="nv-top" href="#preface">Preface</a>
+<div class="nv-part"><a class="nv-h" href="#part-1" data-part="part-1"><span class="rn">I</span><span class="nv-t">The Company as a State</span></a><ul><li><a href="#s-1-1">1. What kind of record this is</a></li><li><a href="#s-1-2">2. Plassey, Buxar, and the grant of the Diwani</a></li><li><a href="#s-1-3">3. The first famine, and the revenue that rose through it</a></li><li><a href="#s-1-4">4. The Doctrine of Lapse, in the author’s words</a></li><li><a href="#s-1-5">5. Awadh, 1856: the treaty used to destroy the ally</a></li><li><a href="#s-1-6">6. What the record amounts to</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-2" data-part="part-2"><span class="rn">II</span><span class="nv-t">Revenue, and the Drain</span></a><ul><li><a href="#s-2-1">1. The Permanent Settlement, 1793</a></li><li><a href="#s-2-2">2. The sunset law</a></li><li><a href="#s-2-3">3. Ryotwari, and the rival doctrine</a></li><li><a href="#s-2-4">4. The monopolies</a></li><li><a href="#s-2-5">5. The weavers</a></li><li><a href="#s-2-6">6. The drain</a></li><li><a href="#s-2-7">7. The modern argument</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-3" data-part="part-3"><span class="rn">III</span><span class="nv-t">Famine</span></a><ul><li><a href="#s-3-1">1. The doctrine, and why it has to be stated first</a></li><li><a href="#s-3-2">2. Bengal, 1770: the revenue that rose</a></li><li><a href="#s-3-3">3. Orissa, 1866</a></li><li><a href="#s-3-4">4. 1876-78: the Temple wage</a></li><li><a href="#s-3-5">5. The codes, and what they codified</a></li><li><a href="#s-3-6">6. Bengal, 1943</a></li><li><a href="#s-3-7">7. The toll, and who disputes it</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-4" data-part="part-4"><span class="rn">IV</span><span class="nv-t">Killing</span></a><ul><li><a href="#s-4-1">1. What this part can and cannot establish</a></li><li><a href="#s-4-2">2. Blowing from guns</a></li><li><a href="#s-4-3">3. The executions at Benares and Allahabad</a></li><li><a href="#s-4-4">4. Delhi, September 1857</a></li><li><a href="#s-4-5">5. Jallianwala Bagh, 13 April 1919</a></li><li><a href="#s-4-6">6. The numbers, and the gap between them</a></li><li><a href="#s-4-7">7. The crawling order, and Gujranwala</a></li><li><a href="#s-4-8">8. What the record does not contain</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-5" data-part="part-5"><span class="rn">V</span><span class="nv-t">The Schools</span></a><ul><li><a href="#s-5-1">1. The question, and why the surveys were made</a></li><li><a href="#s-5-2">2. What the Madras returns found</a></li><li><a href="#s-5-3">3. Adam’s Bengal and Bihar</a></li><li><a href="#s-5-4">4. Leitner’s Punjab</a></li><li><a href="#s-5-5">5. The Hunter Commission, and what it discovered</a></li><li><a href="#s-5-6">6. Macaulay, and the fiscal switch</a></li><li><a href="#s-5-7">7. What the revisionists say, and what their critics say</a></li><li><a href="#s-5-8">8. A correction, and a caution</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-6" data-part="part-6"><span class="rn">VI</span><span class="nv-t">Caste, and What the Surveys Recorded</span></a><ul><li><a href="#s-6-1">1. The question this part is trying to answer</a></li><li><a href="#s-6-2">2. Adam’s South Behar list, 1838</a></li><li><a href="#s-6-3">3. The Madras returns, 1822-25</a></li><li><a href="#s-6-4">4. What the numbers do and do not show</a></li><li><a href="#s-6-5">5. The census, and the invention of a ranking</a></li><li><a href="#s-6-6">6. The two instruments: criminal tribes and martial races</a></li><li><a href="#s-6-7">7. The political payoff: separate electorates</a></li><li><a href="#s-6-8">8. What the record amounts to</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-7" data-part="part-7"><span class="rn">VII</span><span class="nv-t">Religion, and What Was Done to Hindus as Hindus</span></a><ul><li><a href="#s-7-1">1. One sentence, two promises</a></li><li><a href="#s-7-2">2. The missionaries on Hinduism</a></li><li><a href="#s-7-3">3. Sati: the formula and its exception</a></li><li><a href="#s-7-4">4. Widow remarriage, 1856</a></li><li><a href="#s-7-5">5. The temple money</a></li><li><a href="#s-7-6">6. The state also protected worship</a></li><li><a href="#s-7-7">7. The cartridge</a></li><li><a href="#s-7-8">8. The conversion that did not happen</a></li><li><a href="#s-7-9">9. Who reformed Hinduism?</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-8" data-part="part-8"><span class="rn">VIII</span><span class="nv-t">Labour</span></a><ul><li><a href="#s-8-1">1. What indenture was</a></li><li><a href="#s-8-2">2. The Hill Coolies, 1838</a></li><li><a href="#s-8-3">3. The abolitionist case</a></li><li><a href="#s-8-4">4. The penal contract</a></li><li><a href="#s-8-5">5. The voyage</a></li><li><a href="#s-8-6">6. 1917</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-9" data-part="part-9"><span class="rn">IX</span><span class="nv-t">The Indian Answer</span></a><ul><li><a href="#s-9-1">1. Naoroji, and the arithmetic of the indictment</a></li><li><a href="#s-9-2">2. Dutt’s verdict</a></li><li><a href="#s-9-3">3. Gandhi: not the English, but the civilisation</a></li><li><a href="#s-9-4">4. Nehru’s concession</a></li><li><a href="#s-9-5">5. Ambedkar’s denial</a></li><li><a href="#s-9-6">6. The Indian historians, by position</a></li><li><a href="#s-9-7">7. The quarrel today</a></li><li><a href="#s-9-8">8. What the record amounts to</a></li><li><a href="#s-9-9">9. A note on the text</a></li></ul></div></nav>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main id="main">
+    <section class="hero" id="cover">
+      <div class="wrap">
+        <p class="eyebrow">A companion volume</p>
+        <h1>The Ledger<br>and the <em>Sword</em></h1>
+        <p class="hero-sub">British rule in India, 1757–1947, in nine parts, from the Company’s own papers.</p>
+        <p class="hero-names">Clive · Burke · Cornwallis · Munro · Bentinck · Dalhousie · Macaulay · Adam · Leitner · Dyer · Naoroji · Dutt · Gandhi · Nehru · Ambedkar</p>
+        <p class="hero-meta"><span><b>Nine</b> parts</span><span><b>67</b> pages</span><span><b>Free</b> to read</span><span>No account needed</span></p>
+        <a class="cta" href="#preface">Start reading
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="cta ghost" href="#contents">Contents</a>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="contents" id="contents">
+        <h2>The nine parts</h2>
+        <div class="cards"><a class="card" href="#part-1"><span class="card-rn">I</span><span class="card-t">The Company as a State</span><span class="card-d">From Plassey to the annexation of Awadh — 1757-1856</span></a>
+<a class="card" href="#part-2"><span class="card-rn">II</span><span class="card-t">Revenue, and the Drain</span><span class="card-d">The land, the monopolies, the weavers, and the arithmetic of what left the country — 1793-1901</span></a>
+<a class="card" href="#part-3"><span class="card-rn">III</span><span class="card-t">Famine</span><span class="card-d">Seven famines and the doctrine that governed them — 1770-1943</span></a>
+<a class="card" href="#part-4"><span class="card-rn">IV</span><span class="card-t">Killing</span><span class="card-d">Reprisal in 1857-58, and the Punjab in 1919</span></a>
+<a class="card" href="#part-5"><span class="card-rn">V</span><span class="card-t">The Schools</span><span class="card-d">What was there before 1835, and what replaced it</span></a>
+<a class="card" href="#part-6"><span class="card-rn">VI</span><span class="card-t">Caste, and What the Surveys Recorded</span><span class="card-d">The numbers in the collectors’ returns, the census, and the political use of classification</span></a>
+<a class="card" href="#part-7"><span class="card-rn">VII</span><span class="card-t">Religion, and What Was Done to Hindus as Hindus</span><span class="card-d">The pious clause, the missionaries, sati, the temple money, and the conversion that did not happen — 1813-1947</span></a>
+<a class="card" href="#part-8"><span class="card-rn">VIII</span><span class="card-t">Labour</span><span class="card-d">Indenture, the penal contract, and the voyage — 1834-1917</span></a>
+<a class="card" href="#part-9"><span class="card-rn">IX</span><span class="card-t">The Indian Answer</span><span class="card-d">What the critics said, and what the historians still argue — 1867-2022</span></a></div>
+      </section>
+
+      <section class="preface-sec" id="preface" data-spy>
+        <header class="part-head">
+          <p class="part-label">Preface</p>
+          <h2>How this book was made</h2>
+        </header>
+        <p>This is a book about what British rule did in India, made the same way as its companion volume on the Mughal court: by printing what the state wrote about itself, at the time, and letting the reader hear it. It has nine parts, arranged by subject rather than by date, and each part carries the documents that settle it — the clause of a treaty, the paragraph of a commission’s report, the minute in which an officer proposed the thing that was later denied.</p>
+<p>Two rules govern the whole. The first is that the state’s own paperwork is the best evidence against it: a revenue officer counting collections has no reason to invent the number, and the Court of Directors had no reason to call its own grain monopoly “artificial” unless it was. The second is that a number is only as good as its basis, so every figure here carries the document it came from, and where historians disagree both figures are printed with the name of whoever computed them.</p>
+<p>Four cautions apply throughout, and they are stated here rather than buried. Several passages are quoted at second hand, from a modern work that prints them, because the underlying document could not be read; each is marked. The death tolls are the officials’ own estimates, not counts, and the reports say so. Three statements in wide circulation are corrected in the text: the “bones of the cotton weavers” is the Governor-General’s sentence and not Gandhi’s, the Act of 1837 substituted the vernacular and not English for Persian, and the most quoted caste figures from the Madras surveys could not be checked against the collector’s report as printed. And where the historians are still arguing — about the size of the drain, about deindustrialisation, about how much colonial classification created the caste it recorded — the argument is printed rather than resolved.</p>
+<p>A word on what this book is not. It is not a defence of the Raj and it is not an indictment of it. It is a record of what can be documented, arranged so that the documentation can be checked. Where the evidence supports a hard conclusion, the conclusion is stated plainly; where it does not, the book says so, including in the places where saying so is inconvenient to the argument on either side.</p>
+      </section>
+    </div>
+
+    <div class="wrap">
+<article class="part" id="part-1" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">I</div>
+  <p class="part-label">Part I</p>
+  <h2>The Company as a State</h2>
+  <p class="standfirst"><em>From Plassey to the annexation of Awadh — 1757-1856</em></p>
+  <p class="sources"><em>Sources: the Company’s own despatches and minutes, the treaties and proclamations of annexation, and the speeches of Edmund Burke in the impeachment of Warren Hastings. Quotations are given as printed in the sources named at the foot of each passage.</em></p>
+</header>
+<section class="sec" id="s-1-1" data-spy><h3>1. What kind of record this is</h3>
+<p>The Mughal volume rested on nine chronicles written by the servants of the court. This volume rests on a different animal: the paperwork of a corporation that conquered a subcontinent and then had to answer for it in Parliament. Charters, revenue minutes, treaties, proclamations of annexation, parliamentary papers, commission reports. Its virtue is that it is dated, numbered, and often written by the man who did the thing, in the belief that nobody in Leadenhall Street would ever read it. Its vice is that it is enormous, and that its authors knew a select committee might.</p>
+<p>So the method is unchanged from the companion volume. Take the dated, the numbered, the concrete — where a sum is given, a district named, a clause quoted, an order minuted — and discount the adjectives. Where a claim rests on nothing but the rhetoric of empire, this book says so. Where a figure is disputed between historians, both figures are printed.</p>
+<p>One difference has to be stated at the outset, because it changes what the evidence can bear. The Mughal chronicles were written to glorify a dynasty; the Company’s records were written to justify a balance sheet. That makes them, in one respect, better evidence: a revenue officer counting collections has no reason to invent the number. In another respect it makes them worse: the same officer has every reason to call a famine a scarcity, and to record the collection rather than the death.</p></section>
+<section class="sec" id="s-1-2" data-spy><h3>2. Plassey, Buxar, and the grant of the Diwani</h3>
+<p>The Company came to Bengal as a trading corporation with a licence, and left it as the landlord of some twenty million people. The instrument was not a conquest in the ordinary sense; it was a legal document. After the victory at Buxar in 1764, the Mughal emperor Shah Alam II granted the Company the diwani — the right to collect the revenue of Bengal, Bihar and Orissa — on 12 August 1765. From that date the Company was, in its own accounts, the government of the province, while remaining a company answerable to shareholders in London.</p>
+<p>Robert Clive, called before a select committee of the House of Commons in April 1772 to explain how this had been done, offered the most quoted sentence of self-assessment in the whole imperial record:</p>
+<blockquote><p>Mr. Chairman, at this moment I stand astonished at my own moderation!</p><cite>Robert Clive, evidence to the Select Committee on the East India Company, April 1772</cite></blockquote>
+<p>The moderation in question was the settlement of 1765 by which the Company took the revenue and left the nawab the administration, and by which Clive himself accepted, from the treasury of Bengal, a personal gift that the Company’s own servants thought excessive. The sentence is worth having in the record precisely because it is not a defence but a boast: the man who took Bengal thought he had been forbearing.</p>
+<p>Eleven years later, Edmund Burke put the other side in a single sentence about the Company’s treaties, in his speech on Fox’s India Bill:</p>
+<blockquote><p>there is not a single prince or state, who ever put any trust in the Company, who is not utterly ruined… there is not a single treaty they have ever made, which they have not broken.</p><cite>Edmund Burke, Speech on Mr. Fox’s East India Bill, 1 December 1783</cite></blockquote></section>
+<section class="sec" id="s-1-3" data-spy><h3>3. The first famine, and the revenue that rose through it</h3>
+<p>The Diwani transferred to the Company a revenue demand fixed in silver. It did not transfer any obligation to reduce that demand when the cultivators died. The famine of 1769-70 killed, on the Company’s own later reckoning, about a third of the inhabitants of Bengal and Bihar. The revenue was collected anyway, and the Company’s own</p>
+<p>correspondence records both facts in the same paragraph.</p>
+<blockquote><p>that the lands had suffered unheard-of depopulation by the famine and mortality of 1769; that the collections, violently kept up to their former standard, had added to the distress of the country</p><cite>Warren Hastings to the Secret Committee, 1 September 1772, quoted in Burke’s Articles of Charge against Hastings</cite></blockquote>
+<p>The arithmetic was set out a few months later by the Governor and Council at Fort William, in a letter to the Court of Directors dated 3 November 1772. It is the single most important document in this part of the book, because it shows that the state’s income was not merely indifferent to the survival of the population; it was, for a year or two, independent of it:</p>
+<blockquote><p>notwithstanding the loss of at least one-third of the Inhabitants of the Province, and the consequent decrease of the Cultivation, the nett collections of the year 1771 exceeded even those of 1768</p><cite>Governor and Council at Fort William to the Court of Directors, 3 November 1772, printed as Appendix A in W. W. Hunter, The Annals of Rural Bengal, i (1868)</cite></blockquote>
+<p>The letter prints the table. The net collections were Rs 1,52,54,856 in 1768-69; Rs 1,31,49,148 in the year of dearth; Rs 1,40,06,030 in what the letter calls “the year of the Famine and Mortality”; and Rs 1,57,26,576 in 1771-72. The dip is real, and it is about fourteen per cent. Within three years the demand was back above its pre-famine level, collected from a province that had lost a third of its people.</p>
+<p>The Court of Directors, conducting its own inquiry, named the mechanism in a despatch of 18 December 1771, and did not spare its own servants:</p>
+<blockquote><p>they had been so far lost to the principles of justice and humanity as to include rice and other grain in the same destructive monopoly, by which an artificial scarcity was made of an article so necessary to the very being of the inhabitants</p><cite>Court of Directors to Bengal, 18 December 1771</cite></blockquote>
+<p>“Artificial” is the Company’s word, in a Company despatch, about a Company monopoly in grain. That is the pattern this book will keep meeting: the indictment is usually in the archive already, filed by the</p>
+<p>accused.</p></section>
+<section class="sec" id="s-1-4" data-spy><h3>4. The Doctrine of Lapse, in the author’s words</h3>
+<p>Between 1848 and 1854 the Company annexed seven states on a single doctrine of succession that had no basis in treaty and, in the view of many of the Company’s own officers, none in Hindu law: that a dependent principality could not pass to an adopted heir without the consent of the paramount power. Lord Dalhousie stated it himself, in a minute on Satara written before the annexation was carried out:</p>
+<blockquote><p>I hold that, on all occasions, where heirs natural shall fail, the territory should be made to lapse, and adoption should not be permitted…</p><cite>Lord Dalhousie, Minute of the Governor-General, 30 August 1848, on Satara</cite></blockquote>
+<p>The Court of Directors converted the Calcutta precedent into a general rule five months later, and stated the constitutional fiction on which it rested — that the Company was not a usurper but the paramount power, standing in the place of the Mughal emperor whose revenue it had once merely collected:</p>
+<blockquote><p>By the general law and custom of India, a dependent principality like that of Satara, cannot pass to an adopted heir without the consent of the paramount power…</p><cite>Court of Directors’ despatch, 24 January 1849</cite></blockquote>
+<p>Satara fell in 1848; Jaitpur and Sambalpur in 1849; Baghat in 1850; Udaipur in 1852; Jhansi in 1853; Nagpur in 1854. In each case the ruling family had an adopted son, and in each case the adoption was refused. The Rani of Jhansi, who was twenty-five when her state was taken, is the reason the doctrine is remembered, but the doctrine was a rule of revenue rather than a personal quarrel, and it was applied to seven states in seven years. Two of them — Baghat and Udaipur — were afterwards restored by Canning, which tells you what the Company’s own lawyers thought of the annexations. And at Karauli the Court of Directors overruled Dalhousie and allowed the adoption to stand, which tells you that the rule was a policy and not a law: it was applied where the territory was worth having.</p></section>
+<section class="sec" id="s-1-5" data-spy><h3>5. Awadh, 1856: the treaty used to destroy the ally</h3>
+<p>The annexation of Awadh was different, and worse, because it was done to a subordinate ally that had done nothing but comply. By the treaty of 1801 the Nawab had been required to disband his army, accept a British resident, and pay for a subsidiary force; the Company undertook to defend him. The treaty’s own words, recited in the proclamation of annexation fifty-five years later, promised:</p>
+<blockquote><p>such a system of administration… as should be conducive to the prosperity of his subjects, and calculated to secure the lives and property of the inhabitants</p><cite>Treaty of 1801 with Oude, recited in the Proclamation annexing Oude, February 1856</cite></blockquote>
+<p>In February 1856 the Company declared that the same treaty had been broken by the Nawab, and annexed the kingdom on that ground:</p>
+<blockquote><p>the treaty of 1801, disregarded and violated by each succeeding sovereign of Oude, is henceforth wholly null and void</p><cite>Proclamation to the People of Oude, February 1856</cite></blockquote>
+<p>The proclamation vested the government of Awadh “exclusively and for ever, in the Honourable East India Company”. The charges against the Nawab were misgovernment and the oppression of his subjects. What the proclamation does not mention is that the subsidiary force, the resident, and the drain of revenue that the treaty had imposed were the working conditions of the misgovernment it described. Awadh had been required to pay for the army that made it helpless, and was then annexed for being helpless.</p>
+<p>Eighteen months later the annexation was one of the two grievances — the other was the cartridge — that took the sepoys of the Bengal Army into Delhi. That is not an argument that the annexation caused the rebellion. It is the plainer fact that the men who mutinied in 1857 had watched, within their own service lifetimes, the systematic destruction of the states they came from, by a procedure that had the form of law.</p></section>
+<section class="sec" id="s-1-6" data-spy><h3>6. What the record amounts to</h3>
+<p>Three things can be said about the Company’s Indian century from its own papers, and none of them depends on a hostile witness.</p>
+<p>First, that the transfer of revenue from India to Britain began as a private transaction between a corporation and its servants, and was</p>
+<p>regularised into a system. The Diwani made the Company the collector; the Permanent Settlement of 1793 fixed what it collected; the monopolies of salt and opium supplied the margin; and the drain of funds to London, which is Part II of this book, did the rest.</p>
+<p>Second, that annexation proceeded by legal form, and that the form was usually manufactured. The Doctrine of Lapse was a rule invented by the annexing power and applied retrospectively to adoption; the Awadh proclamation converted a treaty of protection into a finding of forfeiture. Burke’s sentence of 1783 about broken treaties was not rhetoric. It was a description of a method, and the method outlived him by seventy years.</p>
+<p>Third, that the Company knew what it was doing, and wrote it down. The Directors’ despatch of 1771 calls the grain monopoly artificial. Hastings’s letter of 1772 says the collections were violently kept up through a famine. The Bengal Council’s letter of the same year prints the table showing the revenue recovering while the province did not. None of these documents was intended for publication. They are the state’s own minutes, and they are the reason this part of the book does not need to argue.</p>
+<figure class="tbl"><figcaption>Annexations and acquisitions, 1757-1856</figcaption><div class="tbl-scroll"><table><thead><tr><th class="nowrap">Date</th><th>Territory</th><th>How it was acquired</th></tr></thead><tbody><tr><td class="nowrap">1757</td><td>Bengal</td><td>Plassey, 23 June 1757. The Company becomes the power behind the nawab; the revenue follows.</td></tr><tr><td class="nowrap">1765</td><td>Bengal, Bihar and Orissa</td><td>The diwani granted by the Mughal emperor Shah Alam II, 12 August 1765. The Company is now the collector of the province.</td></tr><tr><td class="nowrap">1799</td><td>Mysore</td><td>Seringapatam stormed, 4 May 1799; Tipu Sultan killed. Territory divided between the Company and its ally.</td></tr><tr><td class="nowrap">1801</td><td>Awadh, the Doab</td><td>Subsidiary treaty. The Nawab disbands his army, pays for a British force, and cedes half his territory.</td></tr><tr><td class="nowrap">1803</td><td>Delhi and the Doab</td><td>Second Anglo-Maratha War. The Mughal emperor passes under British protection.</td></tr><tr><td class="nowrap">1818</td><td>The Maratha territories</td><td>Third Anglo-Maratha War. The Peshwa deposed and pensioned; his territories annexed.</td></tr><tr><td class="nowrap">1843</td><td>Sindh</td><td>Annexed after the battle of Miani, on a treaty the Company had itself interpreted to justify the war.</td></tr><tr><td class="nowrap">1848</td><td>Satara</td><td>Doctrine of Lapse, first application: the adopted heir refused.</td></tr><tr><td class="nowrap">1849</td><td>The Punjab</td><td>Annexed after the Second Sikh War; the Koh-i-Noor sent to London.</td></tr><tr><td class="nowrap">1849</td><td>Jaitpur, Sambalpur</td><td>Doctrine of Lapse.</td></tr><tr><td class="nowrap">1850-52</td><td>Baghat, Udaipur</td><td>Doctrine of Lapse. Both restored by Canning before 1858.</td></tr><tr><td class="nowrap">1853-54</td><td>Jhansi, Nagpur</td><td>Doctrine of Lapse. Jhansi annexed 1853, Nagpur 1854.</td></tr><tr><td class="nowrap">1856</td><td>Awadh</td><td>Annexed by proclamation, February 1856, on a finding that the Nawab had broken the treaty of 1801.</td></tr></tbody></table></div></figure></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#preface"><span>Previous</span>Preface</a><a class="pn next" href="#part-2"><span>Next</span>II</a></nav>
+</article>
+<article class="part" id="part-2" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">II</div>
+  <p class="part-label">Part II</p>
+  <h2>Revenue, and the Drain</h2>
+  <p class="standfirst"><em>The land, the monopolies, the weavers, and the arithmetic of what left the country — 1793-1901</em></p>
+  <p class="sources"><em>Sources: Bengal Regulation I of 1793; Munro’s minutes on ryotwari; the Bengal revenue consultations; the Governor-General’s report of 1834-35 as quoted by Marx; Dadabhai Naoroji, Poverty and Un-British Rule in India (1901); R. C. Dutt, The Economic History of India (1901); and the modern series of Maddison and Bairoch.</em></p>
+</header>
+<section class="sec" id="s-2-1" data-spy><h3>1. The Permanent Settlement, 1793</h3>
+<p>In 1793 the Company did something no Indian government had done: it fixed the land revenue for ever. The decennial settlement of Cornwallis, enacted as Bengal Regulation I of 1793, converted the revenue farmers of Bengal into proprietors of the soil, with a demand fixed in perpetuity and a right to hold their estates as long as they paid it. Article III of the proclamation states the bargain in one sentence:</p>
+<blockquote><p>no alteration will be made in the assessment which they have respectively engaged to pay, but that they and their heirs and lawful successors will be allowed to hold their estates at such assessment for ever.</p><cite>Proclamation of 22 March 1793, Article III, Bengal Regulation I of 1793</cite></blockquote>
+<p>The historiography of the Settlement is a quarrel about whether it ruined the Bengal peasantry or created a rural gentry that invested in land. What is not in dispute is what the Settlement did for the state: it made the government’s income predictable. A fixed demand can be sold as a security in London. A share of the harvest cannot. The Permanent Settlement was, among other things, a financial instrument, and it converted the revenue of a province into a bond.</p></section>
+<section class="sec" id="s-2-2" data-spy><h3>2. The sunset law</h3>
+<p>The same proclamation contains the clause that made the Settlement an engine of transfer rather than of security. Article VI provides that no claim for remission on account of the weather will be entertained, and that a defaulting estate will be sold — the provision that came to be known, from the hour at which sales were held, as the sunset law:</p>
+<blockquote><p>no claims or application for suspensions or remissions, on account of drought, inundation or other calamity of seasons, will be attended to… a sale of the whole of the lands of the defaulter… will positively and invariably take place.</p><cite>Proclamation of 22 March 1793, Article VI</cite></blockquote>
+<p>The consequence is arithmetic. A demand fixed for ever, in silver, from a harvest that varies, with no remission for drought and immediate sale for default, transfers land from the unlucky to the liquid. The zamindari families that survived were those with reserves or access to credit; the rest were sold out within a generation, and their estates passed to the Calcutta houses that had lent against them. The peasant at the bottom of the arrangement — the ryot, who actually grew the crop — had no contract with the state at all, and his position was unaffected by the change in his landlord’s name.</p></section>
+<section class="sec" id="s-2-3" data-spy><h3>3. Ryotwari, and the rival doctrine</h3>
+<p>In Madras the Company tried the opposite arrangement, and it is worth having both in the record, because it shows that the choice was administrative rather than principled. Under ryotwari, introduced from 1820, the state settled directly with the individual cultivator, with a survey and a thirty-year settlement. Sir Thomas Munro, who governed Madras and had spent thirty years in its districts, stated the doctrine in a minute of 1824:</p>
+<blockquote><p>The Ryot is the real proprietor, for whatever land does not belong to the Sovereign belongs to him.</p><cite>Sir Thomas Munro, Minute, 31 December 1824</cite></blockquote>
+<p>Munro’s doctrine is the more generous of the two, and it was also the more demanding: a direct settlement requires a survey of every field, an assessment of every soil, and a revenue establishment in every taluk. What it produced in practice was a demand assessed field by field, revised on evidence that the cultivator could not afford to contest, and</p>
+<p>collected in cash by an officer with powers of distraint. The difference between Bengal and Madras was not the difference between oppression and its absence. It was the difference between a landlord who had to be paid and an office that had to be satisfied.</p></section>
+<section class="sec" id="s-2-4" data-spy><h3>4. The monopolies</h3>
+<p>Two commodities supplied the Company with revenue that did not depend on the land: salt and opium. Salt was a Company monopoly from 1772. Opium was assumed in Bihar in 1773, and the minute in which the Bengal Council discussed it is remarkable for its candour about the choice between concealment and avowal:</p>
+<blockquote><p>if it be continued a monopoly, they think that it better be so avowedly… than in a clandestine manner for the benefit of a single factory.</p><cite>Bengal Revenue Consultations, 23 November 1773</cite></blockquote>
+<p>The opium monopoly is the clearest case in the whole record of a revenue system generating its own foreign policy. The drug was grown under licence in Bihar and Benares, manufactured in Calcutta, and sold at auction in Canton, in a trade that the Chinese government had prohibited and attempted to suppress. The war of 1839-42 was fought to keep that auction open. A Company that derived a revenue from opium had a financial interest in the addiction of another country, and said so in its minutes.</p></section>
+<section class="sec" id="s-2-5" data-spy><h3>5. The weavers</h3>
+<p>The industrial consequence is the part of the record that Indian nationalists made canonical, and it needs to be quoted with its attribution exactly right. The most famous sentence in the literature is not Gandhi’s, though it is constantly attributed to him. It comes from the Governor-General’s report of 1834-35, and it was Marx who made it famous by quoting it in Capital:</p>
+<blockquote><p>The misery hardly finds a parallel in the history of commerce. The bones of the cotton-weavers are bleaching the plains of India.</p><cite>The Governor-General’s report of 1834-35, quoted in Karl Marx, Capital, vol. I, ch. 15</cite></blockquote>
+<p>Two things should be said about that sentence. It is a British official’s description of a British achievement, written for a British audience — the same pattern as the Directors’ despatch of 1771. And it generalises from Bengal. The decline of the weaving towns was real and severe; the extent to which it was caused by tariff policy rather than by the mechanisation of Lancashire is the subject of a live historical argument, and Part IX sets out both sides.</p>
+<p>The mechanism is not in doubt, whatever the weighting. Indian cotton goods entered Britain under duties that were, in the 1820s, several times those charged on British manufactures entering India, where the rate ran from about two and a half to five per cent; and the Charter Acts of 1813 and 1833 removed the Company’s remaining restraints on the export of British goods to India. R. C. Dutt, a former Indian civil servant, put the intention in the preface to his economic history:</p>
+<blockquote><p>to make India subservient to the industries of Great Britain, and to make the Indian people grow raw produce only…</p><cite>R. C. Dutt, The Economic History of India under Early British Rule, Preface, December 1901</cite></blockquote></section>
+<section class="sec" id="s-2-6" data-spy><h3>6. The drain</h3>
+<p>The drain is the argument that India paid, every year, for the privilege of being governed: that a surplus was extracted through the revenue, through the Home Charges, through pensions, remittances and the profits of British firms, and that the surplus was not reinvested in India. Dadabhai Naoroji, a Parsi businessman and the first Indian elected to the House of Commons, spent forty years computing it. He stated the ratio first, in 1867:</p>
+<blockquote><p>out of the revenues raised in India, nearly one fourth goes clean out of the country, and is added to the resources of England</p><cite>Dadabhai Naoroji, “England’s Debt to India”, East India Association, 2 May 1867</cite></blockquote>
+<p>And he stated the cumulative balance in 1901, in the book whose title is itself the argument:</p>
+<blockquote><p>leaving a balance of about £500,000,000, which England has kept back as its benefit, chiefly arising from the political position it holds over India.</p><cite>Dadabhai Naoroji, Poverty and Un-British Rule in India</cite></blockquote>
+<blockquote><p>(1901), “The Drain to England”, computed for 1835-1872</p></blockquote>
+<p>Naoroji’s method matters as much as his total. He worked from the official trade accounts, added the remittances and the freight and insurance earnings that the accounts omitted, and set the result against the annual drain of £30,000,000 to £40,000,000 that he estimated for 1901. It was a balance-of-payments calculation, published with its assumptions, in a book that also states its own conclusion — that the system was “destructive and despotic to the Indians and un-British and suicidal to Britain”. It could be checked. That is why it became the economic basis of the national movement.</p></section>
+<section class="sec" id="s-2-7" data-spy><h3>7. The modern argument</h3>
+<p>The quarrel that Naoroji began is still running, and it is worth setting out precisely, because most of the public argument about it consists of people comparing numbers that measure different things.</p>
+<p>On the magnitudes, three things are now fairly settled and one is not. India’s share of world GDP, on Maddison’s series in 1990 international dollars, was 24.5 per cent in 1700, 16.1 in 1820, 12.2 in 1870, 7.5 in 1913 and 4.2 in 1950 — the last figure covering post-partition India only. India’s share of world manufacturing output, on the Bairoch series as retold by Clingingsmith and Williamson, was 24.5 per cent in 1750, 19.7 in 1800, 17.6 in 1830, 2.8 in 1880 and 1.4 in 1913. These two series move on different clocks, and merging them is the commonest error in the literature: a 23 per cent share of world GDP in 1700 is not the same claim as a 24.5 per cent share of world manufacturing in 1750, and Shashi Tharoor’s popular version of the first has been attacked for treating it as the second.</p>
+<p>The nationalist case is not the property of one school. R. C. Majumdar, whose History of the Freedom Movement was written in declared independence of the Government-sponsored history, opened his account of Bengal after Plassey with the same charge, in almost the same terms:</p>
+<blockquote><p>The first evil consequence of the British rule in Bengal was the economic exploitation of the country… They caused enormous drain of wealth from India and an almost wholesale destruction of her industry.</p><cite>R. C. Majumdar, History of the Freedom Movement in</cite></blockquote>
+<blockquote><p>India, vol. I (1962), ch. V</p></blockquote>
+<p>On the total transferred, the estimates are not rival answers to one question. Utsa Patnaik’s figure — £9.2 trillion, or $45 trillion, for 1765-1938 — takes India’s export surplus as the measure and compounds it at 5 per cent to 2016. Naoroji’s £30,000,000 to £40,000,000 a year is a current annual estimate for 1901. Tirthankar Roy’s objection is not that Britain took nothing; it is that “drain” has no falsifiable definition, that Patnaik’s method adds no new data, and that on his own calculation of the tax-financed transfer the figure is nearer 0.08 per cent of Bengal’s income over a decade.</p>
+<p>And on causation, the disagreement is real and should not be smoothed away. The nationalist case is that the drain caused Indian poverty. Roy’s case is that Indian poverty came from low and stagnant agricultural yields, which neither the drain nor deindustrialisation can explain, since the great majority of Indians were peasants who never made a textile. David Washbrook, who is neither a defender of the Raj nor a denier of its costs, puts the methodological objection in a sentence that could stand at the head of this whole part:</p>
+<blockquote><p>Under the aegis of the ‘colonial’ factor, Indian economic history has been inclined towards Manichean conventions of interpretation — in which everything that happened across the ‘long’ 19th century has to be construed in either strongly positive or negative terms… The ways in which economy and society in south-eastern Indian changed between 1700 and 1900 were extremely complex and provide few straightforward answers to questions of ‘better’ or ‘worse’.</p><cite>David Washbrook, “Colonialism, Globalization and the Economy of South-East India, c.1700-1900”, 2006</cite></blockquote>
+<p>The honest summary is this. The transfer happened; the Company’s own accounts show it, and Naoroji’s arithmetic was sound enough to survive a century of attack. Its size depends entirely on what you count and at what rate you compound it, and the largest figures in circulation are the ones with the most elastic method. And the claim that the drain, by itself, explains Indian poverty is not established: it is one cause among several, and the several include the ones the Raj did not invent.</p>
+<figure class="tbl"><figcaption>India’s share of world output, two series</figcaption><div class="tbl-scroll"><table><thead><tr><th>Year</th><th class="num">Share of world GDP (%) — Maddison</th><th class="num">Share of world manufacturing (%) — Bairoch</th></tr></thead><tbody><tr><td>1700 / 1750</td><td class="num">24.5 (1700)</td><td class="num">24.5 (1750)</td></tr><tr><td>1800 / 1820</td><td class="num">16.1 (1820)</td><td class="num">19.7 (1800)</td></tr><tr><td>1830 / 1870</td><td class="num">12.2 (1870)</td><td class="num">17.6 (1830)</td></tr><tr><td>1880 / 1913</td><td class="num">7.5 (1913)</td><td class="num">2.8 (1880)</td></tr><tr><td>1913 / 1950</td><td class="num">4.2 (1950)</td><td class="num">1.4 (1913)</td></tr></tbody></table></div></figure></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#part-1"><span>Previous</span>I</a><a class="pn next" href="#part-3"><span>Next</span>III</a></nav>
+</article>
+<article class="part" id="part-3" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">III</div>
+  <p class="part-label">Part III</p>
+  <h2>Famine</h2>
+  <p class="standfirst"><em>Seven famines and the doctrine that governed them — 1770-1943</em></p>
+  <p class="sources"><em>Sources: the Fort William correspondence of 1772; the Report of the Indian Famine Commission, 1880; the Report of the Indian Famine Commission, 1898; and the Famine Inquiry Commission, Report on Bengal (1945). Death tolls are given as the officials estimated them, with the disputes named.</em></p>
+</header>
+<section class="sec" id="s-3-1" data-spy><h3>1. The doctrine, and why it has to be stated first</h3>
+<p>It is tempting to write the history of Indian famine as a history of weather. The record does not support that, and the reason is that the British did not treat famine as a natural event to be relieved but as an economic one to be managed, and they said so in print, in the reports of their own commissions.</p>
+<p>The doctrine was stated at its clearest in 1880, in the report of the Famine Commission presided over by Richard Strachey, which surveyed the whole record and then recommended the codes that governed relief until 1943. Its central principle is in paragraph 98:</p>
+<blockquote><p>it could not undertake to prevent all suffering and to give general relief to the poorer classes of the community.</p><cite>Report of the Indian Famine Commission, 1880, para. 98</cite></blockquote>
+<p>And the reasoning behind the principle is in paragraphs 107 and 112, which explain why relief must be made less eligible than labour, and why the government must:</p>
+<blockquote><p>avoid every tendency to relax in the people the sense of the obligation which rests on them to provide for their own support by their own labour</p><cite>Report of the Indian Famine Commission, 1880, para. 112</cite></blockquote>
+<p>The Commission’s fear, stated in terms, was “the demoralization which all experience shows to be the consequence of ill-directed and</p>
+<p>excessive distribution of charitable relief”. A doctrine that fears relief more than death produces a policy: relief against death, not against distress; wages on relief works set below the market; tests of destitution; and a preference for saving the able-bodied cultivator while letting the old, the sick and the nursing mother take their chances. That policy was applied in every famine from 1866 to 1900, and the results are in the same reports.</p></section>
+<section class="sec" id="s-3-2" data-spy><h3>2. Bengal, 1770: the revenue that rose</h3>
+<p>The first of the great famines came five years after the Company took the revenue of Bengal, and it is the one that most directly implicates the revenue system rather than the weather. The Governor and Council at Fort William reported to London in November 1772 that despite the loss of at least a third of the province’s inhabitants, the net collections of 1771 had exceeded those of 1768. The Court of Directors, in a despatch of December 1771, attributed the scarcity to the Company’s own servants and to the grain monopoly they had run:</p>
+<blockquote><p>they had been so far lost to the principles of justice and humanity as to include rice and other grain in the same destructive monopoly, by which an artificial scarcity was made of an article so necessary to the very being of the inhabitants</p><cite>Court of Directors to Bengal, 18 December 1771</cite></blockquote>
+<p>The mortality estimate is not a nationalist invention. It was made official retrospectively by the Famine Commission of 1880, working from the Company’s own correspondence:</p>
+<blockquote><p>it was officially estimated at the time that a third of the population [of Lower Bengal and Behar]… had died.</p><cite>Report of the Indian Famine Commission, 1880, Part I</cite></blockquote>
+<p>W. W. Hunter, who worked through the Bengal records a century later, added that the estimate “has been accepted by all official and by the most accurate non-official writers”. The absolute figure depends on the population assumed — Hunter suggested ten million, other writers three million — and the range is itself the honest statement: nobody counted, because nobody was employed to count.</p></section>
+<section class="sec" id="s-3-3" data-spy><h3>3. Orissa, 1866</h3>
+<p>The Orissa famine is the clearest case of a famine made by administration rather than by drought, because the failure of the rains was known, the means of relief existed, and the grain was not moved. The Famine Commission of 1880 recorded what happened in its own language:</p>
+<blockquote><p>The Local Government and officials, not taking alarm and misconceiving the gravity of the occasion, abstained from making special inquiries… it was estimated that about a third of the population, or nearly a million persons, had died.</p><cite>Report of the Indian Famine Commission, 1880, para. 51</cite></blockquote>
+<p>Deaths in the last six months of 1866 rose by about 450,000, or double the usual average. The province was connected to Calcutta by a road that could not carry grain in quantity, and the doctrine of the day held that it was not the government’s business to trade. Relief arrived after the monsoon, when the survivors had already been reduced. The Commission’s phrase — “not taking alarm” — is an official finding against officials, and it is the sentence to keep, because the same failure recurs in 1874, in 1897 and in 1943.</p></section>
+<section class="sec" id="s-3-4" data-spy><h3>4. 1876-78: the Temple wage</h3>
+<p>The famine of 1876-78, which ran across Madras, Bombay, Mysore and the Deccan, was the largest of the nineteenth century and the one in which the doctrine was most rigorously applied. Its most quoted detail is that the relief wage was deliberately cut during the famine, on the argument that too many people were taking advantage of it. That is not a rumour from the bazaar; it is in the Commission’s report, as the recorded advice of the officer sent to inspect the distressed districts:</p>
+<blockquote><p>In that month, when Sir R. Temple visited the famine districts, he was of opinion that relief was given both on too liberal a scale and to persons who did not stand in absolute need of it. He advised the Government of Madras to reduce the rate of wages…</p><cite>Report of the Indian Famine Commission, 1880, Part I</cite></blockquote>
+<p>The reduction produced the result that a wage cut produces. The Commission’s own mortality figures are estimates of excess deaths, not counts:</p>
+<blockquote><p>The abnormal mortality of the two famine years has been estimated at two millions, and there was a decrease of 800,000 in the births of the two years 1877 and 1878…</p><cite>Report of the Indian Famine Commission, 1880, Part I</cite></blockquote>
+<p>For Bombay and Mysore the Commission adds that “it will be some time before the province recovers its losses, which have been estimated at about a million of lives”. Two million excess deaths, eight hundred thousand births that did not happen, in a famine during which the government of India was running a surplus and exporting grain. Lord Lytton’s government refused proposals to import rice on the ground that it would interfere with trade, while financing a war in Afghanistan.</p></section>
+<section class="sec" id="s-3-5" data-spy><h3>5. The codes, and what they codified</h3>
+<p>The Commission of 1880 did not merely describe; it legislated. Its recommendation was a Famine Code for each province, laying down when a famine was to be declared, what relief was to be given, and how it was to be financed — subject, in the Commission’s own phrase, to “financial control on the part of the Government of India”:</p>
+<blockquote><p>To lay down a definite system of procedure, to be embodied in a famine code, which the Local Governments will carry out, subject only to financial control on the part of the Government of India.</p><cite>Report of the Indian Famine Commission, 1880, para. 112</cite></blockquote>
+<p>The codes of 1883 are the reason the later famines killed fewer people than 1876-78, and they are also the reason the doctrine survived. A code is a rule about money. It tells a district officer when he may open a relief work, how many people he may employ, and what he may pay them, and it makes him answerable for the cost. What it cannot do is tell him to spend more than his budget when the alternative is that people die. The Famine Commission of 1898, reporting on the famine of 1896-97, found the codes working as designed and admitted what that meant:</p>
+<blockquote><p>No trustworthy mortality statistics appear to have been collected, but the combined effects on the population of cholera, dysentery and other diseases usually accompanying a period of general privation, were admittedly great.</p><cite>Report of the Indian Famine Commission, 1898</cite></blockquote>
+<p>The famine of 1896-97 affected an area of about 225,000 square miles and a population of 62 millions, and cost 727 lakhs of rupees in relief. The Commission’s own sentence is the most important in this part of the book, because it concedes the limit of the whole apparatus: the state could not say how many had died. A government that could count its revenue to the rupee could not count its dead.</p></section>
+<section class="sec" id="s-3-6" data-spy><h3>6. Bengal, 1943</h3>
+<p>The last great famine came under a different constitution, a different ideology and a war, and it is the one that most clearly shows the state choosing between its own priorities. The Famine Inquiry Commission, chaired by Sir John Woodhead, reported in 1945 and did not conceal the mechanism. Its chapter on the “denial policy” records the removal of the boats:</p>
+<blockquote><p>the removal of all boats, capable of carrying 10 passengers or more, from those parts of the delta considered vulnerable to invasion… It was always recognized that the removal of a large number of boats from the delta, in which communications are almost entirely by river and not by rail and road, would cause considerable hardship and inconvenience.</p><cite>Famine Inquiry Commission, Report on Bengal (1945), paras 2 and 5</cite></blockquote>
+<p>The same chapter gives the count: 66,563 boats registered in the denial area, of which 1,613 were requisitioned for military use and 3,373 destroyed. In a delta where the grain moves by water, the destruction of the boats was a decision about who would eat. It was taken on 1 May 1942, fifteen months before the famine, and it was taken for military reasons that the Commission accepted as legitimate.</p>
+<p>The second mechanism was the queue. The Commission prints the evidence of the Punjab government’s representative about the order in which provinces were supplied:</p>
+<blockquote><p>At present we are supplying about 1,500 tons a day to the Army alone… After the Army, comes the claim of the provinces which adjoin the Punjab… After having met the demands of the Army, the North-West Frontier Province, and Delhi, I think we also receive a large number of demands from the United Provinces and Bengal.</p><cite>the Punjab Government’s representative, in Famine Inquiry</cite></blockquote>
+<blockquote><p>Commission, Report on Bengal (1945), para. 23</p></blockquote>
+<p>Army first, the Punjab second, Bengal last. That is not a description of a shortage. It is a description of a rationing order, stated by the official who operated it, in a report published by the government that had operated it.</p></section>
+<section class="sec" id="s-3-7" data-spy><h3>7. The toll, and who disputes it</h3>
+<p>The Commission’s own figures are the place to start, because they are lower than the numbers usually printed:</p>
+<blockquote><p>Between one and two million people died as a result of the famine and the outbreaks of epidemic disease associated with it… We have estimated that there were some 1.5 million deaths in excess of the average in 1943 and the first half of 1944.</p><cite>Famine Inquiry Commission, Report on Bengal (1945)</cite></blockquote>
+<p>The Commission then deals with the higher figure that was already in circulation, and rejects it in terms:</p>
+<blockquote><p>an estimate of the total mortality in 1943 — 3.5 million deaths — which has received wide publicity… The method of investigation followed cannot be accepted as statistically sound.</p><cite>Famine Inquiry Commission, Report on Bengal (1945), on K. P. Chattopadhyaya</cite></blockquote>
+<p>So the official range is one to two million, the Commission’s working figure is 1.5 million, and the 3.5 million of Chattopadhyaya’s Bengal famine inquiry is rejected by the Commission on methodological grounds. Modern estimates fall between. What cannot be disputed is that the deaths were concentrated among the rural poor, the landless and the women, and that the government of Bengal and the government of India both knew the famine was coming and disagreed about who should pay for preventing it.</p>
+<figure class="tbl"><figcaption>Famines and the tolls the officials recorded</figcaption><div class="tbl-scroll"><table><thead><tr><th class="nowrap">Year</th><th>Region</th><th>Deaths, as estimated</th><th>Source of the estimate</th></tr></thead><tbody><tr><td class="nowrap">1769-70</td><td>Bengal and Bihar</td><td>About one-third of the population</td><td>Famine Commission, 1880, from the Company’s own correspondence; Hunter, Annals of Rural Bengal</td></tr><tr><td class="nowrap">1783-84</td><td>Upper India</td><td>No contemporary official record</td><td>Famine Commission, 1880: “very little is known of the facts of the case”</td></tr><tr><td class="nowrap">1866</td><td>Orissa</td><td>About one-third, “nearly a million persons”</td><td>Famine Commission, 1880, para. 51</td></tr><tr><td class="nowrap">1876-78</td><td>Madras, Bombay, Mysore, the Deccan</td><td>About 2 million excess deaths; 800,000 fewer births</td><td>Famine Commission, 1880</td></tr><tr><td class="nowrap">1896-97</td><td>225,000 square miles; 62 million people</td><td>“No trustworthy mortality statistics”</td><td>Famine Commission, 1898</td></tr><tr><td class="nowrap">1943</td><td>Bengal</td><td>1.5 million (official range 1-2 million)</td><td>Famine Inquiry Commission, Report on Bengal (1945)</td></tr></tbody></table></div></figure></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#part-2"><span>Previous</span>II</a><a class="pn next" href="#part-4"><span>Next</span>IV</a></nav>
+</article>
+<article class="part" id="part-4" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">IV</div>
+  <p class="part-label">Part IV</p>
+  <h2>Killing</h2>
+  <p class="standfirst"><em>Reprisal in 1857-58, and the Punjab in 1919</em></p>
+  <p class="sources"><em>Sources: Kaye’s History of the Sepoy War, from the correspondence and official reports of the officers concerned; James Kennedy’s Life and Work in Benares and Kumaon; the Report of the Disorders Inquiry Committee, 1919-1920; and the Indian National Congress inquiry of 1920. Where a passage survives only inside a later work that quotes it, that is stated.</em></p>
+</header>
+<section class="sec" id="s-4-1" data-spy><h3>1. What this part can and cannot establish</h3>
+<p>Two things have to be said before any figure is given. The first is that there is no official return of the number of Indians killed in the suppression of 1857-58. No such document exists, in the parliamentary papers or in the judicial returns, and any total in circulation is an extrapolation. This part therefore does not print a total. It prints the mechanisms, the eyewitness accounts, and the numbers that particular documents give for particular places.</p>
+<p>The second is that the killing was of two kinds, and they should not be conflated. There was the killing of combatants in battle, which is war, and there was the killing of prisoners, of the wounded, and of civilians in reprisal, which is not. The record of the second kind is the record this part is about, and it survives mostly in the letters of the men who did it, and in the regret of the missionaries who watched.</p></section>
+<section class="sec" id="s-4-2" data-spy><h3>2. Blowing from guns</h3>
+<p>The characteristic execution of 1857-58 was death by cannon. The condemned man was lashed to the muzzle of a gun, which was then fired; the practice was public, deliberate, and understood by the British as an instrument of terror rather than of justice. The most concrete eyewitness description located for this book is Lieutenant George Cracklow’s letter home:</p>
+<blockquote><p>The prisoners were marched up to the guns… and lashed to the muzzles… The guns exploded… I could hardly see for the smoke for about 2 seconds when down came something with a thud about 5 yards from me. This was the head and neck of one of the men… On each side of the guns, about 10 yards, lay the arms torn out at the shoulders.</p><cite>Lieutenant George Cracklow, letter home, 1857</cite></blockquote>
+<p>Cracklow’s letter survives in quotation in a modern work rather than in a printed contemporary collection, and the wording should be checked against the papers before it is treated as text. But the practice is not in doubt, and the missionary James Kennedy, who was in Benares in June 1857 under martial law, describes its effect on the spectators rather than its mechanics:</p>
+<blockquote><p>Some of the Sepoys caught were blown from guns. I will not harrow my readers with details. I shunned as much as I could these bloody scenes, but on several occasions I came suddenly on them. To the present day I shudder as I think of what I saw.</p><cite>James Kennedy, Life and Work in Benares and Kumaon, 1839-1877 (1885), ch. xvii</cite></blockquote>
+<p>Kennedy was a resident of thirty-eight years’ standing, a man with no sympathy for the mutineers, and his testimony is that the executions were routine, public, and frequent enough that he came upon them without warning.</p></section>
+<section class="sec" id="s-4-3" data-spy><h3>3. The executions at Benares and Allahabad</h3>
+<p>At Benares on 4 June 1857 the sepoys’ lines were fired so that no one could shelter in them, and the official reports of Brigadier Ponsonby and Colonel Neill describe the result without embarrassment. Kaye, working from those reports, records that orders were given to fire the lines, and that:</p>
+<blockquote><p>Some who had sought shelter in the Lines were driven out and destroyed, whilst a few who succeeded in hiding themselves were burnt to death in their huts.</p><cite>Sir John W. Kaye, A History of the Sepoy War in India, ii, from the official reports of Ponsonby and Neill</cite></blockquote>
+<p>The executions that followed were numerous enough to acquire a name. Kaye, quoting a contemporary writer, records that military commissions sat daily and sentenced old and young “with indiscriminate ferocity”, and that:</p>
+<blockquote><p>These executions have been described as ‘Colonel Neill’s hammans.’ But Neill left Benares four or five days after the outbreak, and it did not devolve on him to confirm the sentences…</p><cite>Kaye, A History of the Sepoy War in India, ii</cite></blockquote>
+<p>That last sentence is worth pausing on, because it is a historian of the Raj writing in 1860 and partly detaching his subject from a massacre that contemporaries had named after him. The attribution is contested; the executions are not. Kaye’s account of the same days records that a resident saw, from the Mint, a “row of gallowses”, and that the courts were sentencing daily. What is in dispute is who signed, not what was done.</p></section>
+<section class="sec" id="s-4-4" data-spy><h3>4. Delhi, September 1857</h3>
+<p>Delhi was taken between 14 and 20 September 1857, and the city was given over to plunder for a week. Kaye’s account, drawn from the papers of officers present, concedes both the scale and the participation of the Company’s own European soldiers:</p>
+<blockquote><p>The reign of unlicensed plundering had begun at an early period… It has been stated, indeed, that their countrymen would not believe in the fall of Delhi until they had ocular demonstration of the ‘loot.’</p><cite>Kaye, A History of the Sepoy War in India, iii (1876)</cite></blockquote>
+<p>Kaye adds that “our own European soldiery in a lesser degree took part in the unlicensed spoliation”, which in the language of 1876 is an admission. No full eyewitness account of the sack by an Indian resident has been located for this book, and its absence is itself a fact about the record: the people who could have described it were the people it was done to.</p></section>
+<section class="sec" id="s-4-5" data-spy><h3>5. Jallianwala Bagh, 13 April 1919</h3>
+<p>Sixty-two years later, in a city at peace, the killing was done in eleven minutes and the man who ordered it explained himself in writing. Brigadier-General R. E. H. Dyer’s statement to the Hunter Committee is the central document of the Punjab in 1919, and it is remarkable because it does not deny the charge of excessive severity; it claims it as a virtue:</p>
+<blockquote><p>My duty and my military instincts told me to fire… I fired and continued to fire until the crowd dispersed, and I consider this is the least amount of firing which would produce the necessary moral and widespread effect it was my duty to produce… If more troops had been at hand, the casualties would have been greater in proportion. It was no longer a question of merely dispersing the crowd, but one of producing a sufficient moral effect, from a military point of view, not only on those who were present, but more especially throughout the Punjab. There could be no question of undue severity. — Brigadier-General R. E. H. Dyer, written statement to the General Staff, 16th Indian Division, printed in the Report of the Disorders Inquiry Committee, 1919-1920</p></blockquote>
+<p>The crowd in the Bagh was enclosed, the exits were few, and Dyer’s troops were posted at the main one. He fired 1,650 rounds. He did not offer the crowd a warning or an order to disperse, and he did not, by his own account, consider one necessary. The “moral effect” he sought was not on the people in the Bagh; it was on the Punjab, and he said so.</p></section>
+<section class="sec" id="s-4-6" data-spy><h3>6. The numbers, and the gap between them</h3>
+<p>The official casualty figures are in the Hunter Committee’s report, in the language of belief rather than of count:</p>
+<blockquote><p>1,650 rounds of ‘303 mark VI ammunition were fired. The fatal casualties as the result of this action are believed to be 379; the number wounded has not been exactly ascertained, but is estimated by Lord Hunter’s Committee at possibly three times the number of deaths.</p><cite>Report of the Disorders Inquiry Committee, 1919-1920</cite></blockquote>
+<p>The Indian National Congress’s own inquiry, reporting in March 1920, put the dead above 1,000 and the wounded above 1,500. The gap between 379 and 1,000 is not a dispute about a decimal; it is the difference between an official count taken from the government’s own registers and a count taken by the people who buried the dead. Later estimates fall between the two. What is not in dispute is that 1,650 rounds were fired into a confined crowd at close range, and that the official figure is described by its own authors as “believed”.</p></section>
+<section class="sec" id="s-4-7" data-spy><h3>7. The crawling order, and Gujranwala</h3>
+<p>Two further orders of April 1919 belong in the record because they show how far the doctrine of “moral effect” was carried. The first is the order requiring Indians to crawl through a street in Amritsar where a British woman had been assaulted:</p>
+<blockquote><p>The order was to the effect that no Indians should be allowed to pass through the street, but if they wanted to pass they must go on all fours, and pickets were placed at certain points in the street to enforce obedience to this order.</p><cite>Report of the Disorders Inquiry Committee, 1919-1920</cite></blockquote>
+<p>The Committee held that the order “offended against every canon of civilised Government”, and recorded Dyer’s evidence that residents could “go over the roofs of their houses”. The second is at Gujranwala on 14 April, where crowds were dispersed with bombs dropped from aircraft and machine-gun fire:</p>
+<blockquote><p>the total casualties in Gujranwala on 14th April including those killed by bombs and machine-guns and those shot by the police, were 11 killed and 27 wounded… As to the use of bombs from aeroplanes we do not think that this would be defended by any one save in cases of urgent need, in the absence of other means, and under the strictest limitations even then.</p><cite>Report of the Disorders Inquiry Committee, 1919-1920</cite></blockquote>
+<p>Eleven killed is not a massacre. It is also, in the official record of a British commission of inquiry, an admission that the Royal Air Force bombed a city street in peacetime India, and that the commission thought this required justification. The technique was used again on the frontier in the 1920s and 1930s, where it was called air control, and where the casualties were never counted in the same way.</p></section>
+<section class="sec" id="s-4-8" data-spy><h3>8. What the record does not contain</h3>
+<p>It is worth ending this part on an absence, because the absence is part of the evidence. There is no official total for the killed of 1857-58. The parliamentary papers contain no return; the judicial statistics of the North-Western Provinces and the Punjab record convictions, not executions; and the officers who conducted the executions wrote letters, not ledgers. Every aggregate figure in circulation — fifty thousand, a hundred thousand, two hundred thousand — is an</p>
+<p>extrapolation from a handful of districts, and this book does not print one.</p>
+<p>What the record does contain is the method, stated by the men who used it: death by cannon as an example, the burning of barracks so that none could shelter, commissions sitting daily, a city given to plunder for a week, and an officer in 1919 explaining that he fired for eleven minutes to produce a moral effect throughout a province. The Raj did not conceal these things. It reported them, in its own commissions, in its own words, and then went on governing.</p></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#part-3"><span>Previous</span>III</a><a class="pn next" href="#part-5"><span>Next</span>V</a></nav>
+</article>
+<article class="part" id="part-5" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">V</div>
+  <p class="part-label">Part V</p>
+  <h2>The Schools</h2>
+  <p class="standfirst"><em>What was there before 1835, and what replaced it</em></p>
+  <p class="sources"><em>Sources: Thomas Munro’s minute of 10 March 1826 and the collectors’ returns of 1822-25; William Adam’s Reports on the State of Education in Bengal (1835, 1836, 1838); G. W. Leitner, History of Indigenous Education in the Panjab (1882); the Report of the Indian Education Commission (1883); Macaulay’s Minute of 2 February 1835; and Wood’s Despatch of 1854.</em></p>
+</header>
+<section class="sec" id="s-5-1" data-spy><h3>1. The question, and why the surveys were made</h3>
+<p>The standard account of education in British India begins in 1835 with Macaulay and proceeds as a story of progress. That account has a hole in it, and the hole was dug by the British themselves: in the 1820s and 1830s, at the instruction of the Company’s own governors, officials were sent to count the schools that already existed. They counted a great many. The record of what they found, and of what happened to it, is in the Company’s own reports.</p>
+<p>The surveys were not antiquarian. Sir Thomas Munro, governor of Madras, ordered them in June 1822 because he wanted to know how much education there was before deciding what the state should do about it. His instruction to the Board of Revenue states the method with a candour that makes the returns usable:</p>
+<blockquote><p>The only record which can furnish the information required is a list of the schools in which reading and writing are taught in each district showing the number of scholars in each and the caste to which they belong.</p><cite>Sir Thomas Munro, Minute, 25 June 1822, Madras Revenue Consultations</cite></blockquote>
+<p>The collectors were to report, district by district, the number of schools, the number of scholars, and the caste of each scholar. That last instruction is the reason this survey can answer a question that the modern argument about caste and education usually answers from assumption.</p></section>
+<section class="sec" id="s-5-2" data-spy><h3>2. What the Madras returns found</h3>
+<p>Munro summarised the collectors’ returns in a minute of 10 March 1826, and the figures are his own:</p>
+<blockquote><p>the number of schools, and of what are called colleges… amount to 12,498, and the population to 12,850,941; so that there is one school to every 1,000 of the population… the number actually attending the schools is only 184,110… The proportion educated is very different in different classes</p><cite>Sir Thomas Munro, Minute, 10 March 1826, on the collectors’ returns of 1822-25</cite></blockquote>
+<p>One school for every thousand people, in a presidency that the standard account treats as illiterate before the English arrived. Munro thought the proportion of boys under instruction in the school-going age was about one in four. Dharampal, who compiled these returns in 1983, compared the 1822-25 figures with the presidency’s own returns for 1879-80 and found that the proportion in primary schools at the end of the century was “still no larger than the proportions estimated by Thomas Munro”.</p>
+<p>The most quoted of the collectors’ reports is that of A. D. Campbell, Collector of Bellary, dated 17 June 1823, and it is quoted for two reasons. It gives the numbers, and it makes a claim about destruction that is startling in an official document:</p>
+<blockquote><p>in many villages where formerly there were schools, there are now none… of the 533 institutions for education now existing in this district… not one now derives any support from the State</p><cite>A. D. Campbell, Collector of Bellary, 17 June 1823</cite></blockquote>
+<p>The 533 institutions had 6,338 boys in them, out of a male population of 438,673. Campbell’s report is also the source of the caste figures discussed in Part VI.</p></section>
+<section class="sec" id="s-5-3" data-spy><h3>3. Adam’s Bengal and Bihar</h3>
+<p>The most thorough of the surveys was William Adam’s, commissioned by the Company’s government in Bengal and published in three reports between 1835 and 1838. Adam was a former Unitarian missionary who had turned to the study of Indian education, and his method was enumeration rather than impression. His first report, of 1835, made the</p>
+<p>estimate that has been argued over ever since:</p>
+<blockquote><p>The estimate of 100,000 such schools in Bengal and Behar is confirmed by a consideration of the number of villages in those two provinces… there will still be 100,000 that have them.</p><cite>William Adam, First Report on the State of Education in Bengal, 1835</cite></blockquote>
+<p>The word to notice is “estimate”. Adam calculated the hundred thousand from the number of villages and a ratio of one school to every four hundred persons; he did not enumerate them, and the historians who call his figure a legend are right about that. What they cannot dismiss so easily is his third report, of 1838, which is an enumeration: a survey of the district of South Behar, in which he counted every school and every scholar, and recorded the caste of each. The total was 285 schools and 3,090 scholars. Part VI gives the caste table.</p>
+<p>Adam’s findings are not a romance of the village school. He found the curriculum narrow — reading, writing and arithmetic, with Sanskrit learning confined to a handful of towns — and he found the schools in decay in some districts. What he did not find was an absence of schooling, and what he recommended, in terms, was that the government improve the schools that existed rather than replace them. The recommendation was not adopted.</p></section>
+<section class="sec" id="s-5-4" data-spy><h3>4. Leitner’s Punjab</h3>
+<p>The Punjab was annexed in 1849, and the same exercise was repeated there thirty years later by G. W. Leitner, a Hungarian-born orientalist in the service of the Punjab government. His History of Indigenous Education in the Panjab, published in 1882, is the most detailed record of what a functioning indigenous system looked like at the moment of its displacement:</p>
+<blockquote><p>there was no such edifice without a school, whilst there were innumerable schools, in addition, held in private houses… nearly 300,000 pupils… it, practically, represents the protest of the people against our system of education… 157,950 pupils in schools of every description in 1880-81, or about half of the numbers before annexation.</p><cite>G. W. Leitner, History of Indigenous Education in the Panjab since Annexation and in 1882 (1882)</cite></blockquote>
+<p>Leitner’s pre-annexation figure of nearly 300,000 pupils is his own computation from village counts, and it should be read with the same caution as Adam’s hundred thousand schools. His figure for 1880-81 is a count. The comparison he draws — about half the pupils after thirty years of British rule — is the claim that matters, and it was made by an officer of the government that had done the annexing.</p></section>
+<section class="sec" id="s-5-5" data-spy><h3>5. The Hunter Commission, and what it discovered</h3>
+<p>In 1882 the government appointed an Education Commission under William Hunter to review the whole system. Its report contains a passage that ought to be better known, because it is the government discovering that its own statistics had been wrong by a factor of three. A special enquiry in the Punjab found:</p>
+<blockquote><p>a special enquiry… ascertained that there are 13,109 indigenous schools… 135,384 pupils… Dr. Leitner’s largest estimate of 120,000 pupils… was below the truth.</p><cite>Report of the Indian Education Commission, 1883, Note by the President</cite></blockquote>
+<p>The Commission’s fifth recommendation was that “where indigenous schools exist, the principle of aiding and improving them be recognised”. It was not carried out. The grant-in-aid system that the Commission endorsed in the same report was designed for schools that taught the departmental curriculum in the departmental way, and a pathshala teaching a village accountant’s arithmetic in the vernacular did not qualify. The schools that the surveys had counted were not destroyed by an order. They were left outside the system that the state was paying for, and they decayed for want of the patronage that the state had taken over.</p></section>
+<section class="sec" id="s-5-6" data-spy><h3>6. Macaulay, and the fiscal switch</h3>
+<p>The decision that is usually treated as the beginning of the story is in fact the middle of it. On 2 February 1835 Thomas Babington Macaulay, then the law member of the Governor-General’s council, circulated a minute on education which argued that the funds available should be spent on English rather than on Sanskrit and Arabic. Two sentences from it are in every anthology:</p>
+<blockquote><p>a single shelf of a good European library was worth the whole native literature of India and Arabia</p><cite>T. B. Macaulay, Minute on Education, 2 February 1835</cite></blockquote>
+<blockquote><p>We must at present do our best to form a class who may be interpreters between us and the millions whom we govern, — a class of persons Indian in blood and colour, but English in tastes, in opinions, in morals and in intellect.</p><cite>Macaulay, Minute on Education, 2 February 1835</cite></blockquote>
+<p>The second sentence is the one that matters for the history of education, because it states the purpose of the expenditure: not the education of the population, but the manufacture of a class of clerks and intermediaries. Lord Bentinck’s resolution of 7 March 1835 adopted the conclusion in a single line:</p>
+<blockquote><p>all the funds appropriated for the purposes of education would be best employed on English education alone.</p><cite>Lord Bentinck, Resolution, 7 March 1835</cite></blockquote>
+<p>The money in question was small. The Charter Act of 1813 had set aside a lakh of rupees a year for education, and the whole of the Company’s educational expenditure in the 1830s was a fraction of what it spent on the army. What the resolution of 1835 changed was not the size of the budget but its direction: from the patronage of existing learning, in the languages in which it was conducted, to the creation of a new and narrow stream of English instruction. Wood’s Despatch of 1854, which is usually presented as the foundation of the modern system, states the same object in politer prose:</p>
+<blockquote><p>the education which we desire to see extended in India is that which has for its object the diffusion of… European knowledge.</p><cite>Wood’s Despatch, 19 July 1854, para. 7</cite></blockquote>
+<p>None of this is a claim that the British built no schools. They built a great many, and the universities of 1857 and the colleges that followed them produced the men who would end the Raj. It is the narrower claim that the system they built was designed for a small minority, was financed at a fraction of the cost of the army, and was paid for in part by the decay of a system that already taught a far larger proportion of the population than the new one did for the next eighty years.</p></section>
+<section class="sec" id="s-5-7" data-spy><h3>7. What the revisionists say, and what their critics say</h3>
+<p>The evidence in this part has been used for two different arguments, and both are worth stating in their authors’ own words. Dharampal, who printed the Madras returns, was careful about his object:</p>
+<blockquote><p>The Beautiful Tree is not being presented with a view to decry British rule. Rather, it is the continuation of an effort to comprehend… the reality of the India of this period</p><cite>Dharampal, The Beautiful Tree (1983), Preface</cite></blockquote>
+<p>His own conclusion, at the end of the book, is that the destruction was a requirement of colonial governance rather than an accident:</p>
+<blockquote><p>It was imperative to somehow uproot the Indian indigenous system for the relatively undisturbed maintenance and continuance of British rule.</p><cite>Dharampal, The Beautiful Tree, ch. IX</cite></blockquote>
+<p>Sita Ram Goel, writing from a Hindu perspective, put the same point about motive more briefly, and his sentence has been quoted ever since:</p>
+<blockquote><p>This indigenous system was discarded and left to die out by the British not because its educational capacity was inferior but because it was not thought fit for serving the purpose they had in mind.</p><cite>Sita Ram Goel, Hindu Society Under Siege (1981), ch. 4</cite></blockquote>
+<p>Michel Danino, who has written on the cultural consequences of the conquest, describes the two instruments as working together — the promotion of one kind of learning and the denigration of another:</p>
+<blockquote><p>To achieve their aim, the British rulers followed two lines: on the one hand, they encouraged an English and Christianized education in accordance with the well-known Macaulay doctrine… and on the other hand, they pursued a systematic denigration of Indian culture, scriptures, customs, traditions, crafts, cottage industries, social institutions, educational system…</p><cite>Michel Danino, “Effects of Colonization on Indian Thought” (1999)</cite></blockquote>
+<p>The critics of this school make three points, and they are set out in the next section, because they are about the data rather than about the motive. Dharampal’s reading of the survey returns is disputed by historians who note that he set aside the Bombay data and the record</p>
+<p>after 1840, and who point out that the colonial state did fund some indigenous schools. The figures printed in this part are used as the collectors’ figures, not as his argument; and Goel and Danino write as advocates of a position, which does not make them wrong but does mean their sentences should be read as the case for a side.</p></section>
+<section class="sec" id="s-5-8" data-spy><h3>8. A correction, and a caution</h3>
+<p>One fact in wide circulation needs correcting, because it is repeated in serious books. It is often said that the British replaced Persian with English as the language of the courts in 1837. The statute does not say that. Act XXIX of 1837 provided that:</p>
+<blockquote><p>the vernacular language of those districts shall be substituted for the Persian in judicial proceedings</p><cite>Act XXIX of 1837</cite></blockquote>
+<p>Wood’s Despatch confirms it seventeen years later, in a sentence that makes the position plain: “These languages, and not English, have been put by us in the place of Persian in the administration of justice.” What happened in practice was that Urdu, and later English in the higher courts, displaced the vernaculars that the Act had intended to promote. The distinction matters because it changes the indictment: the state did not impose English on the courts, it withdrew Persian and then let the language of the office decide the rest.</p>
+<p>The caution is about numbers. The surveys of the 1820s and 1830s are the best evidence there is for the extent of indigenous schooling, and they are also the most argued-over statistics in Indian social history. The figures for Madras were collected by district officers over three years, on a form that left the definition of a “school” to the collector. Adam’s hundred thousand is an extrapolation; Leitner’s three hundred thousand is an estimate. The one figure in this part that is a straight count is Adam’s 3,090 scholars in South Behar, and it is worth more than the others for exactly that reason.</p>
+<figure class="tbl"><figcaption>What the surveys counted</figcaption><div class="tbl-scroll"><table><thead><tr><th>Survey</th><th class="num">Year</th><th>Area</th><th>Institutions</th><th>Scholars</th></tr></thead><tbody><tr><td>Munro’s returns</td><td class="num">1822-25</td><td>Madras Presidency</td><td>12,498</td><td>184,110 attending</td></tr><tr><td>Campbell</td><td class="num">1823</td><td>Bellary</td><td>533</td><td>6,338 boys</td></tr><tr><td>Adam (estimate)</td><td class="num">1835</td><td>Bengal and Bihar</td><td>c. 100,000 calculated</td><td>—</td></tr><tr><td>Adam (enumeration)</td><td class="num">1838</td><td>South Behar</td><td>285</td><td>3,090</td></tr><tr><td>Leitner (estimate)</td><td class="num">1882</td><td>Punjab, before annexation</td><td>—</td><td>c. 300,000 calculated</td></tr><tr><td>Leitner (count)</td><td class="num">1882</td><td>Punjab, 1880-81</td><td>—</td><td>157,950</td></tr><tr><td>Hunter Commission</td><td class="num">1883</td><td>Punjab</td><td>13,109</td><td>135,384</td></tr></tbody></table></div></figure></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#part-4"><span>Previous</span>IV</a><a class="pn next" href="#part-6"><span>Next</span>VI</a></nav>
+</article>
+<article class="part" id="part-6" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">VI</div>
+  <p class="part-label">Part VI</p>
+  <h2>Caste, and What the Surveys Recorded</h2>
+  <p class="standfirst"><em>The numbers in the collectors’ returns, the census, and the political use of classification</em></p>
+  <p class="sources"><em>Sources: William Adam’s Third Report (1838); the Madras collectors’ returns of 1822-25 as tabulated by Dharampal in The Beautiful Tree (1983); H. H. Risley, The People of India (1908); B. R. Ambedkar, Annihilation of Caste (1936) and Untouchables (1948); and the historians named in the text.</em></p>
+</header>
+<section class="sec" id="s-6-1" data-spy><h3>1. The question this part is trying to answer</h3>
+<p>There is a proposition in wide circulation in India today: that before the British, education was a monopoly of the upper castes, that the shudras and the untouchables were excluded from it by religious law, and that mass education began with the Raj. The proposition is not false in every respect — Sanskrit learning was in fact concentrated in a small group of Brahmin families, and Adam found exactly that — but as a description of schooling it is contradicted by the surveys that the British themselves commissioned in the 1820s and 1830s, which recorded the caste of every scholar.</p>
+<p>The evidence below is presented for what it is. It is a set of district returns compiled by Company officers who had no interest in defending the caste system and every interest in showing that Indians were uneducated. That is what makes their caste tables worth reading.</p></section>
+<section class="sec" id="s-6-2" data-spy><h3>2. Adam’s South Behar list, 1838</h3>
+<p>Adam’s third report contains the most detailed caste table of the period, for the district of South Behar. Of 3,090 scholars, 172 were Muslim and 2,918 Hindu. The Hindu scholars were distributed as follows: Gandhabanik 540, Magadha 408, Teli 271, Brahman 250, Kayastha 220, Kairi 200, Rajput 150, Kahar 102, with the remainder spread over smaller groups.</p>
+<p>Adam drew the conclusion himself, in a sentence that no later writer has been able to ignore:</p>
+<blockquote><p>we meet here also, for the first time, with three inferior castes, each of which furnishes a larger number of scholars than the Brahman caste.</p><cite>William Adam, Third Report on the State of Education in Bengal, 1838</cite></blockquote>
+<p>Three trading and cultivating castes — the Gandhabanik, the Magadha and the Teli — each had more boys in school than the Brahmins did. Adam’s figures do not show that caste was irrelevant to education. They show something more specific and more interesting: that in the vernacular schools of a Bihar district, the Brahmins were a minority, and that the artisan and trading castes were the majority of the clientele.</p>
+<p>Adam also found the opposite where the subject was Sanskrit. At Burdwan he surveyed a body of 1,358 students of Sanskrit learning, of whom only 62 were non-Brahmin, and concluded that “practically Brahmans monopolize… nearly the whole, of Sanscrit learning”. The two findings belong together. General schooling was broad and caste-mixed; the highest and most prestigious learning was narrowly monopolised. A book that prints only one of Adam’s findings is not reporting Adam.</p></section>
+<section class="sec" id="s-6-3" data-spy><h3>3. The Madras returns, 1822-25</h3>
+<p>The Madras collectors were required to return every scholar under one of five heads: Brahmin, Vysee, Soodra, other castes, and Musalman. Across the presidency the totals were 153,172 male scholars in 11,575 schools, distributed as the table below shows.</p>
+<p>The pattern is not uniform, and the local variation is the most interesting thing in it. In the Tamil districts the twice-born were a small minority of the scholars: 9.6 per cent of the scholars in North Arcot were Brahmins, and 9.6 per cent in South Arcot, against 76.2 per cent Soodra in South Arcot. In Ganjam, in the Oriya country, the Soodras (1,001) outnumbered the Brahmins (808) and the Vysyas (243) put together. In Bellary, in the Kannada country, the Soodras were 2,998 against 1,185 Brahmins. It was only in the Telugu districts that the twice-born were a majority, and there the Brahmin proportion ran from 24 per cent in Cuddapah to 46 per cent in Vizagapatam.</p>
+<figure class="tbl"><figcaption>Caste of male scholars, Madras returns, 1822-25</figcaption><div class="tbl-scroll"><table><thead><tr><th>District</th><th class="num">Brahmins</th><th>Chettris / Rajahs</th><th class="num">Vysyas</th><th class="num">Soodras</th><th class="num">Other castes</th><th class="num">Muslims</th><th class="num">Total</th></tr></thead><tbody><tr><td>Ganjam</td><td class="num">808</td><td>—</td><td class="num">243</td><td class="num">1,001</td><td class="num">886</td><td class="num">27</td><td class="num">2,965</td></tr><tr><td>Bellary</td><td class="num">1,185</td><td>—</td><td class="num">981</td><td class="num">2,998</td><td class="num">1,174</td><td class="num">243</td><td class="num">6,581</td></tr><tr><td>South Arcot</td><td class="num">997</td><td>—</td><td class="num">370</td><td class="num">7,938</td><td class="num">862</td><td class="num">252</td><td class="num">10,419</td></tr><tr><td>Madras Presidency</td><td class="num">29,721</td><td>490</td><td class="num">13,449</td><td class="num">75,943</td><td class="num">22,925</td><td class="num">10,644</td><td class="num">1,53,172</td></tr><tr><td>Presidency, %</td><td class="num">19.4</td><td>0.3</td><td class="num">8.8</td><td class="num">49.6</td><td class="num">15.0</td><td class="num">7.0</td><td class="num">100</td></tr></tbody></table></div></figure>
+<p>These figures come from Dharampal’s tabulation of the collectors’ returns in The Beautiful Tree, and the reader should know two things about them. The first is that the presidency totals have been reproduced by several later writers and agree with each other. The second is that the most widely quoted district figures in this literature — Campbell’s Bellary, usually given as 1,187 Brahmins, 982 Vysyas, 3,024 Soodras and 1,205 of other castes — could not be checked against Campbell’s report as printed for this book, and are marked accordingly. The figures in the table above are the ones the sources support.</p></section>
+<section class="sec" id="s-6-4" data-spy><h3>4. What the numbers do and do not show</h3>
+<p>Three objections are made to this evidence, and two of them are serious.</p>
+<p>The first is that the category “Soodra” in the collectors’ returns does not mean what it means today. The returns were compiled by officers working from the varna scheme in Sanskrit law, and the scheme has only four boxes. The great agricultural and artisan castes of the south — the Vellalars, the Mudaliyars, the Kammas, the Balijas — had to be put somewhere, and they were put in the Soodra box, although they were landowners and taxpayers rather than servile labourers. This is a real distortion, and it cuts in an unexpected direction: it inflates the “Soodra” figure with prosperous castes, which means the returns tell us less about the education of the poor than the raw percentages suggest. It does not restore the Brahmin monopoly, but it does mean that “70 per cent Soodra” is not a statement about the excluded.</p>
+<p>The second objection is about denominators. A caste's share of the scholars means nothing until it is compared with that caste’s share of the population, and the collectors did not return caste-wise population figures. P. Radhakrishnan makes the point exactly: “The number of students from different castes was not related to the population of the respective castes.” On that reading the Madras tables show composition, not access.</p>
+<p>The third objection is the strongest, and it comes from the other side. P. J. Hartog, writing in 1939, called Adam’s hundred thousand schools “the legend of the ‘1,00,000 schools’”, and added that he had “found no evidence that it tried to destroy or uproot what existed”. Both halves of that sentence are worth taking seriously: the estimate is an extrapolation, and the destruction was not a policy but a consequence.</p>
+<p>What survives all three objections is the finding that is hardest to argue with, because it is an enumeration rather than an estimate: in the vernacular schools of South Behar in 1838, the Brahmins were 250 out of 2,918 Hindu scholars, and three “inferior castes” each had more boys in school than they did. Whatever the reservations about the Madras percentages, that is a count, made by a British officer, in a British report, about a district in British India.</p></section>
+<section class="sec" id="s-6-5" data-spy><h3>5. The census, and the invention of a ranking</h3>
+<p>If the surveys of the 1820s recorded a fluid and locally various picture, the census of the late nineteenth century fixed it. The first all-India count was taken in 1871-72, on a non-synchronous basis; the first synchronous census was 1881. By 1901 the operation had become an instrument of classification, and H. H. Risley, who ran it, said so in his own account of the method:</p>
+<blockquote><p>An analysis of the table shows that it includes 2,378 main castes and tribes and 43 races or nationalities… The principle suggested as a basis was that of classification by social precedence as recognized by native public opinion at the present day… it was clearly impossible to draw up any general scheme for the whole of India.</p><cite>H. H. Risley, The People of India (1908)</cite></blockquote>
+<p>The census therefore did two things at once. It enumerated caste — 2,378 of them — and it ranked them, on a principle that Risley</p>
+<p>described as the recognition of native opinion and that his provincial officers administered as a matter of local political weight. A superintendent in 1901 recorded the consequence: “the social status of a caste varies in the different Native States according to its numerical strength and political importance.” A ranking that varies with a caste’s numbers is not a description of ritual purity. It is a description of power, compiled by a state that was in the business of allocating power.</p></section>
+<section class="sec" id="s-6-6" data-spy><h3>6. The two instruments: criminal tribes and martial races</h3>
+<p>The classification had consequences beyond the printed page, and two of them belong in this book because they were applied to whole populations by name.</p>
+<p>The Criminal Tribes Act of 1871 gave a local government power to declare any “tribe, gang or class of persons” to be “addicted to the systematic commission of non-bailable offences”, and to subject its members to registration, restriction of movement and supervision by police. The Act was extended to the whole of India in 1911. How many people it covered is disputed: the common estimate is about two hundred communities, and the Criminal Tribes Enquiry Committee of 1951 put those inside post-independence India at “just below three million”, while the figure of thirteen million in 127 communities that is often quoted cannot be traced to a document. The Act was repealed in 1952, and the communities it had listed were denotified — which is why their descendants are still called the denotified tribes.</p>
+<p>The second instrument was recruitment. From the 1880s the Indian Army reorganised around a theory of “martial races”, which held that some Indian populations were warlike by nature and others, in Field Marshal Roberts’s own words, effeminate:</p>
+<blockquote><p>no comparison can be made between the martial values of a regiment recruited amongst the Ghurkhas of Nepal or the warlike races of Northern India… and those recruited from the effeminate peoples of the South</p><cite>Field Marshal Lord Roberts, Forty-one Years in India (1897), vol. II</cite></blockquote>
+<p>The operational effect was that the Punjab, with under a tenth of the population, supplied over half the army. A theory of hereditary martial character, applied by a state that was recruiting an army, is the clearest</p>
+<p>possible case of colonial classification creating the thing it claimed to describe.</p></section>
+<section class="sec" id="s-6-7" data-spy><h3>7. The political payoff: separate electorates</h3>
+<p>The classification did not stay in the census volumes. Between 1909 and 1935 it was written into the constitution, and this is the part of the story that connects the colonial record to the politics of the present.</p>
+<p>The Indian Councils Act of 1909 — the Morley-Minto reforms — introduced separate electorates for Muslims, on the argument that a minority could not be represented through a joint electorate. The Act of 1919 extended the principle, and the Government of India Act of 1935 extended it further, to Sikhs, Indian Christians, Anglo-Indians and the Depressed Classes. In 1932 the Communal Award of Ramsay MacDonald granted the Depressed Classes separate electorates; Gandhi began a fast against it; and the Poona Pact of September 1932 replaced separate electorates with reserved seats inside a joint Hindu electorate, in an agreement between Gandhi and Ambedkar.</p>
+<p>Two things follow, and both are stated here as facts rather than as judgments. First, the categories that the constitution recognised were the categories the census had built: the Raj took a religious community and a caste and made each of them a constituency with a defined share of seats. Second, the Indian actors were not passive in this. Muslim leaders had demanded separate electorates; Ambedkar accepted reserved seats; Gandhi’s fast was a political act with a political object. The colonial state supplied the machinery of enumeration, and Indian politics decided what to do with it. That is a more accurate description than either of the two versions in circulation — that the British invented communalism, or that they merely recorded what was already there.</p></section>
+<section class="sec" id="s-6-8" data-spy><h3>8. What the record amounts to</h3>
+<p>Three findings, and they pull in different directions.</p>
+<p>First, the colonial surveys are the best evidence we have that schooling in early nineteenth-century India was more widespread and more caste-mixed than the standard account allows. Adam’s South Behar table is a count, and it shows Brahmins in a minority in the vernacular</p>
+<p>schools of a Bihar district. The Madras returns show the same pattern across most of the south, with the caveats about the “Soodra” box and the missing denominators.</p>
+<p>Second, the colonial state did not invent caste, and Ambedkar is the most important witness against that idea. What the Raj did was to enumerate caste, rank it, and then allocate political power by it — and the ranking it printed was a ranking of social precedence, which is to say of power.</p>
+<p>Third, the historians disagree about how much that mattered. Nicholas Dirks argues in Castes of Mind that under British rule caste became “a single term capable of naming and above all subsuming India’s diverse forms of social identity”, through the census’s “enumerative obsessions”. Susan Bayly and Sumit Guha object that Indian identities were being fixed and ranked by states long before the British arrived, and that Mughal administration also froze fluid categories into taxable ones. The narrow claim is the one the evidence supports: the Raj recorded a ranking and then enforced it through law, recruitment and the franchise. Whether it created the ranking is a different question, and the answer to that one is no.</p></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#part-5"><span>Previous</span>V</a><a class="pn next" href="#part-7"><span>Next</span>VII</a></nav>
+</article>
+<article class="part" id="part-7" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">VII</div>
+  <p class="part-label">Part VII</p>
+  <h2>Religion, and What Was Done to Hindus as Hindus</h2>
+  <p class="standfirst"><em>The pious clause, the missionaries, sati, the temple money, and the conversion that did not happen — 1813-1947</em></p>
+  <p class="sources"><em>Sources: the East India Company Act of 1813; Regulation XVII of 1829; the Hindu Widows’ Remarriage Act of 1856; the Religious Endowments Act of 1863; the Indian Penal Code of 1860; the Bengal Army’s own correspondence on the cartridge; the decennial censuses; and the Travancore Temple Entry Proclamation of 1936.</em></p>
+</header>
+<section class="sec" id="s-7-1" data-spy><h3>1. One sentence, two promises</h3>
+<p>The East India Company governed India for a century on the understanding that it did not govern anybody’s religion. The charter of 1813 broke that understanding with a single clause, and the clause is remarkable because it does two opposite things in the same breath. Section XXXII of 53 Geo. III c. 155 provides that it is the duty of the country to promote the interest and happiness of the native inhabitants, and that measures ought to be adopted tending to the introduction among them of useful knowledge and of religious and moral improvement — and then provides that the principles of the British government, on which the natives have relied for the free exercise of their religion, be inviolably maintained.</p>
+<p>That is the whole of Company religious policy in one statute: a licence to evangelise, and a promise of neutrality, in the same section, with no rule for what happens when they collide. Everything in this part of the book is an application of that contradiction.</p>
+<p>The same Act contained the second clause that matters, section 43, which set aside money for Indian learning out of the territorial revenue:</p>
+<blockquote><p>a sum of not less than one lac of rupees in each year shall be set apart and applied to the revival and improvement of literature and the encouragement of the learned natives of India and for the</p></blockquote>
+<blockquote><p>introduction and promotion of knowledge of the sciences among the inhabitants of the British territories in India</p><cite>53 Geo. III c. 155, s. 43, 21 July 1813</cite></blockquote>
+<p>The lakh was a small sum and it was spent, in the event, almost entirely on English instruction after 1835. But the wording is worth keeping, because the first statutory money for Indian education was voted for “the revival and improvement of literature and the encouragement of the learned natives” — the improvement of what existed, not its replacement.</p></section>
+<section class="sec" id="s-7-2" data-spy><h3>2. The missionaries on Hinduism</h3>
+<p>The evangelical case against Hinduism was made in print, in English, by men who lived in Bengal and read Sanskrit, and it is a part of the record that has to be quoted rather than characterised. William Ward of the Serampore mission published a three-volume view of Hindu religion which was the most widely read book of its kind in Britain, and on the subject of sati he wrote:</p>
+<blockquote><p>But what shall we say of the murder of widows on the funeral pile: this too is an act of great piety… the son of this wretched victim kindles the fire in the very face of the mother who gave him birth.</p><cite>William Ward, A View of the History, Literature, and Mythology of the Hindoos, vol. 2, 3rd ed., 1818</cite></blockquote>
+<p>Ward’s register is horror at a rite, argued from Brahminical texts, and it carried into the debates of 1813 and 1829. Alexander Duff of the Church of Scotland, who ran an English school in Calcutta and was one of the most influential voices on Indian education, put the wider charge in his own words and in his own title, whose subtitle was “sketches of the gigantic system of Hinduism, both in theory and in practice”:</p>
+<blockquote><p>Again and again have missionaries of every name expatiated on the degrading and abominable practices of Indian idolatry.</p><cite>Alexander Duff, India, and India Missions (Edinburgh, 1839)</cite></blockquote>
+<p>The object of the missionary critique was not a practice but a religion. That is the difference between the reforming official and the missionary, and it is why the two cannot be treated as one policy. Bentinck legislated against sati while reaffirming non-interference in Hindu</p>
+<p>usage; Duff held the whole system to be the problem.</p></section>
+<section class="sec" id="s-7-3" data-spy><h3>3. Sati: the formula and its exception</h3>
+<p>Regulation XVII of 1829 declared the practice of sati illegal in the Bengal presidency. Its preamble is the most important single paragraph in the history of British religious policy in India, because it states the rule and the exception together:</p>
+<blockquote><p>The practice of suttee, or of burning or burying alive the widows of Hindus, is revolting to the feelings of human nature; it is nowhere enjoined by the religion of the Hindus as an imperative duty… the governor-general in council, without intending to depart from one of the first and most important principles of the system of British government in India, that all classes of the people be secure in the observance of their religious usages so long as that system can be adhered to without violation of the paramount dictates of justice and humanity, has deemed it right to establish the following rules</p><cite>Regulation XVII of 1829, Governor-General in Council, 4 December 1829</cite></blockquote>
+<p>Three things are being done in that sentence. Sati is declared repugnant. It is declared not to be a religious duty, which is a claim about Hindu scripture made by a Christian government. And the general promise of religious neutrality is reaffirmed, with an exception carved out for “the paramount dictates of justice and humanity”. That exception is the whole of the Company’s licence to reform: it could legislate against any usage it could persuade itself was not really religion.</p>
+<p>The reform was real. Sati was practised across northern India, and the Regulation stopped it in the presidency within a few years, at the cost of a petition from the Dharma Sabha in 1830 and a good deal of official anxiety. The argument about it is not whether sati was evil. It is about who had the standing to say so, and what the same government did with the licence once it had established the principle that it could decide what a Hindu practice really meant.</p>
+<p>Not every Indian historian accepts the received account of the practice, and the dissent is worth printing because it argues from the same documents. Meenakshi Jain, in a study of the colonial discourse on sati, holds that it was:</p>
+<blockquote><p>an ‘exceptional act’ performed by a minuscule number of Hindu widows over the centuries</p><cite>Meenakshi Jain, Sati: Evangelicals, Baptist Missionaries and the Changing Colonial Discourse (2016)</cite></blockquote>
+<p>and that its occurrence was:</p>
+<blockquote><p>exaggerated in the nineteenth century by Evangelicals and Baptist missionaries eager to Christianize and Anglicize India</p><cite>Meenakshi Jain, Sati (2016)</cite></blockquote>
+<p>Her book is reported to argue from the government’s own registry of 1815-28 that most recorded cases occurred in Bengal, a region not historically associated with the rite. The argument is contested: the registry is the same document that other historians read as evidence of a practice both widespread and increasing, and her study does not address whether sati was voluntary or compulsory, which leaves open the question of what was being counted. What her work does establish, and what this book prints, is that the incidence of sati was a colonial question as well as a Hindu one — that the men who legislated against it were also the men who publicised it, and that the number in circulation was theirs.</p></section>
+<section class="sec" id="s-7-4" data-spy><h3>4. Widow remarriage, 1856</h3>
+<p>Twenty-seven years later the Company used the same instrument in the opposite direction. The Hindu Widows’ Remarriage Act of 1856 legalised the remarriage of Hindu widows, and its preamble is a small masterpiece of the legislator’s art, because it overrides established custom by claiming to restore true religion:</p>
+<blockquote><p>Whereas it is known that, by the law as administered in the Civil Courts established in the territories in the possession and under the Government of the East India Company, Hindu widows with certain exceptions are held to be, by reason of their having been once married, incapable of contracting a second valid marriage… And whereas many Hindus believe that this imputed legal incapacity, although it is in accordance with established custom, is not in accordance with a true interpretation of the precepts of their religion</p><cite>Hindu Widows’ Remarriage Act XV of 1856, preamble, 25 July 1856</cite></blockquote>
+<p>“Although it is in accordance with established custom, [it] is not in accordance with a true interpretation of the precepts of their religion.” The state has now taken over the office of interpreting Hinduism, in order to reform it, on behalf of Hindus who are said to believe something the preamble does not name. Ishwar Chandra Vidyasagar had campaigned for the Act and drafted much of its reasoning; the initiative was Indian. But the authority that enacted it was the Company’s, and the Act is a precedent for the proposition that the state, and not the community, decides what a religion requires.</p></section>
+<section class="sec" id="s-7-5" data-spy><h3>5. The temple money</h3>
+<p>Alongside the reforming statutes there is a quieter record, of money. From Regulation XIX of 1810 the Company’s revenue officers administered the endowments of Hindu temples and Muslim mosques — the lands granted for their support, and the rents and produce arising from them. In 1863 the Crown divested itself of that management by the Religious Endowments Act, whose preamble states the position the government had been in for fifty-three years:</p>
+<blockquote><p>An Act to enable the Government to divest itself of the management of Religious Endowments. Whereas it is expedient to relieve the Boards of Revenue, and the local Agents… from the duties imposed on them by Regulation XIX, 1810… (for the due appropriation of the rents and produce of lands granted for the support of Mosques, Hindu Temples, Colleges and other purposes</p><cite>Religious Endowments Act XX of 1863, preamble, 10 March 1863</cite></blockquote>
+<p>The importance of that dry preamble is that it is an admission of fact. The government of India had been collecting and disbursing the revenues of Hindu temples for half a century, through its revenue officers, as part of the business of land revenue. Whether it did so well or ill is a question the records could answer and this book does not; what the Act establishes is that the endowments of Hindu worship passed through the hands of the state, and that the state eventually decided it should not be holding them.</p></section>
+<section class="sec" id="s-7-6" data-spy><h3>6. The state also protected worship</h3>
+<p>It would be false to this record to leave the impression that the nineteenth-century state was uniformly hostile to Hindu religion, and the Indian Penal Code of 1860 is the proof. Chapter XV, “Of Offences relating to Religion”, created a general criminal offence of insulting religion, and section 295 is its core:</p>
+<blockquote><p>Whoever destroys, damages or defiles any place of worship, or any object held sacred by any class of persons with the intention of thereby insulting the religion of any class of persons… shall be punishable with imprisonment of either description for a term which may extend to two years, or with fine, or with both.</p><cite>Indian Penal Code, 1860, s. 295</cite></blockquote>
+<p>Sections 296 to 298 extend the protection to disturbing worship, trespassing on burial places, and wounding religious feelings. This is the first general criminal law in Indian history to protect Hindu (and Muslim, and every other) worship by statute, and it is still in force. The same state that legislated against sati, and administered temple revenues, made it a crime to defile a temple. Any account of the Raj and Hinduism that omits this is not a record of the period; it is a selection from it.</p></section>
+<section class="sec" id="s-7-7" data-spy><h3>7. The cartridge</h3>
+<p>The event that turned religious grievance into mutiny is usually told as a rumour. It was not a rumour; it was a foreseeable risk that the Company’s own staff had minuted three years in advance. In December 1853 the Adjutant-General of the Bengal Army wrote:</p>
+<blockquote><p>unless it be known that the grease employed in these cartridges is not of a nature to offend or interfere with the prejudices of caste, it will be expedient not to issue them for test to Native corps, but to European soldiers only to be carried in pouch.</p><cite>Col. Henry Tucker, Adjutant-General, Bengal Army, December 1853</cite></blockquote>
+<p>The circular of 29 January 1857 then specified that “only the tallow of sheep or goats is to be employed, that of swine and cows being most carefully excluded” — a specification that presupposed the problem. Whether the cartridges actually issued were greased with beef or pork fat has never been settled; whether the sepoys believed they were is not in doubt, and neither is the fact that the men who ordered them had</p>
+<p>been warned that the belief would be enough.</p></section>
+<section class="sec" id="s-7-8" data-spy><h3>8. The conversion that did not happen</h3>
+<p>The most surprising figure in the whole of this part is the one that measures the missionary achievement. After a century of licensed mission, of schools, of hospitals and of preaching, the Christian share of the population of the subcontinent was under two per cent:</p>
+<p>In 1881, at the first synchronous census, there were 1,778,000 Christians in the subcontinent, or 0.71 per cent of the population. In 1901, 2,776,000, or 0.98 per cent. In 1941, 7,427,000, or 1.91 per cent. In post-partition India the figures were 2,744,000 (1.15 per cent) in 1901 and 6,953,000 (2.18 per cent) in 1941.</p>
+<p>Those are small numbers, and they are the right answer to a large claim. Christianity grew, and in some regions — Travancore, the Punjab, the north-east — it grew substantially, often among groups at the bottom of the caste order, for reasons that had as much to do with the mission school and the mission hospital as with doctrine. But the conversion of India, which the Serampore missionaries announced as their object in 1813, did not happen: after a hundred and twenty-eight years the Christian community of the subcontinent was still under two per cent of its people. A government that governed for a century without converting the population is not well described as a machine for forced conversion.</p></section>
+<section class="sec" id="s-7-9" data-spy><h3>9. Who reformed Hinduism?</h3>
+<p>The last question in this part is the one that the Indian argument has been about for a hundred and fifty years, and it can be put exactly. If sati was ended by British statute and widow remarriage legalised by British statute, was it British rule that reformed Hinduism?</p>
+<p>The case against is that the reforms were Indian in origin and colonial in execution. Vidyasagar drafted the widow-remarriage case; Ram Mohan Roy campaigned against sati; the movements that changed Hindu practice in the nineteenth century — Brahmo, Arya, Prarthana Samaj, the Sri Narayana movement in Kerala — were Indian and largely anti-colonial. And when a Hindu state came to do the thing that the Raj</p>
+<p>never did, it did it by itself: the Maharaja of Travancore’s Temple Entry Proclamation of 12 November 1936, the first state act opening temples to all castes, was issued by a princely ruler, not by the British.</p>
+<blockquote><p>solicitous that non of Our Hindu subjects should, by reason of birth or caste or community, be denied the consolations and solace of the Hindu faith, We have decided and hereby declare, ordain and command that… there should henceforth be no restriction placed, on any Hindu by birth or religion on entering or worshipping at the temples controlled by Us and Our Government.</p><cite>Temple Entry Proclamation of the Maharaja of Travancore, 12 November 1936</cite></blockquote>
+<p>The case for the other side is that the colonial state did things no Indian ruler had done and few were proposing to do — abolished sati in its territories, legalised widow remarriage, and made the defilement of a place of worship a crime — and that it did them against organised Hindu opposition, with the Dharma Sabha’s petition of 1830 on the record.</p>
+<p>Ambedkar, who had no interest in defending either side, is the sharpest witness on the question, and he denies the British claim:</p>
+<blockquote><p>The record of the British Government, in the matter of social reform,… to say the least, very halting and very disappointing.</p><cite>B. R. Ambedkar, The Untouchables and the Pax Britannica</cite></blockquote>
+<p>And he was equally unimpressed by the Indian reform that followed, writing in 1945 of the temple-entry campaign at its most famous shrine:</p>
+<blockquote><p>The Guruvayur temple still remains closed to the Untouchables but Mr. Gandhi has not fulfilled his vow of going on, fast.</p><cite>B. R. Ambedkar, What Congress and Gandhi have done to the Untouchables (1945)</cite></blockquote>
+<p>The honest summary is that the Raj neither reformed Hinduism nor left it alone. It legislated at the edges, protected worship by criminal law, administered temple money, and licensed missionaries who spent a century converting under two per cent of the population. The great changes in Hindu practice came from Hindus, and the strongest indictment of the Raj’s record on caste comes not from a British critic but from Ambedkar.</p></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#part-6"><span>Previous</span>VI</a><a class="pn next" href="#part-8"><span>Next</span>VIII</a></nav>
+</article>
+<article class="part" id="part-8" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">VIII</div>
+  <p class="part-label">Part VIII</p>
+  <h2>Labour</h2>
+  <p class="standfirst"><em>Indenture, the penal contract, and the voyage — 1834-1917</em></p>
+  <p class="sources"><em>Sources: the Calcutta Committee of Enquiry of 1838-39; the pamphlet literature of the British and Foreign Anti-Slavery Society, 1840; the Workmen’s Breach of Contract Act of 1859 and the Assam labour reports; the Salsette inquiry of 1858; and M. K. Gandhi’s statements of 1917.</em></p>
+</header>
+<section class="sec" id="s-8-1" data-spy><h3>1. What indenture was</h3>
+<p>When slavery was abolished in the British Empire in 1833, the plantations of Mauritius, Demerara, Trinidad and Fiji lost their labour force, and the sugar economy of the empire was faced with a shortage that its owners regarded as an emergency. The solution was a contract: an Indian labourer would agree, before a magistrate, to serve for five years in a colony, in return for passage, wages and a return passage. The contract was enforceable by criminal law, which is the difference between a contract and a labour system. Between 1834 and 1917 about a million Indians went out under it, to Mauritius, Natal, Fiji, Trinidad, British Guiana, Surinam and Reunion.</p>
+<p>The system’s defenders called it free emigration. Its opponents called it a new slavery, and the argument turned on two facts that the record settles: how the labourers were recruited, and what happened when they tried to leave.</p></section>
+<section class="sec" id="s-8-2" data-spy><h3>2. The Hill Coolies, 1838</h3>
+<p>The first scandal was in the recruitment. In 1838 the Calcutta Committee of Enquiry took evidence on the emigration of “hill coolies” to Mauritius and the West Indies, and what it heard was that the recruiting was done by kidnapping. Dwarkanath Tagore, a Calcutta magistrate and one of the most substantial Indian merchants of the day, gave evidence under oath on 9 November 1838 about a case that had come before him:</p>
+<blockquote><p>his brother was kept in confinement by the Duffadars with the view of being sent to the Mauritius.</p><cite>Dwarkanath Tagore, evidence to the Calcutta Committee of Enquiry, 9 November 1838</cite></blockquote>
+<p>A British and Foreign Anti-Slavery Society pamphlet of February 1840 summarised the committee’s findings in language its authors intended to be damning, and were entitled to use:</p>
+<blockquote><p>the trade of kidnapping Coolies had been extensively carried on, and that prison depôts had been established in the villages near Calcutta for the security of the wretched creatures</p><cite>British and Foreign Anti-Slavery Society pamphlet, February 1840</cite></blockquote>
+<p>Emigration was suspended in 1838 as a result, and resumed in 1842 under licence and supervision. The supervision improved the paperwork. It did not change the structure: a recruit who could not read the contract, signed it before an official in a language he did not know, in a district where the recruiter was paid per head.</p></section>
+<section class="sec" id="s-8-3" data-spy><h3>3. The abolitionist case</h3>
+<p>The strongest contemporary statement that indenture was slavery under another name came from Daniel O’Connell, the Irish leader who had campaigned for emancipation, at the anti-slavery convention of 1840:</p>
+<blockquote><p>I am fully persuaded that you might as well proclaim the slave trade again as proclaim the admission of the Hill Coolies into our West India colonies</p><cite>Daniel O’Connell, anti-slavery convention, 1840</cite></blockquote>
+<p>O’Connell’s sentence survives in quotation in a modern study rather than in a printed contemporary report, and is given here with that caveat. The substance of the abolitionist case did not depend on him: it was that a five-year contract enforceable by imprisonment, entered into by a person who could not read it, in a colony where he had no rights and no means of return, is servitude whatever the statute calls it. The system’s defenders answered that the labourer was better off than in India. Both propositions can be true, and the second does not answer the first.</p></section>
+<section class="sec" id="s-8-4" data-spy><h3>4. The penal contract</h3>
+<p>The mechanism that made indenture work was the penal clause. Under the Workmen’s Breach of Contract Act of 1859 and the Inland Emigration Act of the same year, a labourer who left an Assam tea garden before his contract expired could be arrested and imprisoned. The Chief Commissioner of Assam described what the Act did not require, in a passage that reads like a prosecutor’s summary:</p>
+<blockquote><p>A contract may be enforced under this Act, though it is not in writing… though there is no proof that the labourer understood the terms of the engagement</p><cite>Chief Commissioner of Assam, on the Workmen’s Breach of Contract Act (XIII of 1859)</cite></blockquote>
+<p>The managers of the gardens held magisterial powers of arrest until 1908. A five-year contract, in a district weeks from the labourer’s home, enforced by the employer’s own power of arrest, is the definition of a bonded labour system, and it was the legal foundation of the Assam tea industry — an industry whose product is still in every kitchen in Britain.</p></section>
+<section class="sec" id="s-8-5" data-spy><h3>5. The voyage</h3>
+<p>The mortality on the ships was the argument that finally moved the Government of India. The inquiry into the Salsette, which sailed from Calcutta to Trinidad in March 1858, established that:</p>
+<blockquote><p>In March 1858 the Salsette sailed from Calcutta to Trinidad with 324 Indian indentured laborers… During the Salsette’s four-month-long voyage, 124 emigrants lost their lives</p><cite>the Salsette inquiry of 1858</cite></blockquote>
+<p>One hundred and twenty-four deaths out of three hundred and twenty-four, on a voyage of four months. For comparison, the Alnwick Castle carried 478 labourers to the same destination in 1862 and lost five. The range between those two voyages is the point: the mortality was not a fact of the sea, it was a fact of the ship, the crowding, the water and the doctor. Regulations followed, and the death rate fell. It did not fall to nothing.</p></section>
+<section class="sec" id="s-8-6" data-spy><h3>6. 1917</h3>
+<p>The campaign that ended indenture was run from India, by Gandhi, between 1915 and 1917, and it succeeded because it made the system visible to the Indian public. Gandhi’s demand was not for better</p>
+<p>conditions but for abolition:</p>
+<blockquote><p>Substitute or no substitute, we are entitled for the sake of our own honour and reputation… to the unconditional abolition of this last remnant of slavery.</p><cite>M. K. Gandhi, Statement on Abolition of Indentured Labour, after 7 February 1917</cite></blockquote>
+<p>And in October 1917, speaking in Bombay after the inquiry into Fiji by C. F. Andrews and W. W. Pearson, he put the case in the terms that the Girmitiya themselves used:</p>
+<blockquote><p>However protected that system may be, it still remained a state bordering upon slavery.</p><cite>M. K. Gandhi, “The Iniquities of the Indenture System”, Empire Theatre, Bombay, 30 October 1917</cite></blockquote>
+<p>Emigration was stopped in 1917 and formally abolished in 1920. The people who had gone out stayed: they are the ancestors of the Indian communities of Fiji, Trinidad, Guyana, Surinam, Mauritius, Natal and Reunion, whose position in those countries is one of the longest consequences of British rule in India, and one of the least taught in Britain.</p></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#part-7"><span>Previous</span>VII</a><a class="pn next" href="#part-9"><span>Next</span>IX</a></nav>
+</article>
+<article class="part" id="part-9" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">IX</div>
+  <p class="part-label">Part IX</p>
+  <h2>The Indian Answer</h2>
+  <p class="standfirst"><em>What the critics said, and what the historians still argue — 1867-2022</em></p>
+  <p class="sources"><em>Sources: Dadabhai Naoroji, Poverty and Un-British Rule in India (1901); R. C. Dutt, The Economic History of India (1901); M. K. Gandhi, Hind Swaraj (1909); Jawaharlal Nehru, The Discovery of India (1946); B. R. Ambedkar, The Untouchables and the Pax Britannica; Utsa Patnaik; Shashi Tharoor; Tirthankar Roy; and David Washbrook.</em></p>
+</header>
+<section class="sec" id="s-9-1" data-spy><h3>1. Naoroji, and the arithmetic of the indictment</h3>
+<p>The Indian answer to the British record began as a calculation, and the calculation was made by a man who had been a professor of mathematics in Bombay before he became a businessman in London. Dadabhai Naoroji’s book states its thesis in its title and then states it again in its introduction, in case anyone had missed it:</p>
+<blockquote><p>The title of the book is ‘POVERTY AND UN-BRITISH RULE IN INDIA,’ i.e., the present system of government is destructive and despotic to the Indians and un-British and suicidal to Britain.</p><cite>Dadabhai Naoroji, Poverty and Un-British Rule in India (1901), Introduction</cite></blockquote>
+<p>And the number that carried the argument, stated with its method in the author’s own words:</p>
+<blockquote><p>making now the evil of the ‘bleeding’ and impoverishing drain by the foreign dominion nearly or above £30,000,000 a year… If the profits of exports and freight and insurance, which are not accounted for in the official statistics, be considered, the present drain will be nearer forty than thirty millions</p><cite>Naoroji, Poverty and Un-British Rule in India (1901)</cite></blockquote>
+<p>Naoroji’s importance is not that he was right about the figure — the figure is contested, and Part II sets out how — but that he made the</p>
+<p>argument falsifiable. He worked from the government’s own trade accounts, published his additions to them, and invited refutation. A moral case that can be checked by arithmetic is a different kind of weapon from a grievance, and the national movement used it for fifty years.</p></section>
+<section class="sec" id="s-9-2" data-spy><h3>2. Dutt’s verdict</h3>
+<p>Romesh Chunder Dutt had been a civil servant in the very administration he indicted, retiring as Commissioner of Burdwan. His Economic History of India, published in 1901, is the fullest statement of the nationalist case by a man who had collected the revenue himself, and its opening pages are a verdict on the century:</p>
+<blockquote><p>Amidst signs of progress and prosperity from all parts of the Empire, India alone presented a scene of poverty and distress. A famine, the most intense and the most widely extended yet known, desolated the country in 1897… Increasing wealth, prospering industries and flourishing agriculture had not followed the flag of England in her greatest dependency.</p><cite>R. C. Dutt, The Economic History of India, vol. 2 (1901)</cite></blockquote>
+<p>And the sentence that makes the comparison which is the whole of his argument:</p>
+<blockquote><p>Famines are a thing of the past in Western Europe; in India every generation, every period of twenty years, has its tale of distress to tell.</p><cite>R. C. Dutt, England and India (1897), quoted in The Economic History of India, vol. 1</cite></blockquote>
+<p>That is the strongest form of the indictment, and it is worth noticing what it does not say. It does not say that India was rich before the British and poor after — Dutt knew too much economic history for that. It says that the same century which saw famine disappear from western Europe saw it recur in India every twenty years, and that the difference was policy.</p></section>
+<section class="sec" id="s-9-3" data-spy><h3>3. Gandhi: not the English, but the civilisation</h3>
+<p>Gandhi’s Hind Swaraj is not an economic history and it is constantly misquoted, in both directions. What it says is more radical than the nationalist case and less anti-British, because the indictment falls on</p>
+<p>industrial civilisation rather than on the English as a people:</p>
+<blockquote><p>It is my deliberate opinion that India is being ground down, not under the English heel, but under that of modern civilization. It is groaning under the monster’s terrible weight.</p><cite>M. K. Gandhi, Hind Swaraj, ch. VIII, 1909</cite></blockquote>
+<p>On the destruction of the handicrafts he is specific, and personal, and the passage is the one that is most often paraphrased into a sentence he did not write:</p>
+<blockquote><p>When I read Mr. Dutt’s Economic History of India, I wept; and as I think of it again my heart sickens. It is machinery that has impoverished India. It is difficult to measure the harm that Manchester has done to us.</p><cite>M. K. Gandhi, Hind Swaraj, ch. XIX, 1909</cite></blockquote>
+<p>“The bones of the cotton weavers are bleaching the plains of India” is not Gandhi’s sentence. It is Lord William Bentinck’s, from the Governor-General’s report of 1834-35, and Nehru quotes it correctly as such. The misattribution is worth correcting because it matters: the most damning description of what the industrial revolution did to Bengal was written by the British Governor-General, not by the Indian who wept over it.</p></section>
+<section class="sec" id="s-9-4" data-spy><h3>4. Nehru’s concession</h3>
+<p>Nehru’s Discovery of India, written in prison in 1944-46, is the moderate nationalist position, and its honesty is what makes it useful. He concedes the global force of the new technique and indicts the Raj for what it withheld:</p>
+<blockquote><p>To some extent this was inevitable as the old manufacturing came into conflict with the new industrial technique. But it was hastened by political and economic pressure and no attempt was made to apply the new techniques to India.</p><cite>Jawaharlal Nehru, The Discovery of India (1946)</cite></blockquote>
+<p>That sentence concedes the strongest point the revisionists make — that the mechanisation of textiles would have damaged Indian handicrafts whoever governed India — and then makes the narrower charge that survives the concession: that no attempt was made to bring</p>
+<p>the new technique to India, that the tariff policy was designed to prevent it, and that the educational and industrial policy of the Raj was not directed to it. It is a smaller claim than Dutt’s and harder to answer.</p></section>
+<section class="sec" id="s-9-5" data-spy><h3>5. Ambedkar’s denial</h3>
+<p>The most important Indian critic of the nationalist case about British rule was Ambedkar, and he attacked it from the left. He denied that British rule had been a period of reform, in a work whose title sets the question: was there a Pax Britannica for the untouchable?</p>
+<blockquote><p>The record of the British Government, in the matter of social reform,… to say the least, very halting and very disappointing.</p><cite>B. R. Ambedkar, The Untouchables and the Pax Britannica</cite></blockquote>
+<p>And he denied that Congress’s reform movement had done better, in 1945, when the temple-entry campaign had been running for a decade:</p>
+<blockquote><p>The Guruvayur temple still remains closed to the Untouchables but Mr. Gandhi has not fulfilled his vow of going on, fast.</p><cite>B. R. Ambedkar, What Congress and Gandhi have done to the Untouchables (1945)</cite></blockquote>
+<p>Ambedkar’s position is the one that the simple versions of this history cannot accommodate. He held that British rule was an alien despotism, that it had done very little for the untouchables, that it had done more for them than Congress had, and that the transfer of power in 1947 would hand them to a Hindu majority that had not yet admitted them to a temple. All four propositions are in his writings, and a book about what the British did to Hindus that does not carry his voice is a book about what the British did to caste Hindus.</p></section>
+<section class="sec" id="s-9-6" data-spy><h3>6. The Indian historians, by position</h3>
+<p>The Indian argument about British rule is not one argument, and the labels used for its participants in public debate do not match what they actually wrote. This section sets out the positions in the authors’ own words, so that the reader can see who is where.</p>
+<p>The nationalist history written against the official history is represented by R. C. Majumdar, who began his History of the Freedom Movement with a preface announcing that he had written it free of Government</p>
+<p>sponsorship:</p>
+<blockquote><p>I have approached the subject from a strictly historical point of view. It is an ominous sign of the time that Indian history is being viewed in official circles in the perspective of recent politics.</p><cite>R. C. Majumdar, History of the Freedom Movement in India, vol. I, Preface</cite></blockquote>
+<p>Majumdar was equally willing to disagree with his own side, and his verdict on 1857 is a warning against reading any of these positions as simply patriotic:</p>
+<blockquote><p>I have tried to show, with the help of the details given, that it was neither ‘first’, nor ‘national’, nor ‘a war of independence.’</p><cite>Majumdar, History of the Freedom Movement in India, vol. I, Preface</cite></blockquote>
+<p>The school that went to the archives rather than to the pamphlets is represented by Dharampal, who printed the Madras returns of 1822-25, and whose book begins with a disclaimer worth printing here because it is the reason his evidence is usable:</p>
+<blockquote><p>The Beautiful Tree is not being presented with a view to decry British rule. Rather, it is the continuation of an effort to comprehend, to the extent it is possible for this author, through material of this kind… the reality of the India of this period</p><cite>Dharampal, The Beautiful Tree (1983), Preface</cite></blockquote>
+<p>A compiler who says he is not making an indictment, and then prints the collectors’ own figures, is a better witness than one who begins with the verdict — which is why Part V of this book is built on his tables rather than on his conclusions. Those conclusions are quoted there, with Sita Ram Goel’s and Michel Danino’s, and they are unsparing: the indigenous system, in Goel’s words, was “discarded and left to die out by the British not because its educational capacity was inferior but because it was not thought fit for serving the purpose they had in mind.”</p>
+<p>Danino’s subject is the afterlife of the doctrine, and he quotes the sentence that did the work:</p>
+<blockquote><p>ever since Thomas Babington Macaulay… declared that traditional Indian knowledge consists of ‘false History, false Astronomy, false Medicine... in company with a false religion’, many Indian academics and intellectuals have implicitly or explicitly accepted that knowledge from the West is the real thing.</p><cite>Michel Danino, “Was India’s</cite></blockquote>
+<blockquote><p>knowledge elitist?”, The New Indian Express, 31 December 2018</p></blockquote>
+<p>The centrist position is the hardest to summarise and the easiest to misrepresent, because it refuses both verdicts. Ramachandra Guha put the state of the debate in a review of a book on agrarian conquest:</p>
+<blockquote><p>In recent years, our understanding of what the British did (or did not do) in this country has been shaped by ideologues rather than scholars. Born-again patriots produce the Jallianwala Bagh massacre and the Bengal famine as final and conclusive proof that colonialism damaged and deeply degraded India. Latter-day nostalgists answer by holding up the railways as Exhibit A, and the universities as Exhibit B, of how the ruler from afar elevated and educated India.</p><cite>Ramachandra Guha, review of Neeladri Bhattacharya, The Great Agrarian Conquest (2018)</cite></blockquote>
+<p>Guha is not neutral between the two, and in an earlier essay he stated his own weighting:</p>
+<blockquote><p>in criticizing the British we must also think of what good they brought us, even if this was mostly by accident rather than design… when we dispassionately consider the alternatives, it must be said that we could have done a lot worse.</p><cite>Ramachandra Guha, “Last Words on the Raj”, The Telegraph, 3 September 2005</cite></blockquote>
+<p>That is a position this book does not adopt but does print, because a reader who has not seen it has not seen the argument. The answer to it is in Part IV, which prints Dyer’s own statement, and in Part III, which prints the Famine Commission on why it could not count the dead.</p>
+<p>The Marxist historians of India are, on the record, the most systematic critics of British rule, which is the opposite of what is often assumed in the public argument. Bipan Chandra put the drain at the centre of the nationalist case:</p>
+<blockquote><p>The focal point of the nationalist critique of colonialism was the drain theory… Modern colonialism was inseparable from the drain.</p><cite>Bipan Chandra and others, India’s Struggle for Independence (1988), ch. 7</cite></blockquote>
+<p>And Irfan Habib put colonial plunder at the origin of capitalism itself:</p>
+<blockquote><p>colonialism, in its harshest forms, was not a mere attendant process to the rise of capitalism, it was one of its basic, inescapable premises.</p></blockquote>
+<blockquote><p>— Irfan Habib, “Capitalism in History”, Social Scientist (1995)</p></blockquote>
+<p>So the positions do not sort the way the labels suggest. The economic indictment of the Raj was built by liberals and Marxists — Naoroji, Dutt, Chandra, Habib, Patnaik — and the scepticism about it comes from Tirthankar Roy, an economic historian, and from David Washbrook, a historian of south India who is neither a defender of the empire nor a denier of its costs. The centre and the right of Indian historiography contribute something different in kind: not the balance of payments but culture, education and religion, and they are strongest exactly there — on the schools (Part V) and on the construction of the sati question (Part VII).</p>
+<p>Two cautions about the school this section has introduced. Dharampal’s reading of the survey data is contested by historians who note that he set aside the Bombay returns and the record after 1840, and who point out that the colonial state did fund some indigenous schools. And Goel and Danino write as advocates of a position, which does not make them wrong but does mean their sentences should be read as the case for a side. The same rule applies to them as to Roy and to Tharoor: the document is the evidence, and the historian is the guide.</p></section>
+<section class="sec" id="s-9-7" data-spy><h3>7. The quarrel today</h3>
+<p>The argument that Naoroji began is now conducted in numbers, and the numbers do not measure the same thing. Part II sets out the arithmetic; three points about the present state of the quarrel belong here.</p>
+<p>The largest figure in circulation is Utsa Patnaik’s: £9.2 trillion, or about $45 trillion, for the period 1765-1938, computed by taking India’s export surplus as the measure and compounding it at five per cent to 2016. It is not a sum that was taken out of India and stored; it is what that sum would be worth today if it had been invested at compound interest, which is a legitimate thing to calculate and a misleading thing to describe as money “drained”. Patnaik states her method, which is the most that can be asked.</p>
+<p>The most quoted figure is Shashi Tharoor’s: that India had 23 per cent of the world economy in the eighteenth century and just over 3 per cent when the British left. Maddison’s series gives 24.5 per cent for 1700 and</p>
+<p>4.2 per cent for 1950, so Tharoor’s numbers are in the right region and are not the same numbers; the “23 per cent” is a share of world GDP at one date and the “24.5 per cent” of manufacturing at another, and treating them as one series is the error his critics have fastened on.</p>
+<p>The sharpest rejection is Tirthankar Roy’s, and it is a rejection of method rather than of fact:</p>
+<blockquote><p>Patnaik has revived the debate. Historians should welcome the attempt if it brings new data or methods. Patnaik does neither. Her claim continues to be based on dreadfully bad economics and is still untestable… the very thing the number measures cannot be defined.</p><cite>Tirthankar Roy, “Did the British loot India?”, 2 November 2022</cite></blockquote>
+<p>Roy’s own account is that Indian poverty came from low and stagnant agricultural yields, that the great majority of Indians were peasants who never made a textile, and that a drain computed on the export surplus cannot explain a poverty that predates and outlasts it. His calculation of the tax-financed transfer is nearer 0.08 per cent of Bengal’s income over a decade. He does not deny that Britain took wealth; he denies that the taking explains the poverty.</p></section>
+<section class="sec" id="s-9-8" data-spy><h3>8. What the record amounts to</h3>
+<p>This book has printed the state’s own documents on eight subjects, and they do not all point the same way. Some conclusions are as solid as the archive allows.</p>
+<p>The revenue was collected through famines, and the Company’s own letters say so. Annexation proceeded by manufactured legal form, and the Doctrine of Lapse is in the minute that invented it. Indenture was a penal contract system that kidnapped its recruits in 1838 and killed 124 of 324 on one ship in 1858. The indigenous schools were counted by British officers, and the caste tables they compiled do not show the monopoly that is now assumed. Famines killed millions under a doctrine that feared relief more than death, and the doctrine is printed in the reports of the commissions that applied it. Jallianwala Bagh was 1,650 rounds fired into a confined crowd, and the officer who ordered it said in writing that he intended a moral effect on a province.</p>
+<p>Other conclusions are less solid, and this book has said so where it could. There is no official total for the killed in 1857-58. The death toll of 1943 is a range between one and two million with a disputed figure of 3.5 million outside it. The size of the drain depends on what is counted and at what rate it is compounded. The extent of deindustrialisation is contested by serious historians who accept that a decline happened. The claim that the drain caused Indian poverty is not established, and the claim that it transferred wealth is.</p>
+<p>And one conclusion cuts against the way this history is usually told in both countries. The Raj was not a machine for converting Hindus or for destroying their religion. It legislated against sati and for widow remarriage, made the defilement of a temple a crime, administered temple revenues for half a century, licensed missionaries who converted under two per cent of the population, and left the reform of Hindu practice to Hindus — while classifying caste in a census, ranking it, recruiting by it, and writing it into the constitution as the basis of the franchise. What it did to Hindus as Hindus was less than the rhetoric on either side claims. What it did to them as taxpayers, as peasants, as weavers, as labourers and as subjects of a state that would not spend money to keep them alive is in the documents printed here, in its own words.</p></section>
+<section class="sec" id="s-9-9" data-spy><h3>9. A note on the text</h3>
+<p>This volume was assembled from printed sources, most of them digitised, and its rule has been to quote only what could be read in the document named. Four things should be said about the limits of that rule.</p>
+<p>First, seven passages are quoted at second hand, from a modern work that prints them, because the underlying document could not be retrieved: Cracklow’s letter on blowing from guns, O’Connell’s sentence of 1840, the Chief Commissioner of Assam on the penal contract, the Salsette figures, the Directors’ despatch of 1771, the Company’s 1773 minute on opium, and Meenakshi Jain’s two sentences on sati, which come from a review that prints them because the book itself could not be read here. Each is marked in the text or in the note above it.</p>
+<p>Second, three statements in wide circulation have been corrected here. The “bones of the cotton weavers” is Bentinck’s sentence, not Gandhi’s. The Act of 1837 substituted the vernacular, not English, for Persian in the courts. And the Bellary caste figures usually quoted — 1,187 Brahmins against 3,024 Soodras — could not be checked against Campbell’s report as printed, and are marked as unverified; the figures printed in Part VI are the ones the sources support.</p>
+<p>Third, the mortality figures are the officials’ own estimates, not counts, and the reports say so. Where a commission could not state a figure — the Famine Commission of 1898 on the deaths of 1896-97 — this book prints its admission instead of supplying a number.</p>
+<p>Fourth, the historians’ quarrel is printed rather than resolved. Naoroji, Dutt, Gandhi, Nehru and Ambedkar disagree with each other; Patnaik, Tharoor, Roy and Washbrook disagree with each other; Dirks, Bayly and Guha disagree about caste. Where they disagree, both positions are given, and the reader is left with the documents.</p></section>
+<nav class="partnav" aria-label="Part navigation"><a class="pn prev" href="#part-8"><span>Previous</span>VIII</a><a class="pn next" href="#colophon"><span>Next</span>Colophon</a></nav>
+</article>
+      <footer class="colophon" id="colophon">
+        <h2>Colophon</h2>
+        <p>This is a free reading edition, set from the source PDF of <em>The Ledger and the Sword</em> (67 pages, nine parts). The text is reproduced unchanged; the five tables — annexations, India’s share of world output, famine tolls, the school surveys and the Madras caste returns — have been rebuilt as HTML tables. Italic passages are quotations as set in the original.</p>
+        <p>No account, paywall or tracking. The whole book is in this one file, so it works offline.</p>
+        <p class="stamp">build 1 · 9 December 2026</p>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<button class="totop" id="totop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var body=document.body, bar=document.getElementById('bar'), pct=document.getElementById('pct'),
+      tbNow=document.getElementById('tbNow'), side=document.getElementById('sidebar'),
+      scrim=document.getElementById('scrim'), navToggle=document.getElementById('navToggle'),
+      themeBtn=document.getElementById('themeBtn'), totop=document.getElementById('totop');
+  var spies=[].slice.call(document.querySelectorAll('[data-spy]'));
+  var partLinks={}; [].slice.call(document.querySelectorAll('.nv-part')).forEach(function(d){
+    partLinks[d.querySelector('.nv-h').getAttribute('data-part')]=d;});
+  var secLinks={}; [].slice.call(document.querySelectorAll('.nv-part ul a')).forEach(function(a){secLinks[a.getAttribute('href').slice(1)]=a;});
+
+  function setTheme(t){
+    if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}
+    else{document.documentElement.removeAttribute('data-theme');}
+    try{localStorage.setItem('ls-theme',t);}catch(e){}
+  }
+  try{var saved=localStorage.getItem('ls-theme'); if(saved){setTheme(saved);}}catch(e){}
+
+  navToggle.addEventListener('click',function(){body.classList.toggle('nav-open');});
+  scrim.addEventListener('click',function(){body.classList.remove('nav-open');});
+  side.addEventListener('click',function(e){if(e.target.closest('a')&&window.innerWidth<=900){body.classList.remove('nav-open');}});
+  themeBtn.addEventListener('click',function(){
+    setTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');
+  });
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  var ticking=false;
+  function update(){
+    ticking=false;
+    var y=window.scrollY, h=document.documentElement.scrollHeight-window.innerHeight;
+    var p=h>0?Math.min(100,Math.max(0,y/h*100)):0;
+    bar.style.width=p+'%'; pct.textContent=Math.round(p)+'%';
+    totop.classList.toggle('show',y>900);
+    var line=y+window.innerHeight*0.3, active=null, activeSec=null;
+    for(var i=0;i<spies.length;i++){
+      var el=spies[i];
+      if(el.getBoundingClientRect().top+window.scrollY<=line){active=el;}
+    }
+    [].slice.call(document.querySelectorAll('.nv-part')).forEach(function(d){d.classList.remove('active');});
+    [].slice.call(document.querySelectorAll('.nv-part ul a')).forEach(function(a){a.classList.remove('active');});
+    if(active){
+      var id=active.id;
+      var partEl=active.classList.contains('part')?active:active.closest('.part');
+      if(partEl&&partLinks[partEl.id]){
+        partLinks[partEl.id].classList.add('active');
+        if(!partEl.classList.contains('part')){partLinks[partEl.id].classList.add('open');}
+        var t=partEl.querySelector('h2').textContent;
+        tbNow.textContent=t;
+      }
+      if(active.classList.contains('sec')&&secLinks[id]){
+        secLinks[id].classList.add('active');
+        var p2=active.closest('.part'); if(p2&&partLinks[p2.id]){partLinks[p2.id].classList.add('open');}
+      }
+    }
+    // open the part whose section is on screen; keep others closed but reachable
+    var cur=document.querySelector('.nv-part.active');
+    [].slice.call(document.querySelectorAll('.nv-part')).forEach(function(d){
+      if(d!==cur){d.classList.remove('open');}
+    });
+    if(cur){cur.classList.add('open');}
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+  window.addEventListener('resize',update);
+  update();
+
+  document.addEventListener('keydown',function(e){
+    if(e.metaKey||e.ctrlKey||e.altKey)return;
+    var tag=(e.target.tagName||'').toLowerCase();
+    if(tag==='input'||tag==='textarea')return;
+    if(e.key==='ArrowRight'||e.key==='j'){var n=document.querySelector('.partnav .next');}
+  });
+})();
+</script>
+</body>
+</html>
