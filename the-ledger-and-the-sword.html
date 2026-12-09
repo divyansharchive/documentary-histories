@@ -8,10 +8,10 @@
 <meta name="description" content="A free reading edition of The Ledger and the Sword: British rule in India, 1757–1947, in nine parts, from the Company’s own papers.">
 <style>
 :root{
-  --paper:#f6f2e8; --paper-2:#fbf8f1; --ink:#16140f; --ink-2:#4a463c; --ink-3:#7d7666;
-  --rule:#ddd5c2; --rule-2:#c9bfa8; --accent:#7c1d1d; --accent-2:#a63a2a; --gold:#8a6a2f;
+  --paper:#f6f2e8; --paper-2:#fbf8f1; --ink:#16140f; --ink-2:#4a463c; --ink-3:#6d6656;
+  --rule:#ddd5c2; --rule-2:#c9bfa8; --accent:#7c1d1d; --accent-2:#a63a2a; --gold:#7a5c26;
   --measure:40rem; --nav-w:19rem;
-  --serif:"Hoefler Text","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --serif:"Charter","Bitstream Charter","Sitka Text","Hoefler Text","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
   --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
@@ -75,7 +75,11 @@ main{margin-left:var(--nav-w);flex:1;min-width:0;padding:3.25rem 0 0}
   .sidebar{transform:translateX(-100%);transition:transform .22s ease;box-shadow:0 0 40px rgba(0,0,0,.2);width:min(20rem,86vw)}
   body.nav-open .sidebar{transform:none}
   body.nav-open .scrim{opacity:1;pointer-events:auto}
-  .tb-label{display:none}
+  .tb-mid{flex-direction:column;align-items:flex-start;gap:.1rem}
+  .tb-label{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.56rem;letter-spacing:.12em}
+  .tb-now{font-size:.72rem;line-height:1.1}
+  .tb-now:before{display:none}
+  .pct{display:none}
 }
 
 /* hero */
