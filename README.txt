@@ -1,9 +1,10 @@
 DOCUMENTARY HISTORIES
 =====================
 
-A three-volume reading set, built from the source PDFs: the Mughal court and
-the country it ruled, British rule in India, and missionary writing on the
-Hindus. 193 pages, 189 sections, 18 tables, 190 quotations.
+A five-volume reading set, built from the source PDFs: the Mughal court and
+the country it ruled, British rule in India, missionary writing on the Hindus,
+the record of Brahmin deaths, and the killing of Hindus from 711 to 2026.
+251 pages, 249 sections, 34 tables.
 
 Live at: https://divyansharchive.github.io/documentary-histories/
 
@@ -14,6 +15,9 @@ index.html                              the landing page (open this one)
 the-ledger-and-the-sword.html           Volume I    reading edition
 the-mughal-court.html                   Volume II   reading edition
 missionary-writing-on-the-hindus.html   Volume III  reading edition
+brahmin-deaths.html                     Volume IV   reading edition
+the-killing-of-hindus.html              Volume V    reading edition
+pdf/                                    the same five volumes as PDFs
 bodoni-moda-latin.woff2                 display face for the landing page
 bodoni-moda-italic-latin.woff2          its italic
 inter-latin.woff2                       text face for the landing page
@@ -22,17 +26,14 @@ share.png                               the 1200x630 preview image shown when
                                         LinkedIn or iMessage
 README.txt                              this file
 
-Nine files, all flat in one folder — no subfolders. The three .woff2 files sit
-beside index.html because index.html asks for them by name. Move them into a
-subfolder and the landing page silently falls back to Georgia.
+The five editions are single self-contained files and need no fonts: they use
+the fonts already on the reader's device. The landing page is the only page
+that ships typefaces (124 KB, both under the SIL Open Font License). The three
+.woff2 files sit beside index.html because index.html asks for them by name;
+move them into a subfolder and the landing page silently falls back to Georgia.
 
-Keep all of them together. index.html links to the three editions by filename,
-so if you move it on its own, its "Read the edition" buttons will break.
-
-The three editions need no fonts at all: they use the fonts already on the
-reader's device, which is why each one is a single self-contained file. The
-landing page is the only page that ships typefaces (124 KB, both under the SIL
-Open Font License).
+The PDFs in pdf/ are the print editions of the same five texts, set 6x9 with
+covers and running heads. Each card on the landing page links to both.
 
 Everything works offline. No script, font, or image is loaded from the
 internet, so the pages open on a plane or a phone with no data.
@@ -58,8 +59,8 @@ To update the site later
 4. Wait a minute, then reload the site.
 
 Uploading a file with the same name replaces it in one commit. Do not delete
-the old file first, and do not use the pencil icon on index.html — that opens
-a 46,000-character text editor.
+the old file first, and do not use the pencil icon on index.html — it opens a
+46,000-character text editor.
 
 
 If the link preview shows no image
@@ -83,7 +84,6 @@ The GitHub Pages address above is the one currently in use.
 
 Licence and content
 -------------------
-The text comes from the source PDFs and is reproduced unchanged. The pages
-themselves — layout, typography, code — are yours to publish. Bodoni Moda and
-Inter are both under the SIL Open Font License, which allows embedding and
-redistribution.
+The text comes from the source PDFs. The pages themselves — layout, typography,
+code — are yours to publish. Bodoni Moda and Inter are both under the SIL Open
+Font License, which allows embedding and redistribution.

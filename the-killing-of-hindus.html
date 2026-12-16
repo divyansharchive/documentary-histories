@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>The Killing of Hindus, 700–2026 — Documentary Histories</title>
+<meta name="description" content="Forty-one episodes, the figures each source gives, and why the totals in circulation cannot be used.">
+<style>
+:root{
+  --paper:#f6f2e8; --paper-2:#fbf8f1; --ink:#16140f; --ink-2:#4a463c; --ink-3:#6d6656;
+  --rule:#ddd5c2; --rule-2:#c9bfa8; --accent:#4a2c5a; --accent-2:#4a2c5a; --gold:#7a5c26;
+  --measure:40rem; --nav-w:19rem;
+  --serif:"Charter","Bitstream Charter","Sitka Text","Hoefler Text","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+[data-theme="dark"]{
+  --paper:#14130f; --paper-2:#1a1915; --ink:#ece6d8; --ink-2:#b8b0a0; --ink-3:#8a8375;
+  --rule:#2e2b23; --rule-2:#413c31; --accent:#4a2c5a; --accent-2:#4a2c5a; --gold:#c8a460;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.66;
+  font-kerning:normal;text-rendering:optimizeLegibility;font-feature-settings:"liga" 1,"onum" 1}
+@media (max-width:560px){body{font-size:17.5px}}
+::selection{background:var(--accent);color:var(--paper-2)}
+a{color:inherit}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;z-index:99;background:var(--paper-2);padding:.6rem 1rem;border:1px solid var(--rule-2)}
+
+/* progress + topbar */
+.progress{position:fixed;inset:0 0 auto 0;height:2px;background:transparent;z-index:60}
+.progress span{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+.topbar{position:fixed;top:0;left:0;right:0;height:3.25rem;display:flex;align-items:center;gap:.75rem;
+  padding:0 .9rem;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--rule);z-index:50;font-family:var(--sans)}
+.tb-btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;height:2.1rem;padding:0 .55rem;
+  border:1px solid transparent;border-radius:.3rem;background:none;color:var(--ink-2);cursor:pointer;font:inherit;font-size:.78rem;letter-spacing:.04em}
+.tb-btn:hover{background:var(--paper-2);border-color:var(--rule);color:var(--ink)}
+.tb-btn svg{width:1.05rem;height:1.05rem;stroke:currentColor;fill:none;stroke-width:1.5}
+.tb-mid{flex:1;min-width:0;display:flex;align-items:baseline;gap:.6rem;overflow:hidden}
+.tb-label{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
+.tb-now{font-size:.82rem;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-now:before{content:"·";margin-right:.6rem;color:var(--rule-2)}
+.pct{font-size:.72rem;color:var(--ink-3);font-variant-numeric:tabular-nums;min-width:2.4rem;text-align:right}
+
+/* shell */
+.shell{display:flex;align-items:flex-start}
+.sidebar{position:fixed;top:3.25rem;bottom:0;left:0;width:var(--nav-w);overflow-y:auto;overscroll-behavior:contain;
+  padding:1.5rem 1.1rem 3rem;border-right:1px solid var(--rule);background:var(--paper);z-index:45;font-family:var(--sans)}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:var(--rule-2);border-radius:4px}
+.nv-top{display:block;padding:.32rem .5rem;font-size:.8rem;letter-spacing:.05em;color:var(--ink-2);text-decoration:none;border-radius:.25rem}
+.nv-top:hover{background:var(--paper-2);color:var(--ink)}
+.nv-part{margin-top:.15rem}
+.nv-h{display:flex;gap:.55rem;align-items:baseline;padding:.42rem .5rem;text-decoration:none;border-radius:.25rem;color:var(--ink-2)}
+.nv-h:hover{background:var(--paper-2);color:var(--ink)}
+.nv-h .rn{font-size:.68rem;letter-spacing:.06em;color:var(--ink-3);min-width:1.9rem;font-variant-numeric:tabular-nums}
+.nv-t{font-size:.85rem;line-height:1.3}
+.nv-part ul{list-style:none;margin:.1rem 0 .5rem 2.45rem;padding:0;border-left:1px solid var(--rule);display:none}
+.nv-part ul a{display:block;padding:.18rem 0 .18rem .7rem;font-size:.75rem;line-height:1.35;color:var(--ink-3);text-decoration:none;border-left:2px solid transparent;margin-left:-1px}
+.nv-part ul a:hover{color:var(--ink)}
+.nv-part.open ul{display:block}
+.nv-part.open .nv-h{color:var(--ink)}
+.nv-part.active .nv-h{background:var(--paper-2);color:var(--ink);font-weight:600}
+.nv-part.active .nv-h .rn{color:var(--accent)}
+.nv-part ul a.active{color:var(--accent);border-left-color:var(--accent);font-weight:600}
+.scrim{position:fixed;inset:3.25rem 0 0 0;background:rgba(20,18,14,.4);opacity:0;pointer-events:none;transition:opacity .2s;z-index:44}
+
+main{margin-left:var(--nav-w);flex:1;min-width:0;padding:3.25rem 0 0}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.6rem}
+@media (max-width:900px){
+  main{margin-left:0}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;box-shadow:0 0 40px rgba(0,0,0,.2);width:min(20rem,86vw)}
+  body.nav-open .sidebar{transform:none}
+  body.nav-open .scrim{opacity:1;pointer-events:auto}
+  .tb-mid{flex-direction:column;align-items:flex-start;gap:.1rem}
+  .tb-label{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.56rem;letter-spacing:.12em}
+  .tb-now{font-size:.72rem;line-height:1.1}
+  .tb-now:before{display:none}
+  .pct{display:none}
+}
+
+/* hero */
+.hero{position:relative;padding:5.5rem 0 4rem;border-bottom:1px solid var(--rule);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:
+  radial-gradient(120% 80% at 85% -10%,color-mix(in srgb,var(--gold) 14%,transparent),transparent 60%),
+  radial-gradient(90% 60% at 0% 100%,color-mix(in srgb,var(--accent) 8%,transparent),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 1.4rem}
+h1{font-size:clamp(2.6rem,6.6vw,4.4rem);line-height:1.02;letter-spacing:-.015em;margin:0 0 1.1rem;font-weight:600}
+h1 em{font-style:italic;color:var(--accent)}
+.hero-sub{font-size:clamp(1.05rem,2.2vw,1.32rem);line-height:1.45;color:var(--ink-2);margin:0 0 1.8rem;max-width:32rem;font-style:italic}
+.hero-names{font-family:var(--sans);font-size:.76rem;letter-spacing:.09em;color:var(--ink-3);line-height:2;margin:0 0 2rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font-family:var(--sans);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 2.2rem}
+.hero-meta b{color:var(--ink-2);font-weight:600}
+.cta{display:inline-flex;align-items:center;gap:.6rem;background:var(--ink);color:var(--paper-2);text-decoration:none;
+  font-family:var(--sans);font-size:.86rem;letter-spacing:.06em;padding:.85rem 1.5rem;border-radius:.25rem;transition:transform .15s,background .15s}
+.cta:hover{background:var(--accent);transform:translateY(-1px)}
+.cta.ghost{background:none;color:var(--ink-2);border:1px solid var(--rule-2);margin-left:.6rem}
+.cta.ghost:hover{background:var(--paper-2);color:var(--ink);transform:none}
+
+/* contents cards */
+.contents{padding:3.5rem 0 1rem}
+.contents h2{font-family:var(--sans);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);margin:0 0 1.4rem;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+@media (max-width:820px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.cards{grid-template-columns:1fr}}
+.card{display:block;text-decoration:none;padding:1rem 1.05rem 1.1rem;border:1px solid var(--rule);border-radius:.3rem;background:var(--paper-2);transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card-rn{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.16em;color:var(--accent);margin-bottom:.45rem}
+.card-t{display:block;font-size:1.02rem;line-height:1.25;margin-bottom:.35rem}
+.card-d{display:block;font-size:.76rem;line-height:1.45;color:var(--ink-3);font-family:var(--sans)}
+
+/* article body */
+article.part, .preface-sec{padding:3.2rem 0 0}
+.part-head{position:relative;margin:0 0 2.6rem;padding:2.6rem 0 1.6rem;border-top:3px double var(--rule-2);border-bottom:1px solid var(--rule)}
+.part-num{position:absolute;right:-.4rem;top:.4rem;font-size:clamp(5rem,14vw,9rem);line-height:1;color:var(--rule);font-weight:600;letter-spacing:-.03em;pointer-events:none;user-select:none}
+.part-label{position:relative;font-family:var(--sans);font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin:0 0 .7rem}
+.part-head h2{position:relative;font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.08;letter-spacing:-.012em;margin:0 0 1rem;max-width:24ch}
+.standfirst{position:relative;font-size:1.12rem;line-height:1.5;color:var(--ink-2);margin:0 0 1.2rem;max-width:34rem}
+.sources{position:relative;font-family:var(--sans);font-size:.74rem;line-height:1.6;color:var(--ink-3);margin:0;max-width:36rem}
+.sources em{font-style:italic}
+.sec{margin:0 0 2.4rem}
+.sec h3{font-family:var(--sans);font-size:1.02rem;line-height:1.35;letter-spacing:.01em;font-weight:600;color:var(--ink);
+  margin:2.8rem 0 1rem;padding-top:1.1rem;border-top:1px solid var(--rule);scroll-margin-top:4.5rem}
+p{margin:0 0 1.15rem;hyphens:auto;hyphenate-limit-chars:7 3 3}
+p+p{text-indent:0}
+blockquote{margin:1.6rem 0 1.8rem;padding:.15rem 0 .15rem 1.25rem;border-left:2px solid var(--accent-2);color:var(--ink)}
+blockquote p{font-style:italic;font-size:1.02rem;line-height:1.58;margin:0 0 .55rem}
+blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-size:.76rem;line-height:1.5;color:var(--ink-3)}
+blockquote cite:before{content:"— ";}
+
+h4{font-family:var(--sans);font-size:.95rem;font-weight:600;line-height:1.4;margin:2.1rem 0 .7rem;color:var(--ink);letter-spacing:.005em}
+p.note{font-size:.86rem;line-height:1.55;color:var(--ink-3);font-style:italic;margin:-.4rem 0 1.4rem}
+/* tables */
+.tbl{margin:2rem 0 2.2rem}
+@media (min-width:1120px){
+  .tbl{width:calc(100% + 11rem);margin-left:-5.5rem}
+  .tbl figcaption,.tbl .tbl-scroll{margin-left:0}
+}
+.tbl.nocap{margin-top:2.4rem}
+.tbl figcaption{font-family:var(--sans);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:.7rem;line-height:1.4}
+.tbl-scroll{overflow-x:auto;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--paper-2)}
+table{border-collapse:collapse;width:100%;font-family:var(--sans);font-size:.78rem;line-height:1.45;min-width:34rem}
+th{text-align:left;font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);
+  padding:.7rem .8rem;border-bottom:1px solid var(--rule-2);vertical-align:bottom}
+td{padding:.62rem .8rem;border-bottom:1px solid var(--rule);vertical-align:top;color:var(--ink-2)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:color-mix(in srgb,var(--gold) 7%,transparent)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.nowrap{white-space:nowrap}
+th.num{text-align:right}
+
+/* part nav */
+.partnav{display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;padding:1.4rem 0 0;border-top:1px solid var(--rule)}
+.pn{display:flex;flex-direction:column;gap:.2rem;text-decoration:none;font-family:var(--sans);font-size:.82rem;color:var(--ink);padding:.5rem 0;max-width:45%}
+.pn span{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.pn:hover span{color:var(--accent)}
+.pn.next{text-align:right;margin-left:auto}
+
+/* colophon */
+.colophon{margin-top:5rem;padding:3rem 0 4rem;border-top:3px double var(--rule-2)}
+.colophon h2{font-family:var(--sans);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);margin:0 0 1rem;font-weight:600}
+.colophon p{font-size:.92rem;color:var(--ink-2);max-width:36rem}
+.colophon .stamp{font-family:var(--mono);font-size:.7rem;color:var(--ink-3);margin-top:2rem;letter-spacing:.04em}
+
+/* to top */
+.totop{position:fixed;right:1.1rem;bottom:1.1rem;width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--rule-2);
+  background:var(--paper-2);color:var(--ink-2);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.totop.show{opacity:1;pointer-events:auto}
+.totop svg{width:1rem;height:1rem;stroke:currentColor;fill:none;stroke-width:1.6}
+
+@media (max-width:640px){
+  .tbl.nocap:before{content:"Swipe the table for all columns";display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.5rem}
+  .tbl-scroll{position:relative;box-shadow:inset -18px 0 18px -18px rgba(0,0,0,.35)}
+  .tbl figcaption:after{content:" · swipe the table for all columns";color:var(--ink-3);text-transform:none;letter-spacing:0}
+}
+@media print{
+  .topbar,.sidebar,.progress,.totop,.partnav,.scrim{display:none!important}
+  main{margin:0;padding:0}
+  body{font-size:11pt;background:#fff;color:#000}
+  .part-head{page-break-before:always}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<div class="progress"><span id="bar"></span></div>
+
+<header class="topbar">
+  <button class="tb-btn" id="navToggle" aria-label="Open contents">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <div class="tb-mid">
+    <span class="tb-label">The Killing of Hindus</span>
+    <span class="tb-now" id="tbNow">Contents</span>
+  </div>
+  <span class="pct" id="pct">0%</span>
+  <button class="tb-btn" id="themeBtn" aria-label="Toggle dark mode">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+  </button>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Contents">
+    <nav><a class="nv-top" href="#cover">Cover</a>
+<a class="nv-top" href="#preface">Preface</a>
+<div class="nv-part"><a class="nv-h" href="#part-1" data-part="part-1"><span class="rn">I</span><span class="nv-t">How to read this book</span></a><ul></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-2" data-part="part-2"><span class="rn">II</span><span class="nv-t">The chronology at a glance</span></a><ul></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-3" data-part="part-3"><span class="rn">I</span><span class="nv-t">The first five centuries</span></a><ul><li><a href="#s-3-2">711. Sind: narrative, not enumeration</a></li><li><a href="#s-3-3">1001. The battle of Peshawar</a></li><li><a href="#s-3-4">1026. Somnath and the Ghaznavid raids</a></li><li><a href="#s-3-5">1191–1200. The Ghurid conquest</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-4" data-part="part-4"><span class="rn">II</span><span class="nv-t">The Delhi sultanates</span></a><ul><li><a href="#s-4-2">1303. The siege of Chittor</a></li><li><a href="#s-4-3">1366. The Bahmani sack of Vijayanagar</a></li><li><a href="#s-4-4">1398. Timur at Delhi</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-5" data-part="part-5"><span class="rn">III</span><span class="nv-t">Empires and their reprisals</span></a><ul><li><a href="#s-5-2">1565–1568. Vijayanagara and Chittor</a></li><li><a href="#s-5-3">1561–1812. The Goa Inquisition</a></li><li><a href="#s-5-4">1739. Nadir Shah’s sack of Delhi</a></li><li><a href="#s-5-5">1757. Mathura, Vrindavan and Gokul</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-6" data-part="part-6"><span class="rn">IV</span><span class="nv-t">Mysore and Malabar</span></a><ul><li><a href="#s-6-2">1780s–1790s. Tipu Sultan in Malabar</a></li><li><a href="#s-6-3">1785–1792. Tipu Sultan in Coorg</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-7" data-part="part-7"><span class="rn">V</span><span class="nv-t">Famine and rebellion</span></a><ul><li><a href="#s-7-2">1765–1943. The colonial famines</a></li><li><a href="#s-7-3">1857–58. The Uprising and the reprisals</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-8" data-part="part-8"><span class="rn">VI</span><span class="nv-t">The end of the Raj</span></a><ul><li><a href="#s-8-2">1921. The Moplah rebellion</a></li><li><a href="#s-8-3">1924. The Kohat riots</a></li><li><a href="#s-8-4">1946. The Great Calcutta Killings</a></li><li><a href="#s-8-5">1946. Noakhali and Tippera</a></li><li><a href="#s-8-6">1947. The Rawalpindi massacres</a></li><li><a href="#s-8-7">1947–48. Partition</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-9" data-part="part-9"><span class="rn">VII</span><span class="nv-t">East Pakistan and Bangladesh</span></a><ul><li><a href="#s-9-2">1950. The East Pakistan riots</a></li><li><a href="#s-9-3">1964. The East Pakistan riots</a></li><li><a href="#s-9-4">1971. Bangladesh</a></li><li><a href="#s-9-5">1971. Chuknagar and Jathibhanga</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-10" data-part="part-10"><span class="rn">VIII</span><span class="nv-t">The modern record</span></a><ul><li><a href="#s-10-2">1980. Mandai, Tripura</a></li><li><a href="#s-10-3">1987. The Lalru bus</a></li><li><a href="#s-10-4">1989–2004. The Kashmiri Pandit killings</a></li><li><a href="#s-10-5">1998. Wandhama, Prankote and Chapnari</a></li><li><a href="#s-10-6">2000. The Amarnath pilgrimage attacks</a></li><li><a href="#s-10-7">2002. The Godhra train burning</a></li><li><a href="#s-10-8">2003. Nadimarg</a></li><li><a href="#s-10-9">2017. The Amarnath yatra bus</a></li><li><a href="#s-10-10">2017. Kha Maung Seik, Myanmar</a></li><li><a href="#s-10-11">2021. Durga Puja violence in Bangladesh</a></li><li><a href="#s-10-12">2024. The Reasi bus attack</a></li><li><a href="#s-10-13">2024–25. The attacks in Bangladesh</a></li><li><a href="#s-10-14">2025. The Pahalgam attack</a></li><li><a href="#s-10-15">2026. Bangladesh, January to June</a></li></ul></div>
+<div class="nv-part"><a class="nv-h" href="#part-11" data-part="part-11"><span class="rn">IX</span><span class="nv-t">The aggregates</span></a><ul><li><a href="#s-11-2">The sixty million, and the four hundred million</a></li><li><a href="#s-11-3">What the record actually supports</a></li><li><a href="#s-11-4">Appendix A. The list of thirty-six</a></li><li><a href="#s-11-5">Appendix B. Temples destroyed, and the mosques built on their sites</a></li><li><a href="#s-11-6">References</a></li></ul></div></nav>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+            <main id="main">
+    <section class="hero" id="cover">
+      <div class="wrap">
+        <p class="eyebrow">A SOURCED RECORD</p>
+        <h1>The Killing of Hindus,<br><em>700–2026</em></h1>
+        <p class="hero-sub">Forty-one episodes, the figures each source gives, and why the totals in circulation cannot be used</p>
+        <p class="hero-names">Chachnama · Utbi · Hasan Nizami · Amir Khusrau · Firishta · Timur · Abul Fazl · Badauni · the Portuguese archives · the Company and Crown records</p>
+        <p class="hero-meta"><span><b>55</b> sections</span><span><b>64</b> pages</span><span><b>Free</b> to read</span><span><b>No account</b> needed</span></p>
+        <a class="cta" href="#preface">Start reading
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="cta ghost" href="pdf/the-killing-of-hindus.pdf">Download the PDF</a>
+      </div>
+    </section>
+    <div class="wrap">
+      <section class="contents" id="contents">
+        <h2>The nine parts</h2>
+        <div class="cards"><a class="card" href="#part-1"><span class="card-rn">I</span><span class="card-t">How to read this book</span><span class="card-d"></span></a>
+<a class="card" href="#part-2"><span class="card-rn">II</span><span class="card-t">The chronology at a glance</span><span class="card-d"></span></a>
+<a class="card" href="#part-3"><span class="card-rn">PART I</span><span class="card-t">The first five centuries</span><span class="card-d">From the Arab conquest of Sind to the Ghurid victory — 711 to 1200</span></a>
+<a class="card" href="#part-4"><span class="card-rn">PART II</span><span class="card-t">The Delhi sultanates</span><span class="card-d">Chittor, the Deccan wars and Timur — 1303 to 1398</span></a>
+<a class="card" href="#part-5"><span class="card-rn">PART III</span><span class="card-t">Empires and their reprisals</span><span class="card-d">Vijayanagara, Goa, Delhi and the Braj — 1565 to 1757</span></a>
+<a class="card" href="#part-6"><span class="card-rn">PART IV</span><span class="card-t">Mysore and Malabar</span><span class="card-d">Tipu Sultan in Malabar and Coorg — 1780s to 1792</span></a>
+<a class="card" href="#part-7"><span class="card-rn">PART V</span><span class="card-t">Famine and rebellion</span><span class="card-d">The largest number in the record, and the one that does not belong in it —</span></a>
+<a class="card" href="#part-8"><span class="card-rn">PART VI</span><span class="card-t">The end of the Raj</span><span class="card-d">From the Moplah rebellion to Partition — 1921 to 1948</span></a>
+<a class="card" href="#part-9"><span class="card-rn">PART VII</span><span class="card-t">East Pakistan and Bangladesh</span><span class="card-d">Three riots and a war — 1950 to 1971</span></a>
+<a class="card" href="#part-10"><span class="card-rn">PART VIII</span><span class="card-t">The modern record</span><span class="card-d">Fourteen episodes in independent India, and the counts since 2024 — 1980 to 2026</span></a>
+<a class="card" href="#part-11"><span class="card-rn">PART IX</span><span class="card-t">The aggregates</span><span class="card-d">The two great numbers, and what the record supports</span></a>
+        </div>
+      </section>
+    </div>
+    <div class="wrap">
+      <section class="preface" id="preface" data-spy>
+        <header class="part-head">
+          <p class="part-label">Preface</p>
+          <h2>Preface</h2>
+        </header>
+<p>This book began as a seven-page document that set out what the sources actually say about the killing of Hindus between 700 and 2026, and why no defensible total can be built from them. It was written because a great many lists of such episodes circulate online, and almost none of them can be checked. The largest of those lists — thirty-six numbered entries, from the battle of Peshawar in 1001 to the attacks in Bangladesh in the first half of 2026 — is answered here in full. Every one of its thirty-six entries has a chapter, and every chapter gives the figure the sources give, the tier of that evidence, and the source itself. The book also carries five episodes the list leaves out and which belong in the record: the Arab conquest of Sind in 711, the Ghurid conquest of 1191–1200, the Goa Inquisition, the colonial famines, and the Uprising of 1857. That makes forty-one chapters, in date order, readable straight through as one narrative of thirteen centuries. Appendix A maps the thirty-six back to their chapters, entry by entry, so that the two documents can be compared line for line. Three things are fixed at the outset. First, the pre-modern figures are not statistics. They are literary totals, chosen to magnify a patron or a dynasty, and the same event is routinely given two different numbers by the same author. Second, in several of these episodes the killing ran in both directions. The largest single case, Partition, is one where more Muslims were killed than Hindus and Sikhs. Where the sources say this, this book says it too. Third, a list that gives a bare number without a source cannot be checked, and several of the figures in the list this book answers are totals for all communities, or counts of casualties rather than deaths, or counts of captives rather than of the killed. Where that is so, the chapter says which. The method has been the same throughout. The record is the dated, numbered, concrete passage — where a count is given, a place named, an order reported. Where a figure is the chronicler’s own, it is given as his. Where the only figure available is a community organisation’s own tally, it is named as such and set beside the state’s count; the two differ by a factor of five, and the documents do not settle it. Prepared November 2026. Every figure carries a source. Estimates are labelled as estimates.</p>
+      </section>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-1" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">I</div>
+  <p class="part-label">I</p>
+  <h2>How to read this book</h2>
+</header>
+<h4>Why the numbers cannot be added</h4>
+<p>The obvious use of a book like this is to add the chapters up. That cannot be done, and the reason is not modesty about the figures. The counts are of different things. Some are counts of soldiers killed in a battle; some are of civilians killed in a city over four days; some are of captives deported, who did not necessarily die; some are of persons missing and presumed dead; some are of all communities together; some are of a whole province over eighty years. Adding them would produce a number that belongs to no event and can be checked against no record. Two of the largest entries in the list illustrate the difficulty. “Partition violence (1947–48) – 200,000–2 million” is a total for Hindus, Sikhs and Muslims together, and the Hindu and Sikh share of it is estimated separately, at 200,000 to 500,000. “1971 Bangladesh genocide – 300,000–3 million” is likewise the total for a campaign whose victims were mostly Bengali Muslims; the Hindu share is an extrapolation. A reader who added the two entries as written would be counting the same dead twice, in the wrong community, at the top of the range.</p>
+<h4>The two figures that are not in this book</h4>
+<p>Two numbers dominate this subject and neither appears in the chapters, because neither survives contact with a source. The first is K. S. Lal’s estimate that 60 to 80 million people died in India between 1000 and 1525; it was rejected on method by Simon Digby, by Irfan Habib and by Fritz Lehmann, and Lal himself wrote that he claimed no finality. The second is the claim of 400 million Hindus killed, sometimes attributed to Firishta, who gives no such figure; four hundred million exceeds any estimate of the entire population of the subcontinent in the period, by a factor of several. Chapter 40 sets out both, and why they fail.</p>
+<h4>How the chapters are built</h4>
+<p>Each chapter opens with the date, a line saying what the episode was, and the source it rests on. It then gives the figures the sources give, in a short table where the sources disagree, and closes with the reasoning: what the figure can bear, and what it cannot. Where an episode has been counted by a state, the state’s count is given first, because it is usually the lower; where a community organisation has counted the same episode, its figure follows, with its name attached.</p>
+<h4>The tiers</h4>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Tier</th><th>What it means</th><th>Examples in this book</th></tr></thead><tbody><tr><td>A</td><td>Archival or official: court records, census-based demography, war-graves registers, government replies to legislatures, contemporaneous police and press reporting.</td><td>Goa Inquisition case files; the 1924 Kohat casualty statement; the 2011 Godhra convictions</td></tr><tr><td>B</td><td>Chronicle. The figure comes from a contemporary or near-contemporary narrative written to glorify a patron, or from the perpetrator's own memoir. It establishes that killing happened, not how much.</td><td>Utbi at Somnath; Amir Khusrau at Chittor; Firishta at Vijayanagar; Timur at Delhi</td></tr><tr><td>C</td><td>Contested. Serious scholars disagree, and a range is given rather than a point estimate.</td><td>Partition; 1971; Tipu in Malabar; the Bangladesh counts since 2024</td></tr></tbody></table></div></figure>
+<p class="note">Tier A: archival or official. Tier B: chronicle, not a count. Tier C: contested, range given.</p>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-2" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">II</div>
+  <p class="part-label">II</p>
+  <h2>The chronology at a glance</h2>
+</header>
+<p>One row per episode, in date order; the chapters below expand each one. The figure is the one this book settles on after reading the sources, and where the sources disagree the chapter gives the full range. Tier A is archival or official, Tier B a chronicle that is not a count, Tier C contested. Chapter numbers are given in Appendix A, and chapter 40 sets out the two aggregate figures excluded from this table, and why.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Period</th><th>Episode</th><th>Figure as the sources give it</th><th>Tier</th></tr></thead><tbody><tr><td>711</td><td>Arab conquest of Sind</td><td>No usable figure; the Chachnama is narrative</td><td>B</td></tr><tr><td>1001</td><td>Battle of Peshawar</td><td>5,000–15,000 killed; 15,000 in Utbi</td><td>B</td></tr><tr><td>1026</td><td>Sack of Somnath; Ghaznavid raids</td><td>50,000–60,000 at Somnath; no caste count</td><td>B</td></tr><tr><td>1191–1200</td><td>Ghurid conquest: Ajmer, Mount Abu</td><td>100,000 and 50,000 claimed</td><td>B</td></tr><tr><td>1303</td><td>Siege of Chittor</td><td>30,000 claimed by Amir Khusrau; disputed</td><td>B/C</td></tr><tr><td>1366</td><td>Bahmani sack of Vijayanagar</td><td>500,000 claimed, including 10,000 Brahmins</td><td>B</td></tr><tr><td>1398</td><td>Timur's invasion of Delhi</td><td>100,000 prisoners massacred</td><td>B</td></tr><tr><td>1561–1812</td><td>The Goa Inquisition</td><td>177 executed across all categories</td><td>A</td></tr><tr><td>1565–1568</td><td>Sack of Vijayanagara; Chittor</td><td>Chittor 30,000; Talikota no reliable figure</td><td>B</td></tr><tr><td>1739</td><td>Nadir Shah's sack of Delhi</td><td>20,000–30,000; Sarkar's reading 20,000</td><td>C</td></tr><tr><td>1757</td><td>Mathura, Vrindavan and Gokul</td><td>Thousands; no total in any contemporary source</td><td>B/C</td></tr><tr><td>1765–1943</td><td>Colonial famines</td><td>12.2–29.3 million, 1876–1902; 1.5–3 million, Bengal 1943</td><td>A/C</td></tr><tr><td>1780s–1790 s</td><td>Tipu Sultan in Malabar</td><td>2,000 Brahmin families said to have perished, to near zero</td><td>C</td></tr><tr><td>1785–1792</td><td>Tipu Sultan in Coorg</td><td>40,000–80,000 captives claimed; deaths uncounted</td><td>C</td></tr><tr><td>1857–58</td><td>The Uprising and the reprisals</td><td>100,000–800,000 Indians, Hindu and Muslim together</td><td>C</td></tr><tr><td>1921</td><td>Moplah rebellion</td><td>Hindus killed: 600 (Arya Samaj) to 1,000 (Curzon); ~10,000 dead in all</td><td>C</td></tr><tr><td>1924</td><td>Kohat riots</td><td>155 casualties in all, 12–20 Hindus dead</td><td>A</td></tr><tr><td>1946</td><td>Great Calcutta Killings</td><td>4,000–10,000 dead; most victims Muslim</td><td>C</td></tr><tr><td>1946</td><td>Noakhali and Tippera</td><td>About 200 official; 285 counted by Sukumar Roy</td><td>A/C</td></tr><tr><td>1947</td><td>Rawalpindi massacres</td><td>2,263 official; 4,000–8,000 on later estimates</td><td>C</td></tr><tr><td>1947–48</td><td>Partition</td><td>200,000–2,000,000 total; Hindus and Sikhs 200,000–800,000</td><td>C</td></tr><tr><td>1950</td><td>East Pakistan riots</td><td>About 10,000 claimed; 222 in the Pakistani count</td><td>C</td></tr><tr><td>1964</td><td>East Pakistan riots</td><td>29 (Pakistan) to 1,000+ (Indian and press estimates)</td><td>C</td></tr><tr><td>1971</td><td>Bangladesh</td><td>300,000–3,000,000 total; Hindus about 40 per cent of identified victims</td><td>C</td></tr><tr><td>1971</td><td>Chuknagar; Jathibhanga</td><td>10,000–12,000 claimed at Chuknagar; ~3,000 Hindu men at Jathibhanga</td><td>C</td></tr><tr><td>1980</td><td>Mandai, Tripura</td><td>255 official; 350–400 on independent counts</td><td>A/C</td></tr><tr><td>1987</td><td>Lalru bus</td><td>38 killed, 32 injured</td><td>A</td></tr><tr><td>1989–2004</td><td>Kashmiri Pandit killings</td><td>219 official; 399 on the community's count</td><td>A</td></tr><tr><td>1998</td><td>Wandhama; Prankote; Chapnari</td><td>23; 26–29; 25</td><td>A</td></tr><tr><td>2000</td><td>Amarnath pilgrimage attacks</td><td>32 at Nunwan base camp; 89–105 in the series</td><td>A</td></tr><tr><td>2002</td><td>Godhra train burning</td><td>59 killed, 48 injured; cause disputed</td><td>A/C</td></tr><tr><td>2003</td><td>Nadimarg</td><td>24 killed</td><td>A</td></tr><tr><td>2017</td><td>Amarnath yatra bus attack</td><td>8 killed, 18–20 injured</td><td>A</td></tr><tr><td>2017</td><td>Kha Maung Seik, Myanmar</td><td>99 presumed killed; 45 bodies recovered</td><td>A/C</td></tr><tr><td>2021</td><td>Durga Puja violence, Bangladesh</td><td>8 dead in all, 3–4 of them Hindus</td><td>A/C</td></tr><tr><td>2024</td><td>Reasi bus attack</td><td>9 killed, 33–41 injured</td><td>A</td></tr><tr><td>2024–25</td><td>Attacks on Hindus in Bangladesh</td><td>3 to 82+ on incompatible definitions; 23 in the Indian count</td><td>C</td></tr><tr><td>2025</td><td>Pahalgam attack</td><td>26 killed</td><td>A</td></tr><tr><td>2026</td><td>Bangladesh, January–June</td><td>44 killed, on the community's count</td><td>C</td></tr></tbody></table></div></figure>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-3" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">I</div>
+  <p class="part-label">Part I</p>
+  <h2>The first five centuries</h2>
+  <p class="standfirst"><em>From the Arab conquest of Sind to the Ghurid victory — 711 to 1200</em></p>
+</header>
+<p>Four episodes, and none of them has a usable number. This is the period in which the record of killing is fullest in description and emptiest in arithmetic: the chronicles say what was done, at length and with relish, and the figures they attach to it vary by a factor of two within the same paragraph. The chapters that follow give those figures, because they are what the sources say, and label them for what they are.</p>
+<section class="sec" id="s-3-2" data-spy><p class="part-label">CHAPTER 1</p><h3>711. Sind: narrative, not enumeration</h3><p class="standfirst"><em>The earliest case gives no number at all</em></p><p class="note">Source: Chachnama, in H. M. Elliot and John Dowson, The History of India as Told by Its Own Historians, vol. 1 (1867).</p>
+<h4>1. What the text is</h4>
+<p>The Arab conquest of Sind under Muhammad bin Qasim is described in the Chachnama, a Persian narrative compiled centuries after the events it reports. It records killing, enslavement and temple destruction, and it gives no usable casualty figures at all. This is the pattern for the whole pre-Turkish period: the events are recorded, the numbers are not.</p>
+<h4>2. Why it is still in the record</h4>
+<p>Sind belongs in a book like this because it is the first entry in every list of the kind, and because its absence of a figure is itself the finding. A list that opens with a number for 711 has invented that number. What can be said is what the text says: that cities were taken, that resistance was killed, that captives were taken and that temples were destroyed. What cannot be said is how many died.</p>
+<p class="note">Sources: Chachnama, in Elliot and Dowson, vol. 1.</p></section>
+<section class="sec" id="s-3-3" data-spy><p class="part-label">CHAPTER 2</p><h3>1001. The battle of Peshawar</h3><p class="standfirst"><em>The first figure in the record, and the first to be doubled</em></p><p class="note">Source: Al-Utbi, Tarikh-i-Yamini, in Elliot and Dowson, vol. 1, pp. 18–24; the range of 5,000–15,000 in the modern literature follows Nazim and later writers.</p>
+<h4>1. The battle</h4>
+<p>On 27 November 1001 Mahmud of Ghazni met the Hindu Shahi king Jayapala near Peshawar. Utbi, Mahmud’s own secretary, gives Mahmud 15,000 chosen cavalry and Jayapala 12,000 horse, 30,000 foot and 300 elephants, and says the fighting was over by noon. Jayapala was captured with fifteen of his relatives; he abdicated in favour of his son and killed himself on his own funeral pyre.</p>
+<h4>2. The figures</h4>
+<p>Utbi’s casualty figure is 15,000 killed, and he adds that 500,000 beautiful men and women were taken as slaves — a figure larger than the population of the region. Modern accounts compress the dead to a range of 5,000 to 15,000, taking the lower bound from one reading of the sources and the upper from Utbi. The range is what the sources support; no point estimate is available.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Source</th><th>Dead</th><th>Captives</th><th>Tier</th></tr></thead><tbody><tr><td>Al-Utbi, Tarikh-i-Yamini</td><td>15,000</td><td>500,000 claimed</td><td>B</td></tr><tr><td>Modern range (Nazim and later)</td><td>5,000–15,000</td><td>—</td><td>B</td></tr><tr><td>Britannica and standard reference accounts</td><td>15,000</td><td>—</td><td>B</td></tr></tbody></table></div></figure>
+<p class="note">Sources: Al-Utbi, Tarikh-i-Yamini, in Elliot and Dowson, vol. 1; Nazim, The Life and Times of Sultan Mahmud of Ghazna (1931).</p></section>
+<section class="sec" id="s-3-4" data-spy><p class="part-label">CHAPTER 3</p><h3>1026. Somnath and the Ghaznavid raids</h3><p class="standfirst"><em>Round lakhs, written as panegyric</em></p><p class="note">Source: Utbi, Tarikh-i-Yamini, in Elliot and Dowson, vols 1 and 9; Badauni’s later summary in the same series, vol. 1.</p>
+<h4>1. The figures the sources give</h4>
+<p>Utbi gives fifty thousand slain at Somnath, and sixty thousand in another recension of the same passage. At Kanauj he records nearly ten thousand temples and says those who did not flee were put to death. At Mathura the temples were ordered burnt. At Munj, which he calls the fort of Brahmans, the defenders were mostly killed, with no number given.</p>
+<h4>2. The variance is the finding</h4>
+<p>Fifty and sixty thousand for one event, in one author, is the tell. These are not counts; they are literary totals chosen to magnify a patron, and the same rhetoric appears in every chronicle of the period regardless of the event it describes. No modern historian uses them to compute a body count. They establish that a large-scale sack occurred and that the temple was destroyed — which is archaeologically and epigraphically corroborated — and nothing about how many died.</p>
+<p class="note">Sources: Utbi, Tarikh-i-Yamini, in Elliot and Dowson, vols 1 and 9.</p></section>
+<section class="sec" id="s-3-5" data-spy><p class="part-label">CHAPTER 4</p><h3>1191–1200. The Ghurid conquest</h3><p class="standfirst"><em>The same order of figure, twenty years after the event</em></p><p class="note">Source: Hasan Nizami, Taj-ul-Maasir, in Elliot and Dowson, vol. 2, pp. 204–243.</p>
+<h4>1. The figures</h4>
+<p>Hasan Nizami, writing within twenty years, gives “an hundred thousand grovelling Hindus” killed at Ajmer in 1191–92 and “nearly fifty thousand infidels” at Mount Abu in 1197, with twenty thousand taken as slaves. These are Tier B. They establish that large-scale killing occurred; they do not establish how many died.</p>
+<h4>2. A note on the numbers in this period</h4>
+<p>The hundred-thousand figure recurs so often in this literature, for so many different events, that it functions as a genre convention rather than a count. The same is true of the round lakh in Indo-Persian and later in Mughal writing, and of the lakh in Maratha newsletters a century later. A reader who wants a rule of thumb for the period before 1600 should treat every round number above ten thousand as an order of magnitude, not a count.</p>
+<p class="note">Sources: Hasan Nizami, Taj-ul-Maasir, in Elliot and Dowson, vol. 2.</p></section>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-4" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">II</div>
+  <p class="part-label">Part II</p>
+  <h2>The Delhi sultanates</h2>
+  <p class="standfirst"><em>Chittor, the Deccan wars and Timur — 1303 to 1398</em></p>
+</header>
+<p>Three episodes, of which one is the only one in the medieval record with an eyewitness who was also a court poet, one is a war between two states that both employed Hindu and Muslim soldiers, and one comes from the pen of the man who ordered it.</p>
+<section class="sec" id="s-4-2" data-spy><p class="part-label">CHAPTER 5</p><h3>1303. The siege of Chittor</h3><p class="standfirst"><em>An eyewitness, a round number, and a scribal doubt</em></p><p class="note">Source: Amir Khusrau, Khaza’in ul-Futuh (Tarikh-i-Alai), trans. in Elliot and Dowson, vol. 3; B. P. Saksena, in A Comprehensive History of India, vol. 5 (1970).</p>
+<h4>1. The siege</h4>
+<p>Alauddin Khalji marched on Chittor on 28 January 1303 and entered the fort on 26 August, after nearly eight months. Amir Khusrau, who accompanied the sultan and entered with him, describes the fighting briefly: two frontal attacks failed, the fort was pelted from siege engines, and the garrison may have been weakened by famine or epidemic.</p>
+<h4>2. The figure, and the reading of it</h4>
+<p>Khusrau says that the sultan pardoned the Rai, who had come into the royal tent, and that his wrath fell on everyone else: “wherever a green Hindu was found, he was to be cut down like dry grass”, and thirty thousand Hindus were slain in one day. The figure is repeated by Barani and Isami within the century. Banarsi Prasad Saksena argued that it is probably an error, because in Persian script “three” and “thirty” are written almost alike, and the reading of 3,000 has been preferred by some later writers; K. S. Lal doubted the massacre altogether on the ground that a sultan who spared the ruler would not kill thirty thousand of his subjects. Saksena accepted Khusrau’s account. The figure is Tier B; the dispute over the reading is Tier C. What the record shows is that the fort was taken, that its population was killed, and that Rajput tradition remembers the end as a mass jauhar — though Khusrau, who was present, does not mention one.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Source</th><th>Figure</th><th>Tier</th><th>Note</th></tr></thead><tbody><tr><td>Amir Khusrau, Khaza'in ul-Futuh</td><td>30,000</td><td>B</td><td>Eyewitness; written for the sultan</td></tr><tr><td>Barani; Isami</td><td>30,000</td><td>B</td><td>Follow Khusrau within the century</td></tr><tr><td>B. P. Saksena</td><td>30,000, accepted</td><td>C</td><td>Reads the number as genuine</td></tr><tr><td>K. S. Lal; some later writers</td><td>3,000, or none</td><td>C</td><td>Scribal and plausibility objection</td></tr></tbody></table></div></figure>
+<p class="note">Sources: Amir Khusrau, Khaza’in ul-Futuh, in Elliot and Dowson, vol. 3; Ziauddin Barani, Tarikh-i-Firuz Shahi; B. P. Saksena in A Comprehensive History of India, vol. 5; K. S. Lal, History of the Khaljis (1950).</p></section>
+<section class="sec" id="s-4-3" data-spy><p class="part-label">CHAPTER 6</p><h3>1366. The Bahmani sack of Vijayanagar</h3><p class="standfirst"><em>Half a million claimed, on one side’s chronicler</em></p><p class="note">Source: Firishta, Tarikh-i-Firishta, in the Dow and Briggs translations used by Robert Sewell, A Forgotten Empire (1900), ch. 3; Haroon Khan Sherwani, The Bahmanis of the Deccan (1985).</p>
+<h4>1. The figure</h4>
+<p>Firishta’s account of the Bahmani sack of Vijayanagar in 1366 gives four to five hundred thousand killed, including ten thousand Brahmins. The campaign opened with Sultan Muhammad Shah’s oath to kill one hundred thousand infidels; the slaughter in the Vijayanagar camp is given as seventy thousand by Firishta and ninety thousand by Vijayanagar sources. Firishta wrote two and a half centuries after the event, drawing on courtly material.</p>
+<h4>2. What the war was</h4>
+<p>These wars were fought between two states, with both Hindu and Muslim soldiers in the field, over tribute and territory. The religious framing is the chroniclers', not necessarily the campaign’s. A figure of half a million dead in a single campaign in the fourteenth century would represent a substantial fraction of the population of the Deccan, which is the strongest argument against it being a count rather than a boast.</p>
+<p class="note">Sources: Firishta, Tarikh-i-Firishta, in Sewell, A Forgotten Empire; Sherwani, The Bahmanis of the Deccan.</p></section>
+<section class="sec" id="s-4-4" data-spy><p class="part-label">CHAPTER 7</p><h3>1398. Timur at Delhi</h3><p class="standfirst"><em>The largest pre-modern figure, from the perpetrator’s own hand</em></p><p class="note">Source: Timur, Malfuzat (Tuzuk-i-Timuri), in Elliot and Dowson, vol. 3.</p>
+<h4>1. The massacre of the prisoners</h4>
+<p>Timur’s own memoir records the massacre of about one hundred thousand Hindu prisoners outside Delhi, taken before the battle with the Delhi army and killed so that they could not rise behind his lines. It is the largest single figure in the pre-modern record and it comes from the perpetrator’s own account, which makes it Tier B rather than Tier A: conquerors magnified such numbers for reputation, and Timur had every reason to be thought terrible.</p>
+<h4>2. What the sack of Delhi cost</h4>
+<p>The sack of the city that followed is described in the same memoir and in independent accounts, and its scale is not in doubt. What no source gives is a count of the city’s dead, or any breakdown by caste or region. The hundred-thousand figure should be read as the number Timur wished to be remembered for killing, which is not the same thing as the number he killed.</p>
+<p class="note">Sources: Timur, Malfuzat, in Elliot and Dowson, vol. 3.</p></section>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-5" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">III</div>
+  <p class="part-label">Part III</p>
+  <h2>Empires and their reprisals</h2>
+  <p class="standfirst"><em>Vijayanagara, Goa, Delhi and the Braj — 1565 to 1757</em></p>
+</header>
+<p>Four episodes across two centuries, one of which is the only pre-modern case in this book with an archive — and, on that archive, a death toll of 177. The contrast between that number and the hundreds of thousands claimed for the same period elsewhere is the single most useful comparison in the book.</p>
+<section class="sec" id="s-5-2" data-spy><p class="part-label">CHAPTER 8</p><h3>1565–1568. Vijayanagara and Chittor</h3><p class="standfirst"><em>One usable figure, one unusable</em></p><p class="note">Source: Abul Fazl, Akbar-nama; Badauni, Muntakhab-ut-Tawarikh; Portuguese accounts collected in Sewell, A Forgotten Empire.</p>
+<h4>1. Talikota</h4>
+<p>The sack of Vijayanagara after the battle of Talikota in 1565 is described in Portuguese and Persian accounts as weeks of wholesale slaughter, plunder and burning. None of them gives a figure that will bear weight. The destruction of the city is archaeologically visible; the death toll is not recoverable.</p>
+<h4>2. Chittor, 1568</h4>
+<p>The Chittor massacre of 1568 is given as thirty thousand by the Mughal chroniclers — again a round number in a panegyric setting. Badauni, who approved of what the earlier sultans did to Hindus and therefore recorded it without embarrassment, is the fuller source here, and his entry for Chittor carries the same order of figure. Both are Tier B.</p>
+<p class="note">Sources: Abul Fazl, Akbar-nama; Badauni, Muntakhab-ut-Tawarikh; Sewell, A Forgotten Empire.</p></section>
+<section class="sec" id="s-5-3" data-spy><p class="part-label">CHAPTER 9</p><h3>1561–1812. The Goa Inquisition</h3><p class="standfirst"><em>The one pre-modern case with archives, and a small death toll</em></p><p class="note">Source: Alan Machado Prabhu, statistics from the auto-da-fé lists, Arquivo Nacional da Torre do Tombo and Biblioteca Nacional de Portugal; UNIFESP database of defendants, 1650–1806; Anant Priolkar, The Goa Inquisition (1961).</p>
+<h4>1. What the archive shows</h4>
+<p>The Portuguese tribunal at Goa kept case files now held in Lisbon. A consolidated database of the surviving auto-da-fé lists records 18,986 persons investigated and 6,424 convictions for 1650–73, where detail survives. Non-Christians were about a quarter of cases. Across roughly 250 years and 176 recorded autos-da-fé, 177 people were physically executed and 154 more were burnt in effigy.</p>
+<h4>2. Why this chapter matters more than its subject</h4>
+<p>Apart from two Muslims burnt in 1612, there is no record of any non-Christian being executed: non-Christian defendants were whipped, fined, exiled or sent to the galleys. This is the only pre-modern episode in this book that reaches Tier A, and it is the one most often described in inflated terms. The lesson is not that the Inquisition was mild; it is that when an archive survives, the number falls by three orders of magnitude from the number in circulation. Where no archive survives, the number in circulation is the only number there is, and it should be read accordingly.</p>
+<p class="note">Sources: Machado Prabhu, auto-da-fé statistics, Torre do Tombo and Biblioteca Nacional de Portugal; UNIFESP database, 1650–1806; Priolkar, The Goa Inquisition.</p></section>
+<section class="sec" id="s-5-4" data-spy><p class="part-label">CHAPTER 10</p><h3>1739. Nadir Shah’s sack of Delhi</h3><p class="standfirst"><em>Six hours in one city, and six different counts of the dead</em></p><p class="note">Source: Jadunath Sarkar, Nadir Shah (1938), ch. 19, listing the contemporary counts; Laurence Lockhart, Nadir Shah (1938); the contemporary narratives of Abdul Karim, Anand Ram Mukhlis and Harcharandas.</p>
+<h4>1. The massacre</h4>
+<p>On 21 March 1739 a riot over grain prices in Delhi turned into an attack on Nadir Shah’s soldiers, and a rumour spread that Nadir had been killed. On the morning of 22 March he rode to the Sunehri Masjid in Chandni Chowk, gave the order for a general massacre, and for about six hours his troops killed, plundered and burned in Chandni Chowk, the Dariba and the quarters around the Jama Masjid. The killing stopped when Muhammad Shah and his nobles begged for the city.</p>
+<h4>2. Six counts</h4>
+<p>Nobody counted the dead, and the figures come from sources of very different quality. Sarkar sets them out: 8,000 in the kotwal’s later count, as it appears in his manuscript of Abdul Karim’s memoirs, and 20,000 in the copy used by Elliot’s translator; 30,000 from Mirza Mahdi, Nadir’s own state secretary; 50,000 and elsewhere three to four lakh in Maratha newsletters written from distant hearsay; one lakh in Harcharandas, with Jonas Hanway adding 10,000 more. Sarkar judged 20,000 the most probable, given the small area affected and the few hours the killing lasted. Modern accounts give 20,000 to 30,000. Two further points belong here. The victims were Hindus and Muslims together: the quarters burned were mixed, and the Persian soldiery did not discriminate. And a Dutch East India Company representative in Delhi reported some 10,000 women and children taken as slaves. This is a Tier C episode with an unusually good documentation of its own uncertainty.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Source</th><th>Dead</th><th>Tier</th></tr></thead><tbody><tr><td>Abdul Karim, kotwal's count (Sarkar's MS)</td><td>8,000</td><td>C</td></tr><tr><td>Abdul Karim, copy used by Elliot's translator</td><td>20,000</td><td>C</td></tr><tr><td>Mirza Mahdi, Nadir's state secretary</td><td>30,000</td><td>C</td></tr><tr><td>Maratha newsletters</td><td>50,000; 300,000–400,000</td><td>C</td></tr><tr><td>Harcharandas; Hanway</td><td>100,000; 110,000</td><td>C</td></tr><tr><td>Sarkar's judgement; modern accounts</td><td>20,000; 20,000–30,000</td><td>C</td></tr></tbody></table></div></figure>
+<p class="note">Sources: Sarkar, Nadir Shah; Lockhart, Nadir Shah; Abdul Karim, Bayan-i-Waqi; Anand Ram Mukhlis; Harcharandas; Hanway.</p></section>
+<section class="sec" id="s-5-5" data-spy><p class="part-label">CHAPTER 11</p><h3>1757. Mathura, Vrindavan and Gokul</h3><p class="standfirst"><em>A massacre with an eyewitness and no total</em></p><p class="note">Source: Ghulam Hasan Samin, who accompanied Ahmad Shah Durrani’s troops, trans. William Irvine, Indian Antiquary, vol. 36 (1907); Jadunath Sarkar, Fall of the Mughal Empire, vol. 2 (1950), pp. 79–97.</p>
+<h4>1. What happened</h4>
+<p>In February 1757 Ahmad Shah Durrani, returning from Delhi, sent two officers — the Rohilla chief Najib-ud-Daula and Jahan Khan — with about twenty thousand men into the Braj. The order, as the sources give it, was that the territory be put to the sword and that five rupees be paid for every Hindu head brought to the chief minister’s tent. The army entered Mathura on 28 February, two days after Holi, when the town was full of pilgrims; it reached Vrindavan on 6 March and Gokul on 16 March, where a force of Naga ascetics fought and about two thousand men died on both sides.</p>
+<h4>2. The figures, and the one that is not there</h4>
+<p>Samin, an eyewitness, gives no total. What he gives is the scene: heaps of the slain, about two hundred dead children in one place, not one body with a head, the river running red for a week. A Maratha newsletter of the period reports that two thousand bairagis and two thousand townsmen were slaughtered. The figure of 200,000 sometimes attached to this episode is not supported by any contemporary source. This is the best-documented massacre in the book with the least adequate arithmetic: the event is Tier B on multiple independent accounts, the total is unavailable, and the list’s “thousands” is the correct order of magnitude and nothing more.</p>
+<p class="note">Sources: Samin, in Indian Antiquary, vol. 36; Sarkar, Fall of the Mughal Empire, vol. 2; Maratha newsletter quoted in the same literature.</p></section>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-6" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">IV</div>
+  <p class="part-label">Part IV</p>
+  <h2>Mysore and Malabar</h2>
+  <p class="standfirst"><em>Tipu Sultan in Malabar and Coorg — 1780s to 1792</em></p>
+</header>
+<p>One ruler, two provinces, and the most contested numbers in the book. The list’s entry — “Coorg &amp; Malabar (1784–92) – 40,000–70,000” — attaches a death range to a set of figures that are, in the sources, counts of captives. The two chapters below separate them.</p>
+<section class="sec" id="s-6-2" data-spy><p class="part-label">CHAPTER 12</p><h3>1780s–1790s. Tipu Sultan in Malabar</h3><p class="standfirst"><em>The most contested episode in the whole record</em></p><p class="note">Source: Kerala District Gazetteers; Francois Ripaud’s diaries and Mir Hussain Ali Khan Kirmani, as discussed in The Wire, 13 March 2016; Muhamad Ismail’s doctoral thesis on Tipu’s religious policy in Malabar (2016); Frontline, “Tipu in Malabar”, 21 December 2017.</p>
+<h4>1. The case for the higher figures</h4>
+<p>The Kerala District Gazetteers record that about thirty thousand Brahmins fled to Travancore fearing forcible conversion. The diaries of Francois Ripaud, who served at Tipu’s court, state that over seven thousand Brahmin families lived in Kozhikode before the siege and that over two thousand Brahmin families perished in the massacre, with most of the Hindu men and women hanged. Tipu’s own letters include instructions to kill Hindus in rebellious districts.</p>
+<h4>3. What can be said</h4>
+<p>Substantial killing and forced conversion occurred, concentrated in the suppression of rebellion; the figures are Tier C and the range runs from a few thousand to tens of thousands. Of the land Tipu granted as inam in Malabar, 5,434 acres went to Hindu institutions and individuals against 1,494 acres to Muslim ones. Anyone quoting a precise number for Malabar is overreaching, in either direction.</p>
+<p class="note">Sources: Kerala District Gazetteers; Ripaud’s diaries; Kirmani; The Wire, 13 March 2016; Frontline, 21 December 2017; Ismail’s thesis; Rehman, The Other Side of the Story (2016).</p></section>
+<section class="sec" id="s-6-3" data-spy><p class="part-label">CHAPTER 13</p><h3>1785–1792. Tipu Sultan in Coorg</h3><p class="standfirst"><em>Forty thousand dead, or forty thousand deported</em></p><p class="note">Source: Mir Hussain Ali Khan Kirmani, History of Tipu Sultan, trans. W. Miles (1864); Mark Wilks, Historical Sketches of the South of India (1817); Ram Chandra Rao “Punganuri”; Frontline, 21 December 2016; Mohibbul Hasan, History of Tipu Sultan (1951).</p>
+<h4>1. The figures, and what they count</h4>
+<p>Mysore fought repeated counter-insurgency campaigns in Coorg in the 1780s. In 1785, after the Kodava resistance, Tipu’s forces rounded up the population and deported it. Kirmani, the primary chronicler of the reign, says that “in the course of seven months and a few days eighty thousand men, women and children were made prisoners”, and that they were made Muslims and formed into eight regiments. Wilks gives 70,000, Lewis Rice 85,000, and a letter attributed to Tipu himself gives 40,000 seized and 60,000 converted. Punganuri, a Mysorean Hindu writing independently, gives 500.</p>
+<h4>2. Why the range in the list is a category error</h4>
+<p>The list’s “40,000–70,000” is presented as a death toll. In the sources these are counts of prisoners, not of the dead. Deaths among the deported were not counted by anyone. The demographic objection is decisive against the higher figures: Moegling, writing in 1855, estimated the population of Kodagu at 25,000 to 26,000, and the first district gazetteer of 1870 gave 24,585 Kodavas in a population of 112,952. A claim that 70,000 were seized is a claim that the province was emptied, which its subsequent history does not bear out.</p>
+<p>What the record shows is that a violent dispersal occurred: captives were taken and moved to the forts of Mysore, conversions took place among them, and Coorg’s own memory of the period is of devastation. That is a real event and a Tier C number.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Source</th><th>Figure</th><th>Counts</th></tr></thead><tbody><tr><td>Kirmani</td><td>80,000</td><td>Prisoners</td></tr><tr><td>Wilks</td><td>70,000</td><td>Prisoners</td></tr><tr><td>Lewis Rice</td><td>85,000</td><td>Prisoners</td></tr><tr><td>Letter attributed to Tipu</td><td>40,000 seized; 60,000 converted</td><td>Prisoners</td></tr><tr><td>Punganuri</td><td>500</td><td>Prisoners</td></tr><tr><td>Deaths</td><td>not counted by any source</td><td>—</td></tr></tbody></table></div></figure>
+<p class="note">Sources: Kirmani, trans. Miles; Wilks; Punganuri; Frontline, 21 December 2016; Hasan, History of Tipu Sultan.</p></section>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-7" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">V</div>
+  <p class="part-label">Part V</p>
+  <h2>Famine and rebellion</h2>
+  <p class="standfirst"><em>The largest number in the record, and the one that does not belong in it —</em></p>
+</header>
+<blockquote><p>1765 to 1943</p></blockquote>
+<p>The famines killed more Indians than every episode in this book put together, by an order of magnitude. They are in the book for their scale, and flagged because their cause is not religion.</p>
+<section class="sec" id="s-7-2" data-spy><p class="part-label">CHAPTER 14</p><h3>1765–1943. The colonial famines</h3><p class="standfirst"><em>Tens of millions, killed by policy and price, not by religion</em></p><p class="note">Source: Mike Davis, Late Victorian Holocausts (2001), Table P1; William Digby, Prosperous British India (1901); Arup Maharatna, The Demography of Famine (1996); Cambridge Economic History of India, vol. 2; Famine Enquiry Commission, Report on Bengal (1945).</p>
+<h4>1. The figures</h4>
+<p>The demographic catastrophe of British India was famine. Davis’s compilation gives Indian famine mortality for 1876–79 and 1896–1902 at 12.2 to 29.3 million, drawing on Digby, Maharatna, Seavoy and The Lancet. The Great Famine of 1876–78 alone is put at 5.5 million on official figures and 6.1 to 10.3 million on the higher estimates. The 1896–97 famine was officially about one million and is put at 4.5 to 5 million by later demographic research once epidemic mortality is included. The Bengal famine of 1943 killed 1.5 million from starvation and 2.1 to 3 million including disease.</p>
+<h4>2. The attribution, and the composition</h4>
+<p>Davis argues the deaths were the product of imperial policy: grain exported through the crisis, revenue demanded, relief gated behind wage and task tests. Tirthankar Roy replies that the famines followed monsoon failure and low state capacity, that pre-colonial famine data are too poor to show famines became more frequent under British rule, and that railways, irrigation and administration ended famine mortality after about 1900. The composition is documented. Famine mortality fell on cultivators, labourers and tribal groups in specific districts. It was not targeted at Hindus, and Muslims died in the same famine districts in proportion to their presence. Counting these deaths as Hindus killed by non-Hindus is not a historical statement, and no total in this book includes them.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Famine</th><th>Mortality as given</th><th>Tier</th></tr></thead><tbody><tr><td>Bengal, 1769–70</td><td>2–10 million</td><td>C</td></tr><tr><td>Chalisa, 1783–84</td><td>about 11 million claimed</td><td>C</td></tr><tr><td>Doji bara, 1791–92</td><td>about 11 million claimed</td><td>C</td></tr><tr><td>Upper Doab, 1860–61</td><td>2 million</td><td>C</td></tr><tr><td>Orissa, 1866</td><td>1 million in Orissa; 4–5 million regionally</td><td>C</td></tr><tr><td>Great Famine, 1876–78</td><td>5.5 million official; 6.1–10.3 million on higher estimates</td><td>A/C</td></tr><tr><td>Famine, 1896–97</td><td>1 million official; 4.5–5 million on later research</td><td>A/C</td></tr><tr><td>Famine, 1899–1900</td><td>1–4.5 million</td><td>C</td></tr><tr><td>Bengal, 1943</td><td>1.5 million starvation; 2.1–3 million with disease</td><td>A/C</td></tr><tr><td>India total, 1876–1902</td><td>12.2–29.3 million</td><td>C</td></tr></tbody></table></div></figure>
+<p class="note">Sources: Davis, Late Victorian Holocausts, Table P1; Digby; Maharatna; Cambridge Economic History of India, vol. 2; Famine Enquiry Commission, Report on Bengal (1945); Roy’s critique.</p></section>
+<section class="sec" id="s-7-3" data-spy><p class="part-label">CHAPTER 15</p><h3>1857–58. The Uprising and the reprisals</h3><p class="standfirst"><em>A communal war in places, a national one in others</em></p><p class="note">Source: Parliamentary returns of 1842 and 1852; Rudrangshu Mukherjee on the reprisals in Awadh; Amaresh Misra in The Guardian, 24 August 2007, and Saul David’s rejection of his figure; census-comparison estimates as summarised in the standard literature.</p>
+<h4>1. The figures</h4>
+<p>The conventional figure is about 100,000 Indian soldiers killed in the fighting and reprisals. Rudrangshu Mukherjee estimated more than 100,000 killed in British reprisals in Awadh alone. A comparison of pre-1857 regional demography with the 1871 census has been used to suggest about 800,000 Indian deaths including the famine and epidemic that followed. Amaresh Misra’s ten-million figure is rejected by Saul David and others as an overestimate.</p>
+<h4>2. Why it cannot be split by community</h4>
+<p>The dead were Hindu and Muslim together: the Bengal Army was two-thirds high-caste Hindu and about fifteen per cent Muslim, and the civilian victims of reprisal were the population of the affected districts. No caste or religious breakdown of the dead was kept, so this cannot be split by community. It is Tier C; the range is 100,000 to 800,000 Indians.</p>
+<p class="note">Sources: Parliamentary returns of 1842 and 1852; Mukherjee on Awadh; Misra in The Guardian, 24 August 2007, with David’s rejection; census comparison in the standard literature.</p></section>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-8" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">VI</div>
+  <p class="part-label">Part VI</p>
+  <h2>The end of the Raj</h2>
+  <p class="standfirst"><em>From the Moplah rebellion to Partition — 1921 to 1948</em></p>
+</header>
+<p>Six episodes in twenty-seven years, and the only part of the book in which the counts improve as the events get larger. Census, police statements, parliamentary replies and refugee registers all exist for this period, and the figures are still contested, because the killing was fast, the administration was breaking down, and the dead were counted by communities that were also the belligerents.</p>
+<section class="sec" id="s-8-2" data-spy><p class="part-label">CHAPTER 16</p><h3>1921. The Moplah rebellion</h3><p class="standfirst"><em>Six hundred, or a thousand, or ten thousand</em></p><p class="note">Source: The Moplah Rebellion, 1921–1922, the Madras Government inquiry report (1922); Lord Curzon’s statement in the House of Lords, 1921; Roland E. Miller; Arya Samaj figures as reported in the standard literature; Indian Express, 20 August 2021.</p>
+<h4>1. What the rebellion was</h4>
+<p>The rebellion began on 20 August 1921 as a rising of Muslim tenants in Malabar against the British administration and local Hindu landlords, with the Khilafat agitation behind it, and ran for six months over about 40 per cent of South Malabar. It was put down by troops under martial law.</p>
+<h4>2. Three different counts</h4>
+<p>The official figures count rebels, not victims: 2,337 rebels killed, 1,652 injured and 45,404 imprisoned, against 43 government troops killed. Unofficial estimates put total civilian deaths at about 10,000, with the number of casualties sometimes given as between 10,000 and 12,000. For Hindus specifically, the figures are these. The Arya Samaj counted about 600 Hindus killed and 2,500 forcibly converted. Lord Curzon told Parliament that “at least 1,000 Hindus were murdered, and at least 1,000 more were forcibly converted”. The District Magistrate reported 180 confirmed forced conversions and thought the true total might run into thousands; Miller puts conversions between 200 and 2,500. The list’s “~600” is the Arya Samaj’s count of Hindus killed, which is the lowest of the three and the one with the least official standing.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Count</th><th>Figure</th><th>What it measures</th><th>Tier</th></tr></thead><tbody><tr><td>Official (Madras inquiry)</td><td>2,337 rebels killed</td><td>Rebels, not victims</td><td>A</td></tr><tr><td>Unofficial estimates</td><td>~10,000; 10,000–12,000</td><td>All civilian deaths</td><td>C</td></tr><tr><td>Arya Samaj</td><td>600 Hindus killed; 2,500 converted</td><td>Hindus</td><td>C</td></tr><tr><td>Lord Curzon, in Parliament</td><td>at least 1,000 Hindus murdered</td><td>Hindus</td><td>C</td></tr><tr><td>District Magistrate; Miller</td><td>180 confirmed conversions; 200–2,500</td><td>Conversions</td><td>A/C</td></tr></tbody></table></div></figure>
+<p class="note">Sources: The Moplah Rebellion inquiry report (1922); Hansard, 1921; Miller; Indian Express, 20 August 2021.</p></section>
+<section class="sec" id="s-8-3" data-spy><p class="part-label">CHAPTER 17</p><h3>1924. The Kohat riots</h3><p class="standfirst"><em>One hundred and fifty-five casualties, twelve of them dead</em></p><p class="note">Source: statement by the Under-Secretary of State for India, House of Commons, 9 October 1924; Patrick McGinn, “Communalism and the North-West Frontier Province: the Kohat Riots, 9–10 September 1924”, South Asia Research 6:2 (1986), pp. 139–158.</p>
+<h4>1. What happened</h4>
+<p>The riots ran from 9 to 11 September 1924 in Kohat, in the North-West Frontier Province. They began with a protest against a scurrilous anti-Muslim pamphlet, turned into a fracas in the bazaar in which a Muslim boy was shot, and on the second day thousands of villagers entered the town and burned the Hindu quarter. Almost the entire Hindu population left for Rawalpindi; only 155 stayed.</p>
+<h4>2. What the figure of 155 is</h4>
+<p>The number in the list is not a death toll. The official casualty statement gives the total as 155 killed, wounded and missing together: Hindus 12 dead, 86 injured and 13 missing; Muslims 11 dead and 23 injured. The statement made to the House of Commons on 9 October 1924 gave Hindus 20 killed and 24 seriously injured, and Muslims 11 killed. The count of Hindus killed is therefore between 12 and 20, and the total casualties 145 to 155. It is a Tier A episode, small, well documented, and a good example of why a bare number in a list needs a caption.</p>
+<p class="note">Sources: Hansard, 9 October 1924; McGinn, South Asia Research 6:2 (1986); Ambedkar’s summary of the annual reports in Pakistan or the Partition of India.</p></section>
+<section class="sec" id="s-8-4" data-spy><p class="part-label">CHAPTER 18</p><h3>1946. The Great Calcutta Killings</h3><p class="standfirst"><em>Four days in August, and a majority of the dead on the other side</em></p><p class="note">Source: Suranjan Das and others on the Calcutta riots; The Calcutta Riots of 1946, Sciences Po Mass Violence and Resistance programme; Nakazato Nariaki, “The Politics of a Partition Riot” (2004); H. V. Hodson, The Great Divide.</p>
+<h4>1. The four days</h4>
+<p>The killings followed the Muslim League’s Direct Action Day on 16 August 1946 and ran for four days. The army was called in, a curfew was imposed for the first time in the city’s history, and 30,000 people were evacuated. By 22 August the city was quiet apart from stray incidents.</p>
+<h4>2. The figure, and who it counts</h4>
+<p>The most widely accepted figure is 5,000 to 10,000 dead with about 15,000 wounded; the official conservative estimate was 4,000 killed and 10,000 injured; Hodson wrote that some 20,000 were killed or seriously injured. No precise count exists and none ever will, because bodies were thrown into the Hooghly, into canals and into manholes. According to most accounts the majority of the victims were Muslims. This cannot be demonstrated from the figures, and it is stated here because a book that counted only Hindu dead in this episode would be doing what the list does: reporting a communal total as a communal loss.</p>
+<p class="note">Sources: Sciences Po, The Calcutta Riots of 1946; Nariaki (2004); Hodson, The Great Divide; contemporaneous official estimates.</p></section>
+<section class="sec" id="s-8-5" data-spy><p class="part-label">CHAPTER 19</p><h3>1946. Noakhali and Tippera</h3><p class="standfirst"><em>Two hundred, or two hundred and eighty-five, or five thousand</em></p><p class="note">Source: statements in both Houses of Parliament, 4 November and 27 November 1946; Sukumar Roy’s count (1947); Nirmal Kumar Bose, My Days with Gandhi; Ashoka Gupta’s report.</p>
+<h4>1. The violence</h4>
+<p>From 10 October 1946, mobs in Noakhali and Tippera districts of eastern Bengal attacked Hindu villages, burning houses, killing, abducting women and forcing conversions. Gandhi walked the district from November 1946 for about four months. The violence was more prolonged than Calcutta’s and far less deadly.</p>
+<h4>2. The figures</h4>
+<p>The official estimate was about 200 dead. On 4 November 1946 the House of Commons was told that verified murders in Noakhali district were fewer than 100, that the final figure was not expected to exceed 200, and that specific reports of mass killings had been found exaggerated: the alleged 400 killed at one landlord’s house proved to be 21, and the alleged 50 at Sonaimura proved to be 12. The official table of 27 November 1946 gives 133 verified for Noakhali and Tippera. Sukumar Roy counted 285 Hindu deaths in 1947. Nirmal Kumar Bose reported a non-official count of about 300. Sarat Chandra Bose claimed 400 in a single incident. The figure of 5,000 that appears in some accounts is not corroborated for Noakhali and appears to have migrated from the Calcutta killings. The conversions, by contrast, were on a scale no one disputes: thousands.</p>
+<p class="note">Sources: Hansard, 4 and 27 November 1946; Roy (1947); Bose, My Days with Gandhi; Gupta’s report.</p></section>
+<section class="sec" id="s-8-6" data-spy><p class="part-label">CHAPTER 20</p><h3>1947. The Rawalpindi massacres</h3><p class="standfirst"><em>Two thousand two hundred and sixty-three, or seven thousand</em></p><p class="note">Source: Punjab Home Secretary’s police count, July 1947; SGPC compilation by Gurbachan Singh Talib (1950); Urvashi Butalia, The Other Side of Silence (1998), p. 183; Ishtiaq Ahmed, The Punjab Bloodied, Partitioned and Cleansed; Ian Talbot.</p>
+<h4>1. March 1947</h4>
+<p>The violence followed the resignation of the Punjab premier Khizar Hayat Khan on 2 March 1947. From about 6 March, crowds from Muslim villages attacked Sikh and Hindu villages in Rawalpindi, Attock and Jhelum districts — Thoha Khalsa, Choa Khalsa, Dhamali and many others. Houses and gurdwaras were burned, women were abducted and raped, and at Thoha Khalsa more than ninety Sikh women and children died in a well rather than be taken. Some 80,000 Sikhs and Hindus had fled the division by the end of April.</p>
+<h4>2. The count</h4>
+<p>The official police count for Rawalpindi district alone was 2,263 non-Muslims killed, against 38 Muslims, and the Punjab Home Secretary warned that it left out whole families wiped out with no survivor to report them. An Indian fact-finding report estimated 2,500 dead in 110 villages. The SGPC compilation counted 7,000 dead in 128 villages and about a thousand women abducted, and was compiled by one side. Butalia gives 4,000 to 5,000; Ishtiaq Ahmed 2,000 to 5,000 for the three districts; Gurharpal Singh and Giorgio Shani 7,000 to 8,000 Sikhs. The list’s 7,000 to 8,000 is therefore at the top of the range, resting on a community organisation’s compilation. The official figure is a third of it. Both belong in the record, labelled.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Source</th><th>Dead</th><th>Tier</th></tr></thead><tbody><tr><td>Punjab Home Secretary, police count, July 1947</td><td>2,263 (district)</td><td>A</td></tr><tr><td>Indian fact-finding report</td><td>2,500 (110 villages)</td><td>C</td></tr><tr><td>SGPC compilation, Talib (1950)</td><td>7,000 (128 villages)</td><td>C</td></tr><tr><td>Butalia (1998)</td><td>4,000–5,000</td><td>C</td></tr><tr><td>Ishtiaq Ahmed</td><td>2,000–5,000 (three districts)</td><td>C</td></tr><tr><td>Singh and Shani (2021)</td><td>7,000–8,000</td><td>C</td></tr></tbody></table></div></figure>
+<p class="note">Sources: Punjab Home Secretary’s count (1947); Talib, Muslim League Attack on Sikhs and Hindus in the Punjab (1950); Butalia (1998); Ahmed; Singh and Shani (2021); Talbot (2007).</p></section>
+<section class="sec" id="s-8-7" data-spy><p class="part-label">CHAPTER 21</p><h3>1947–48. Partition</h3><p class="standfirst"><em>The largest communal death toll in the record, and it ran both ways</em></p><p class="note">Source: Urvashi Butalia, The Other Side of Silence (1998); Gopal Das Khosla; Penderel Moon; Ishtiaq Ahmed; census-based migration studies of Punjab; Nehru to Gandhi, 22 August 1947.</p>
+<h4>1. The totals</h4>
+<p>Estimates for total Partition deaths run from 200,000 to 2,000,000, with most scholars settling near one million and 12 to 20 million displaced. Punjab took 70 to 80 per cent of the fatalities.</p>
+<h4>2. The Hindu and Sikh share</h4>
+<p>The share is estimated separately by several scholars. Justice Gopal Das Khosla put Hindus and Sikhs killed at 200,000 to 250,000 and the total at about 500,000. Sir Penderel Moon put the total at 180,000 to 200,000, of whom 60,000 were Hindus and Sikhs in West Punjab and 120,000 were Muslims in East Punjab. Ishtiaq Ahmed puts Punjab deaths at 500,000 to 800,000. A census-based study of Punjab migration flows estimates about 1.3 million Muslims missing and about 0.8 million Hindus and Sikhs missing along the western border. This book’s working estimate for Hindu and Sikh dead is 200,000 to 500,000.</p>
+<h4>3. The pattern the sources agree on</h4>
+<p>In West Punjab the victims were overwhelmingly Sikh and Hindu; in East Punjab overwhelmingly Muslim; and at the end of 1947 more Muslims had been killed in East Punjab than Hindus and Sikhs together in West Punjab. Nehru wrote to Gandhi on 22 August 1947 that twice as many Muslims had been killed in East Punjab as Hindus and Sikhs in West Punjab.</p>
+<p>This is uncomfortable for a one-sided account, which is why it is stated here first. The list’s “200,000–2 million” is the total for all communities; using it as the Hindu figure inflates the Hindu dead by a factor of between two and four at the top of the range.</p>
+<p class="note">Sources: Butalia (1998); Khosla; Moon; Ahmed; census-based migration studies; Nehru to Gandhi, 22 August 1947.</p></section>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-9" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">VII</div>
+  <p class="part-label">Part VII</p>
+  <h2>East Pakistan and Bangladesh</h2>
+  <p class="standfirst"><em>Three riots and a war — 1950 to 1971</em></p>
+</header>
+<p>The Hindu minority of East Pakistan fell from about 22 per cent of the province’s population at Partition to 13.5 per cent of Bangladesh by 1974. Two riots and a war account for part of that fall, and emigration for the rest. The chapters below give the counts each side published, because in this period the two states were counting the same events and publishing figures that differ by a factor of forty.</p>
+<section class="sec" id="s-9-2" data-spy><p class="part-label">CHAPTER 22</p><h3>1950. The East Pakistan riots</h3><p class="standfirst"><em>Two hundred and twenty-two, or ten thousand</em></p><p class="note">Source: Jogendra Nath Mandal’s resignation letter to Liaquat Ali Khan, 9 October 1950; Liaquat Ali Khan’s telegram of 17 March 1950 and Nehru’s reply of 18 March 1950, Selected Works of Jawaharlal Nehru, 2nd series, vol. 14; Subhasri Ghosh.</p>
+<h4>1. What happened</h4>
+<p>The riots began in Barisal on 13 February 1950 and spread through East Bengal and into West Bengal. At Muladi several hundred Hindus who had taken shelter in the police station compound were killed there; at Madhabpasha, 200 were killed and 40 injured at the zamindar’s house; Hindu passengers on the Barisal–Dhaka steamers were killed and thrown into the river. Over a million Hindus crossed to India during the year, and the Liaquat–Nehru pact of April 1950 was the response.</p>
+<h4>2. The figures</h4>
+<p>Liaquat Ali Khan’s government gave 222 killed and 276 wounded across East Bengal to 27 February, plus 28 killed in two train attacks on 28 February. Nehru rejected the figure on 18 March, saying that lists compiled on the spot for Barisal alone far exceeded it. Jogendra Nath Mandal, Pakistan’s own Minister for Law and Labour, resigned in October 1950 and wrote that the conservative estimate for Barisal district alone was 2,500 killed and that total casualties in Dacca and East Bengal were “in the neighbourhood of 10,000”. Subhasri Ghosh puts Barisal at about 2,500. The list’s range of 1,000 to 10,000 therefore spans both positions. This is Tier C: a state’s count and a minister’s count of the same events, an order of magnitude apart.</p>
+<p class="note">Sources: Mandal’s resignation letter, 9 October 1950; Nehru, Selected Works, 2nd series, vol. 14, pp. 89–90 and 127; Ghosh.</p></section>
+<section class="sec" id="s-9-3" data-spy><p class="part-label">CHAPTER 23</p><h3>1964. The East Pakistan riots</h3><p class="standfirst"><em>Twenty-nine, or a thousand</em></p><p class="note">Source: US Department of State memorandum, 16 January 1964, FRUS 1964–68, vol. 25, doc. 4; Keesing’s Record of World Events, July 1964; Pakistani and Indian government statements of January and February 1964; New York Times, 12 January and 5 April 1964.</p>
+<h4>1. The trigger</h4>
+<p>The cycle began with the theft of a relic from the Hazratbal shrine in Kashmir in December 1963. Demonstrations in Khulna and Jessore in East Pakistan turned into attacks on Hindus in the first days of January 1964; refugees crossed into West Bengal, and Calcutta and the border districts of West Bengal erupted in retaliation against Muslims.</p>
+<h4>2. The counts</h4>
+<p>The East Pakistan government stated that 29 people were killed in Khulna and Jessore. The Indian government estimated nearly 200. The US State Department memorandum of 16 January 1964 recorded a minimum of 300 Hindus killed at Narayanganj on 13–14 January alone, and put Calcutta deaths at about 175 with the total possibly three times higher. Contemporaneous accounts describe 200 to 300 Hindus massacred at the Khulna Launch Ghat and about 300 killed at Mongla. Unofficial reports put the Hindu dead at Narayanganj at 1,000; the Pakistani authorities called that exaggerated. For the year as a whole the Pakistani government’s own figure is 1,000 or more. In Calcutta, the official count was 264 dead — 208 from communal violence and 56 from police and military action — and most of those killed in the city were Muslims. Indian authorities put the Hindu refugees who arrived in West Bengal by April 1964 at 135,000.</p>
+<p class="note">Sources: FRUS 1964–68, vol. 25, doc. 4; Keesing’s, July 1964; New York Times, 12 January and 5 April 1964; PIB statement, 11 February 1964.</p></section>
+<section class="sec" id="s-9-4" data-spy><p class="part-label">CHAPTER 24</p><h3>1971. Bangladesh</h3><p class="standfirst"><em>Hindus specifically targeted, inside a much larger massacre</em></p><p class="note">Source: Archer Blood cable, 31 March 1971; Bangladesh Ministry of Foreign Affairs fact sheet on the 1971 genocide; Rounaq Jahan; R. J. Rummel; Sisson and Rose; Kalyan Chaudhuri; the Journal of the Asiatic Society of Bangladesh study of victim religion; 1971 Genocide in Bangladesh, Columbia University South Asia Institute.</p>
+<h4>1. The targeting</h4>
+<p>The Pakistani army’s campaign in East Pakistan singled out the Hindu community, and the documentary record on this is strong: the Archer Blood cable of 31 March 1971 reports the army burning Hindu and Bengali areas of Old Dhaka and shooting the occupants as they came out, and specific massacres of Hindus are documented, including 93 killed at Akhira in Dinajpur and about 3,000 Hindu men at Jathibhanga.</p>
+<h4>2. The total</h4>
+<p>The total death toll is given at figures an order of magnitude apart: the Bangladesh government claims about three million; Sisson and Rose put it near 300,000; Rummel about 1.5 million; Kalyan Chaudhuri about 1,247,000; international reporting at the time ranged from 1.5 to 3 million.</p>
+<h4>3. The Hindu share</h4>
+<p>A study of 5,013 identified victims found 2,114 Hindus, or 42 per cent, and extrapolates to roughly 1.2 million Hindu dead; that extrapolation rests on a small case sample and should be treated as Tier C. Against it stands the judgement of the Columbia University study: Hindus were especially targeted, but the majority of the victims were Bengali Muslims. The demographic trace is real either way — Hindus were 18.5 per cent of East Pakistan in 1961 and 13.5 per cent of Bangladesh in 1974, a fall far larger than emigration alone explains.</p>
+<p class="note">Sources: Blood cable, 31 March 1971; Bangladesh MOFA fact sheet; Jahan; Rummel, Statistics of Democide (1998); Sisson and Rose; Chaudhuri; Asiatic Society study; Columbia South Asia Institute.</p></section>
+<section class="sec" id="s-9-5" data-spy><p class="part-label">CHAPTER 25</p><h3>1971. Chuknagar and Jathibhanga</h3><p class="standfirst"><em>Ten thousand in five hours, or a few hundred</em></p><p class="note">Source: Bangladesher Shadhinota Juddho: Dalilpatro; Christian Gerlach, “Sounds of a Massacre: Chuknagar, East Pakistan, 1971” (2024), on 90 survivor accounts; Sarmila Bose, Dead Reckoning (2011); Salil Tripathi, The Caravan, 1 November 2014; Bangladesh Ministry of Foreign Affairs.</p>
+<h4>1. Chuknagar, 20 May 1971</h4>
+<p>Thousands of refugees had gathered at Chuknagar in Dumuria, Khulna, to cross to India. A squad of Pakistani soldiers arrived in two to four trucks in the late morning and shot the crowd for about five hours, concentrating on Hindu males between fifteen and sixty; men were checked for circumcision before being killed. Local estimates put the dead at 10,000 to 12,000, and the Bangladesh government’s own fact sheet says nearly ten thousand.</p>
+<h4>2. The objection to the figure</h4>
+<p>Sarmila Bose argues that a force of twenty to forty lightly armed men could not have killed 10,000 in a few hours, on ammunition grounds alone, and that the number is unhelpful. Gerlach’s reading of the survivor testimonies is more careful: one man who helped dump bodies in the river said he and others disposed of 4,200 in an incomplete count; the editor of the testimonies estimated 6,000 to 10,000; the ninety interviewees named 195 dead relatives between them. Nobody counted, no graves were marked, and whole families died, so no one came looking. Jathibhanga is the better documented of the two: about 3,000 Hindu men killed. Akhira, 93 killed, is likewise documented. The list’s range for Chuknagar — 8,000 to 12,000 — is at the top of the estimates and should carry Bose’s objection beside it.</p>
+<p class="note">Sources: Dalilpatro; Gerlach (2024); Bose, Dead Reckoning; Tripathi, The Caravan, 1 November 2014; Bangladesh MOFA.</p></section>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-10" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">VIII</div>
+  <p class="part-label">Part VIII</p>
+  <h2>The modern record</h2>
+  <p class="standfirst"><em>Fourteen episodes in independent India, and the counts since 2024 — 1980 to 2026</em></p>
+</header>
+<p>The modern figures are small and well documented. That is the finding of this part, and it is worth stating plainly at the start: every episode from 1980 to 2025 in this book has a death toll in the tens, except one in the low hundreds, and each of them can be checked against a police statement, a chargesheet, a court record or a contemporaneous report. Only the last two chapters — the attacks in Bangladesh since August 2024 — have counts that cannot be checked, because a state and a community organisation are counting the same events to different definitions.</p>
+<section class="sec" id="s-10-2" data-spy><p class="part-label">CHAPTER 26</p><h3>1980. Mandai, Tripura</h3><p class="standfirst"><em>Two hundred and fifty-five, or four hundred</em></p><p class="note">Source: The New York Times, 18 June 1980; TIME, 30 June 1980; India Today, 15 July 1980; The Telegraph (Kolkata), 12 February 2013; the Dinesh Singh Committee, appointed 8 July 1980.</p>
+<h4>1. What happened</h4>
+<p>On 8 June 1980 a mob of about a thousand armed Tripuri insurgents attacked the Bengali Hindu residents of Mandai village, 30 km from Agartala. They collected money, forced the villagers to watch their houses burn, and then killed them with guns, spears, bows and daos. Border forces arriving ten hours later found 350 bodies stacked along a strip of road. The killing was part of a wider outbreak across Tripura in which the official toll was a little over 450 killed and 500 missing, nearly 90 per cent of them Bengalis.</p>
+<h4>2. The count</h4>
+<p>The official figure for Mandai is 255 killed. Independent sources, foreign press and eyewitnesses put it between 350 and 400, and army sources were quoted at over 700 for the village. The victims were Bengali Hindus, mostly refugees from East Pakistan, and the perpetrators were Tripuri insurgents: this is an episode of ethnic violence against a religious minority, not a Hindu–Muslim riot, and it belongs in the record on those terms.</p>
+<p class="note">Sources: New York Times, 18 June 1980; TIME, 30 June 1980; India Today, 15 July 1980; Telegraph, 12 February 2013.</p></section>
+<section class="sec" id="s-10-3" data-spy><p class="part-label">CHAPTER 27</p><h3>1987. The Lalru bus</h3><p class="standfirst"><em>Thirty-eight, and the first time the figure was exact</em></p><p class="note">Source: The Washington Post, 7 July 1987; UPI, 6 July 1987; India Today, 31 July 1987; the Khalistan Commando Force note recovered from the bus.</p>
+<h4>1. The attack</h4>
+<p>On the night of 6 July 1987 five armed men stopped a Haryana Roadways bus near Lalru, between Chandigarh and the Punjab–Haryana border, on its way from Chandigarh to Rishikesh. They robbed the passengers, taunted them about the police chief Julio Ribeiro, told them to chant the Sikh greeting, and then shot them from both ends of the bus for about five minutes. Thirty-eight were killed and 32 injured; the driver, the only Sikh on the bus, was spared. A note left in the bus said that a hundred Hindus would be killed for every Sikh killed.</p>
+<h4>2. Why the number is exact</h4>
+<p>This is the first chapter in the book whose figure needs no qualification: the dead were counted, named and reported within a day, by police, by two wire services and by the passengers who survived. The victims were Hindu pilgrims, five of them women and four children. The following night, 32 more travellers were killed near Fatehabad in Haryana.</p>
+<p class="note">Sources: Washington Post, 7 July 1987; UPI, 6 July 1987; India Today, 31 July 1987.</p></section>
+<section class="sec" id="s-10-4" data-spy><p class="part-label">CHAPTER 28</p><h3>1989–2004. The Kashmiri Pandit killings</h3><p class="standfirst"><em>Two hundred and nineteen, and the exodus that is not disputed</em></p><p class="note">Source: Jammu and Kashmir government reply in the Assembly, reported in The Hindu, 23 March 2010; Ministry of Home Affairs figures under RTI, 2013; Alexander Evans; Kashmir Pandit Sangharsh Samiti survey, 2008–09; The Tribune, 27 March 2022.</p>
+<h4>1. The figures</h4>
+<p>The Jammu and Kashmir government recorded 219 killed between 1989 and 2004 and none thereafter; a Home Ministry RTI disclosure in 2013 gave 219; Alexander Evans estimated 228, or 388 including officials; the Kashmir Pandit Sangharsh Samiti put it at 399 between 1990 and 2022. Community organisations claim 1,200 to 1,600.</p>
+<h4>2. The displacement</h4>
+<p>Displacement: 90,000 to 100,000 of an estimated 120,000 to 140,000 left the Valley in early 1990. The list’s “Kashmiri Pandit exodus (1989–90) – 219–650+” mixes the two: 219 is a count of the killed, and the exodus was of a population, not a body count. Chapters 29, 30 and 32 below carry the massacres of Pandits who stayed or returned, which are separate entries in the same list.</p>
+<p class="note">Sources: J&amp;K Assembly reply, The Hindu, 23 March 2010; MHA under RTI, 2013; Evans; KPSS survey; The Tribune, 27 March 2022.</p></section>
+<section class="sec" id="s-10-5" data-spy><p class="part-label">CHAPTER 29</p><h3>1998. Wandhama, Prankote and Chapnari</h3><p class="standfirst"><em>Three villages, three counts, one year</em></p><p class="note">Source: US Department of State press statement, 27 January 1998; Amnesty International, ASA 20/01/98, 26 January 1998; BBC News, 26 January 1998; The Guardian, 24 March 2003; the South Asia Terrorism Portal’s tables of massacres.</p>
+<h4>1. Wandhama, 25 January 1998</h4>
+<p>On the night before Republic Day, about twenty-eight armed men dressed as Indian army soldiers entered Wandhama in Ganderbal district, assembled the members of four Kashmiri Pandit families and shot them. Twenty-three were killed: ten women, nine men and four children. One fourteen-year-old boy survived by hiding in the attic. The four houses and a small temple were burned. The state government blamed Lashkar-e-Taiba; no group claimed the attack; the State Investigation Agency reopened the case in August 2026.</p>
+<h4>2. Prankote, 17 April 1998</h4>
+<p>Militants entered four Hindu houses in Prankote and Dakikote in Udhampur district, ordered the inhabitants to convert and prove it by eating beef, and cut their throats when they refused. The victims included thirteen women and children, and the houses were burned. Most counts give 26 dead; others give 29, including a woman who escaped and died of her burns.</p>
+<h4>3. Chapnari, 19 June 1998</h4>
+<p>Twenty-five Hindus were killed and seven wounded at Chapnari in Doda district, in an attack attributed to militants infiltrating from Pakistan. Together the three episodes killed between 74 and 77 people in five months, all of them civilians selected for their religion, and all three counts are police figures.</p>
+<p class="note">Sources: State Department statement, 27 January 1998; Amnesty, ASA 20/01/98; BBC, 26 January 1998; SATP tables; The Guardian, 24 March 2003.</p></section>
+<section class="sec" id="s-10-6" data-spy><p class="part-label">CHAPTER 30</p><h3>2000. The Amarnath pilgrimage attacks</h3><p class="standfirst"><em>Thirty-two at Nunwan, eighty-nine in the series</em></p><p class="note">Source: The Tribune (Chandigarh), 3 August 2000; PTI; The Hindu timeline of attacks on civilians in Jammu and Kashmir, updated April 2025.</p>
+<h4>1. The Nunwan base camp, 2 August 2000</h4>
+<p>On 1 and 2 August 2000 militants carried out at least five coordinated attacks in Anantnag and Doda districts, aimed at the Amarnath pilgrimage and at migrant labourers. At the Nunwan base camp in Pahalgam, 32 people were killed: 21 Hindu pilgrims, seven local Muslim shopkeepers and porters, and three security officers. The list’s “~30” is this attack.</p>
+<h4>2. The series</h4>
+<p>Across the five attacks the official count was 89 killed and at least 62 injured; PTI reported 105. They included 27 migrant labourers killed at Mirbazar-Qazigund and Sandoo-Acchabal, eleven civilians killed in a village in Doda, seven members of one family in Kupwara and eight Village Defence Committee members in Doda.</p>
+<p class="note">Sources: The Tribune, 3 August 2000; PTI; The Hindu timeline, April 2025.</p></section>
+<section class="sec" id="s-10-7" data-spy><p class="part-label">CHAPTER 31</p><h3>2002. The Godhra train burning</h3><p class="standfirst"><em>Fifty-nine, and a cause that is still disputed</em></p><p class="note">Source: Nanavati–Mehta Commission of Inquiry, Part I report, 18 September 2008; Banerjee Commission report (2006), quashed by the Gujarat High Court; trial court judgment, February 2011, upheld by the Gujarat High Court, October 2017; Indian Express, 9 October 2017.</p>
+<h4>1. The fire</h4>
+<p>On the morning of 27 February 2002 the S-6 coach of the Sabarmati Express was set on fire near Godhra station. Fifty-nine passengers were burned to death, including 27 women and 10 children, and 48 were injured. They were kar sevaks returning from Ayodhya.</p>
+<h4>2. The dispute</h4>
+<p>Two accounts of the cause exist, and both are documented. The Nanavati–Mehta Commission, appointed by the Gujarat government, concluded in 2008 that the burning was a pre-planned act of arson by a large Muslim mob. The Banerjee Commission, appointed by the railway ministry in 2004, concluded in 2006 that it was an accident; the Gujarat High Court held its appointment unconstitutional and quashed its findings. An independent citizens' tribunal and several scholars have also concluded that the fire was probably accidental. In 2011 the trial court convicted 31 people of the burning, relying heavily on the Nanavati–Mehta report, and the Gujarat High Court upheld the convictions in 2017. The death toll is 59. Whether they were killed or died is the open question. The distinction matters, and this chapter is the only one in the book where it has to be made. The riots that followed in Gujarat killed more than a thousand people, overwhelmingly Muslims, and belong in the same sentence whenever this episode is cited.</p>
+<p class="note">Sources: Nanavati–Mehta Commission, Part I (2008); Banerjee Commission (2006); trial and High Court judgments (2011, 2017); Indian Express, 9 October 2017.</p></section>
+<section class="sec" id="s-10-8" data-spy><p class="part-label">CHAPTER 32</p><h3>2003. Nadimarg</h3><p class="standfirst"><em>Twenty-four, in army uniform, at midnight</em></p><p class="note">Source: The Guardian, 24 March 2003; South Asia Terrorism Portal; The Hindu timeline, updated April 2025.</p>
+<h4>1. The attack</h4>
+<p>Between 11 p.m. and midnight on 23 March 2003, eight to ten armed men in counterfeit army uniforms entered Nadimarg in Pulwama district, dragged the Hindu villagers from their homes, lined them up in front of the temple and shot them. Twenty-four were killed: eleven men, eleven women and two boys, aged from two to sixty-five. Some villagers hid or fled into the forest.</p>
+<h4>2. The count</h4>
+<p>The figure is a police figure, given the same night and unchanged since; the Jammu and Kashmir Police attributed the attack to Lashkar-e-Taiba and named its district commander. It was the largest attack on the state’s Hindu population to that date.</p>
+<p class="note">Sources: The Guardian, 24 March 2003; SATP; The Hindu timeline.</p></section>
+<section class="sec" id="s-10-9" data-spy><p class="part-label">CHAPTER 33</p><h3>2017. The Amarnath yatra bus</h3><p class="standfirst"><em>Eight, after the eighth died a week later</em></p><p class="note">Source: Jammu and Kashmir Police chargesheet, January 2018; Indian Express, 16 July 2017; India Today, 16 July 2017; The Guardian, 10 July 2017; Scroll, 1 February 2018.</p>
+<h4>1. The attack</h4>
+<p>On the evening of 10 July 2017 gunmen opened fire on a bus carrying Amarnath pilgrims near Botengoo and Khanabal in Anantnag district, after first attacking a police bunker and a picket. Seven were killed that night and about eighteen were injured; an eighth, a woman of 47, died in hospital on 16 July. All the pilgrims who died were from Gujarat and Maharashtra.</p>
+<h4>2. The investigation</h4>
+<p>The police charged eleven people, including four Lashkar-e-Taiba gunmen and a juvenile, and found that at least 43 bullets had struck the bus. The attackers had tried the previous day and found no isolated yatri vehicle. It was the deadliest attack on Amarnath pilgrims since 2000.</p>
+<p class="note">Sources: J&amp;K Police chargesheet, January 2018; Indian Express, 16 July 2017; Guardian, 10 July 2017; Scroll, 1 February 2018.</p></section>
+<section class="sec" id="s-10-10" data-spy><p class="part-label">CHAPTER 34</p><h3>2017. Kha Maung Seik, Myanmar</h3><p class="standfirst"><em>Ninety-nine presumed, forty-five buried</em></p><p class="note">Source: Amnesty International, “Myanmar: New evidence reveals Rohingya armed group massacred scores in Rakhine State”, 22 May 2018, and the underlying briefing ASA 16/8454/2018.</p>
+<h4>1. The massacre</h4>
+<p>At about eight in the morning on 25 August 2017, fighters of the Arakan Rohingya Salvation Army attacked the Hindu community of Ah Nauk Kha Maung Seik in northern Maungdaw. They rounded up all 69 Hindus present, robbed and bound them, marched them out of the village, separated the men from the women and children, and killed 53 of them execution-style. The victims were 20 men, 10 women and 23 children, fourteen of the children under eight. Sixteen people — eight women and eight children — were spared on condition that the women convert and marry men chosen by the fighters.</p>
+<h4>2. The ninety-nine</h4>
+<p>In the neighbouring village of Ye Bauk Kyar, all 46 Hindu men, women and children disappeared the same day and are presumed killed by the same fighters. The total presumed dead is therefore 99. In late September 2017, four mass graves were opened containing the remains of 45 people, all identified as residents or visitors of Ah Nauk Kha Maung Seik. The rest have never been found. ARSA denies responsibility, and no independent investigator has had unrestricted access to the site. Amnesty’s finding is the most thorough account, and it is Tier A on the graves and Tier C on the 99.</p>
+<p class="note">Sources: Amnesty International, 22 May 2018, and briefing ASA 16/8454/2018.</p></section>
+<section class="sec" id="s-10-11" data-spy><p class="part-label">CHAPTER 35</p><h3>2021. Durga Puja violence in Bangladesh</h3><p class="standfirst"><em>Eight dead, three or four of them Hindus</em></p><p class="note">Source: The Guardian, 16 October 2021; BBC News, 21 October 2021; Human Rights Watch, 21 October 2021; Bangladesh Hindu Buddhist Christian Unity Council press conference, 6 November 2021, reported in The Daily Star.</p>
+<h4>1. What happened</h4>
+<p>On 13 October 2021 a photograph circulating on social media was said to show a copy of the Quran on the knee of a deity at a Durga Puja mandap in Cumilla. Mobs attacked the mandap that morning and then, over the following days, temples and puja venues in at least 27 districts. Police opened fire on crowds in Cumilla, and paramilitary forces were deployed to more than 30 districts. Mobile internet was shut down.</p>
+<h4>2. The count</h4>
+<p>At least eight people were killed across the country: three or four Hindus and four or five Muslims, the latter mostly shot by police. The Hindu dead included Dilip Das, an elderly man from Cumilla; Jatan Kumar Saha, killed at Begumganj; and Pranta Chandra Das, a 21-year-old student beaten to death at an ISKCON temple complex in Noakhali. The Unity Council counted 117 temples and mandaps vandalised and 301 Hindu homes and businesses damaged. The list’s “8” is therefore the total for both communities, not the Hindu toll, and the same list’s implication that eight Hindus were killed is wrong by a factor of two. The vandalism was almost entirely one-directional.</p>
+<p class="note">Sources: Guardian, 16 October 2021; BBC, 21 October 2021; HRW, 21 October 2021; Unity Council, 6 November 2021; Daily Star, 17 October 2021.</p></section>
+<section class="sec" id="s-10-12" data-spy><p class="part-label">CHAPTER 36</p><h3>2024. The Reasi bus attack</h3><p class="standfirst"><em>Nine, in a gorge, on the way back from Shiv Khori</em></p><p class="note">Source: Reuters, 9 June 2024; The Hindu, 10 and 12 June 2024; Indian Express, 10 June 2024; Jammu and Kashmir Police statements.</p>
+<h4>1. The attack</h4>
+<p>At about 6.10 p.m. on 9 June 2024, militants ambushed a 53-seater bus carrying Hindu pilgrims from the Shiv Khori temple to Katra, near Teryath village in the Pouni area of Reasi district. The driver was hit, the bus left the road and fell into a deep gorge, and the gunmen fired on it again where it lay. Nine were killed — seven pilgrims, the driver and the conductor — and 33 to 41 were injured, ten of them with gunshot wounds.</p>
+<h4>2. Responsibility</h4>
+<p>The Resistance Front, an offshoot of Lashkar-e-Taiba, claimed the attack and then denied it; the Jammu and Kashmir Police attributed it to Lashkar-e-Taiba and released a sketch of a suspect with a reward of twenty lakh rupees. The National Investigation Agency took over the case. The dead came from Rajasthan, Uttar Pradesh and Delhi, and included a two-year-old child.</p>
+<p class="note">Sources: Reuters, 9 June 2024; The Hindu, 10 and 12 June 2024; Indian Express, 10 June 2024.</p></section>
+<section class="sec" id="s-10-13" data-spy><p class="part-label">CHAPTER 37</p><h3>2024–25. The attacks in Bangladesh</h3><p class="standfirst"><em>Three, or twenty-three, or eighty-two</em></p><p class="note">Source: Bangladesh Hindu Buddhist Christian Unity Council reports for 21 August–31 December 2024 and for 2025; Ministry of External Affairs reply to Lok Sabha unstarred question 694, 7 February 2025; Ain o Salish Kendra documentation; Netra News on the nine September 2024 deaths; interim government press wing, 11 January 2025.</p>
+<h4>1. After 5 August 2024</h4>
+<p>The fall of the Hasina government on 5 August 2024 was followed by attacks on Hindu homes, businesses and temples across the country. The Unity Council recorded 2,010 incidents between 4 and 20 August. The police examined 1,769 incidents and classified 1,234 as politically motivated, 20 as communal and 161 as false reports. Ain o Salish Kendra recorded 147 incidents in 2024, four deaths and 408 houses attacked.</p>
+<h4>2. The counts</h4>
+<p>The Ministry of External Affairs told the Lok Sabha on 7 February 2025 that since August 2024 reports cited the deaths of 23 Hindus and 152 incidents of attack on Hindu temples, and that 76 cases of attack on Hindus had been reported between 26 November 2024 and 25 January 2025. The Unity Council’s own figure for 21 August to 31 December 2024 is also 23 killed, in 174 incidents, with nine rapes and 64 attacks on places of worship. For 2025 the Council recorded 522 incidents and 61 to 66 killed; ASK recorded 42 attacks on Hindus and one death. Netra News examined the nine Hindu deaths of September 2024 that the Council attributed to anti-Hindu hatred and found no clear religious motive in them. That is the crux: the state counts communal incidents and finds few; the community organisation counts incidents in which the victim was a minority and finds many; and the two counts cannot both be describing the same thing. The list’s “3–82+” is a range assembled from both, and somewhere between a handful and a few dozen Hindus were killed in religiously or politically framed attacks in this period, and that no authority has produced a verified total.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Source</th><th>Period</th><th>Killed</th><th>Incidents</th></tr></thead><tbody><tr><td>Unity Council</td><td>21 Aug – 31 Dec 2024</td><td>23</td><td>174</td></tr><tr><td>MEA, Lok Sabha</td><td>since Aug 2024</td><td>23</td><td>152 temple attacks</td></tr><tr><td>ASK</td><td>2024</td><td>4</td><td>147</td></tr><tr><td>Police / interim government</td><td>5–20 Aug 2024</td><td>—</td><td>1,769 examined; 20 communal</td></tr><tr><td>Unity Council</td><td>2025</td><td>61–66</td><td>522</td></tr><tr><td>ASK</td><td>2025</td><td>1</td><td>42 attacks on Hindus</td></tr></tbody></table></div></figure>
+<p class="note">Sources: Unity Council reports (2024, 2025); MEA, Lok Sabha question 694, 7 February 2025; ASK; Netra News; interim government press wing, 11 January 2025.</p></section>
+<section class="sec" id="s-10-14" data-spy><p class="part-label">CHAPTER 38</p><h3>2025. The Pahalgam attack</h3><p class="standfirst"><em>Twenty-six, in a meadow, on a Tuesday afternoon</em></p><p class="note">Source: Reuters, 23 April 2025; BBC News, 23 April 2025; The Hindu, 22–24 April 2025; Indian Express, 22 April 2025; AP, 23 April 2025.</p>
+<h4>1. The attack</h4>
+<p>At about 1.50 p.m. on 22 April 2025, three to five gunmen came out of the pine forest around the Baisaran meadow, about six kilometres from Pahalgam, and opened fire on tourists at three points where they had gathered. The firing lasted twenty-five to thirty minutes. Twenty-six people were killed, all of them men, and seventeen to twenty were injured. About a thousand people were in the area.</p>
+<h4>2. Who was killed</h4>
+<p>Twenty-five of the dead were Indian and one was Nepali. Most were Hindu tourists; a Christian tourist and a local Muslim pony-ride operator were also killed. Survivors described the gunmen asking men their religion and, in at least one case, shooting a man who said he was not a Muslim. The government has not given an official account of whether the victims were selected by religion. The Resistance Front claimed responsibility. It was the deadliest attack on civilians in India since 2008.</p>
+<p class="note">Sources: Reuters, 23 April 2025; BBC, 23 April 2025; The Hindu, 22–24 April 2025; AP, 23 April 2025.</p></section>
+<section class="sec" id="s-10-15" data-spy><p class="part-label">CHAPTER 39</p><h3>2026. Bangladesh, January to June</h3><p class="standfirst"><em>Forty-four, on the community’s count</em></p><p class="note">Source: Bangladesh Hindu Buddhist Christian Unity Council report for 1 January–30 June 2026, released 27 July 2026 and reported in The Daily Star and Prothom Alo; Ain o Salish Kendra, January–August 2026; Human Rights Spring; police headquarters statement, 15 July 2025.</p>
+<h4>1. The count</h4>
+<p>The Unity Council reported on 27 July 2026 that 44 members of religious minority communities had been killed in 40 incidents in the first six months of the year, alongside 257 incidents of communal violence: 62 attacks on places of worship, idol vandalism, looting and arson; 47 attacks on homes and businesses; five cases of rape or gang rape; fifteen cases of land seizure; and nine arrests over alleged insults to religion.</p>
+<h4>2. The dispute</h4>
+<p>Ain o Salish Kendra’s parallel count for January to June 2026 records 32 incidents against Hindus and eight dead, with seven temples attacked and six homes burned. The police position, stated in July 2025 about an earlier six-month count of 27 minority deaths, is that none of the deaths was communally motivated: 22 were registered as ordinary murder cases and five as unnatural deaths, arising from land disputes, robbery, financial quarrels and family conflicts.</p>
+<p>The list’s 44 is therefore the Unity Council’s figure, and it is the highest of the three counts in circulation. It is not a verified total, and this book presents it as a claim by a named organisation, which is what it is. That is Tier C, and it is the most recent entry in the record.</p>
+<p class="note">Sources: Unity Council report, 27 July 2026, via Daily Star and Prothom Alo; ASK, January–August 2026; police headquarters, 15 July 2025.</p></section>
+</article>
+    </div>
+    <div class="wrap">
+<article class="part" id="part-11" data-spy>
+<header class="part-head">
+  <div class="part-num" aria-hidden="true">IX</div>
+  <p class="part-label">Part IX</p>
+  <h2>The aggregates</h2>
+  <p class="standfirst"><em>The two great numbers, and what the record supports</em></p>
+</header>
+<p>Two numbers dominate this subject and both are unusable. This part sets out what they claim, who rejected them and on what ground, and then states the range that the chapters above will bear.</p>
+<section class="sec" id="s-11-2" data-spy><p class="part-label">CHAPTER 40</p><h3>The sixty million, and the four hundred million</h3><p class="standfirst"><em>Two numbers that cannot be reconciled with any record</em></p><p class="note">Source: K. S. Lal, Growth of Muslim Population in Medieval India (1973); reviews by Simon Digby, BSOAS (1975), Irfan Habib, Indian Historical Review (1978), and Fritz Lehmann.</p>
+<h4>1. Lal’s estimate</h4>
+<p>K. S. Lal estimated that 60 to 80 million people died in India between 1000 and 1525, with about two million in Mahmud of Ghazni’s invasions alone. Lal himself wrote that he claimed no finality and that such estimates tend to be tentative. The work was rejected on method by Simon Digby in the Bulletin of the School of Oriental and African</p>
+<p>Studies, by Irfan Habib in the Indian Historical Review, and by Fritz Lehmann, who called it a mixture of half-truth and downright error. The figures are derived from back-projecting pre-census populations and cannot carry the weight placed on them.</p>
+<h4>2. The four hundred million</h4>
+<p>The second is the claim of 400 million Hindus killed, sometimes attributed to Firishta. Firishta gives no such figure. Four hundred million exceeds any plausible estimate of the entire population of the subcontinent in the period, by a factor of several. Neither number is caste-specific, and neither can be reconciled with the documented record set out in the preceding thirty-nine chapters. A document that used them would be worthless as a record.</p>
+<p class="note">Sources: Lal (1973); Digby, BSOAS (1975); Habib, IHR (1978); Lehmann.</p></section>
+<section class="sec" id="s-11-3" data-spy><p class="part-label">CHAPTER 41</p><h3>What the record actually supports</h3><p class="standfirst"><em>The range, and where it comes from</em></p><p class="note">Source: synthesis of chapters 1–40.</p>
+<h4>1. The range</h4>
+<p>Counting only deaths attributable to religious persecution or communal violence, and excluding famine, the defensible total for 700 to 2026 is on the order of one to three million. The two largest components are Partition, at roughly 200,000 to 500,000 Hindus and Sikhs, and the 1971 war in Bangladesh, at an unknown figure inside a contested range whose upper bound is about 1.2 million Hindus on one extrapolation and much less on others. 1857 contributes a share of 100,000 to 800,000 dead that cannot be separated by religion. Everything before 1800, taken together, contributes figures that are real as events and unusable as numbers.</p>
+<h4>2. The distinction that matters most</h4>
+<p>Counting famine as well, the number reaches the tens of millions, and the cause is imperial economic policy and monsoon failure, not religion. That distinction is the most important one in this book. What this means in practice: the medieval chronicles are evidence that violence happened, not evidence of how much. The modern record is better and smaller than the medieval claims. And the largest single loss of Hindu life under foreign rule in this period was not a massacre at all.</p>
+<p class="note">Sources: Synthesis of chapters 1–40.</p></section>
+<section class="sec" id="s-11-4" data-spy><h3>Appendix A. The list of thirty-six</h3>
+<p>The list this book answers gives thirty-six numbered episodes, with a bare figure against each and no source. Every one of them is treated in a chapter above. The table maps each entry to its chapter and states what the sources actually support, so that the two documents can be read side by side. Where the list is right, it says so.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>#</th><th>As the list gives it</th><th>Figure in the list</th><th>Ch.</th><th>What this book finds</th></tr></thead><tbody><tr><td>1</td><td>Battle of Peshawar (1001)</td><td>5,000–15,000</td><td>2</td><td>Utbi's own figure is 15,000; range accepted, Tier B</td></tr><tr><td>2</td><td>Sack of Somnath (1026)</td><td>50,000</td><td>3</td><td>50,000 or 60,000 in the same author; Tier B</td></tr><tr><td>3</td><td>Siege of Chittor (1303)</td><td>30,000</td><td>5</td><td>Amir Khusrau, eyewitness; disputed as 3,000; Tier B/C</td></tr><tr><td>4</td><td>Bahmani–Vijay anagara war (1366)</td><td>500,000</td><td>6</td><td>Firishta, 250 years later; Tier B</td></tr><tr><td>5</td><td>Timur's sack of Delhi (1398)</td><td>~100,000</td><td>7</td><td>The perpetrator's own memoir; Tier B</td></tr><tr><td>6</td><td>Massacre of Chittor (1568)</td><td>~30,000</td><td>8</td><td>Mughal chroniclers; Tier B</td></tr><tr><td>7</td><td>Nadir Shah's sack of Delhi (1739)</td><td>20,000–30,00 0</td><td>10</td><td>Sarkar reads 20,000; victims of both faiths; Tier C</td></tr><tr><td>8</td><td>Mathura–Vrind avan–Gokul (1757)</td><td>thousands</td><td>11</td><td>Well attested; no total in any source; Tier B/C</td></tr><tr><td>9</td><td>Coorg &amp; Malabar (1784–92)</td><td>40,000–70,00 0</td><td>12– 13</td><td>These are captives, not dead; Tier C</td></tr><tr><td>10</td><td>Moplah rebellion (1921)</td><td>~600</td><td>16</td><td>Arya Samaj's count of Hindus; Curzon said 1,000; Tier C</td></tr><tr><td>11</td><td>Kohat riots (1924)</td><td>155</td><td>17</td><td>155 is casualties, not deaths; 12–20 Hindus died; Tier A</td></tr><tr><td>12</td><td>Great Calcutta Killings (1946)</td><td>4,000–10,000</td><td>18</td><td>Correct as a total; most victims Muslim; Tier C</td></tr><tr><td>13</td><td>Noakhali riots (1946)</td><td>200–285</td><td>19</td><td>About 200 official; 285 by Sukumar Roy; Tier A/C</td></tr><tr><td>14</td><td>Rawalpindi massacres (1947)</td><td>7,000–8,000</td><td>20</td><td>2,263 official; 4,000–8,000 on later work; Tier C</td></tr><tr><td>15</td><td>Partition violence (1947–48)</td><td>200,000–2 million</td><td>21</td><td>Total for all communities; Hindus and Sikhs 200,000–500,000; Tier C</td></tr><tr><td>16</td><td>1950 East Pakistan riots</td><td>1,000–10,000</td><td>22</td><td>About 10,000 claimed; 222 in the Pakistani count; Tier C</td></tr><tr><td>17</td><td>1964 East Pakistan riots</td><td>1,000+</td><td>23</td><td>29 (Pakistan) to 1,000+ (Indian estimates); Tier C</td></tr><tr><td>18</td><td>1971 Bangladesh genocide</td><td>300,000–3 million</td><td>24</td><td>Total for all communities; Hindus ~40 per cent; Tier C</td></tr><tr><td>19</td><td>Chuknagar massacre (1971)</td><td>8,000–12,000</td><td>25</td><td>10,000–12,000 claimed; disputed; Tier C</td></tr><tr><td>20</td><td>Jathibhanga massacre (1971)</td><td>3,000–3,500</td><td>25</td><td>About 3,000 Hindu men, documented; Tier C</td></tr><tr><td>21</td><td>Mandai massacre (1980)</td><td>255–400</td><td>26</td><td>255 official; 350–400 independently; Tier A/C</td></tr><tr><td>22</td><td>Lalru bus massacre (1987)</td><td>38</td><td>27</td><td>Correct; Tier A</td></tr><tr><td>23</td><td>Kashmiri Pandit exodus (1989–90)</td><td>219–650+</td><td>28</td><td>219 official; 399 on the community's count; Tier A</td></tr><tr><td>24</td><td>Wandhama massacre (1998)</td><td>23</td><td>29</td><td>Correct; Tier A</td></tr><tr><td>25</td><td>Prankote massacre (1998)</td><td>~26</td><td>29</td><td>26 in most counts, 29 in others; Tier A</td></tr><tr><td>26</td><td>Chapnari massacre (1998)</td><td>~25</td><td>29</td><td>25 killed, 7 wounded; Tier A</td></tr><tr><td>27</td><td>Amarnath base camp attack (2000)</td><td>~30</td><td>30</td><td>32 killed at Nunwan, 21 of them pilgrims; Tier A</td></tr><tr><td>28</td><td>Godhra train burning (2002)</td><td>59</td><td>31</td><td>Correct as a death count; the cause is disputed; Tier A/C</td></tr><tr><td>29</td><td>Nadimarg massacre (2003)</td><td>24</td><td>32</td><td>Correct; Tier A</td></tr><tr><td>30</td><td>Amarnath bus attack (2017)</td><td>8</td><td>33</td><td>Correct after the eighth death on 16 July; Tier A</td></tr><tr><td>31</td><td>Kha Maung Seik, Myanmar (2017)</td><td>up to 99</td><td>34</td><td>99 presumed; 45 bodies recovered; Tier A/C</td></tr><tr><td>32</td><td>Durga Puja violence, Bangladesh (2021)</td><td>8</td><td>35</td><td>8 dead in all; 3–4 of them Hindus; Tier A/C</td></tr><tr><td>33</td><td>Reasi bus attack (2024)</td><td>9</td><td>36</td><td>Correct; Tier A</td></tr><tr><td>34</td><td>Bangladesh attacks (2024–25)</td><td>3–82+</td><td>37</td><td>A range across incompatible definitions; Tier C</td></tr><tr><td>35</td><td>Pahalgam massacre (2025)</td><td>26</td><td>38</td><td>Correct; mostly Hindu men; Tier A</td></tr><tr><td>36</td><td>Bangladesh attacks (Jan–Jun 2026)</td><td>44</td><td>39</td><td>The community's own count; the state disputes it; Tier C</td></tr></tbody></table></div></figure>
+<p>This book is a record, not an argument for a total. The figures above are the figures the sources give, labelled by what kind of evidence they rest on. Where a source is a community organisation counting its own community, it is named. Where a source is a state counting its own citizens, it is named. Where the two disagree by a factor of five, both are given.</p></section>
+<section class="sec" id="s-11-5" data-spy><h3>Appendix B. Temples destroyed, and the mosques built on their sites</h3>
+<p>The temples were destroyed, and the record of it is on the buildings. It is in the inscriptions cut into the mosques that replaced them, in the chronicles of the sultans who ordered the work, in the surveys of the Archaeological Survey of India, and now in the findings of the courts. This appendix sets that record out: the numbers the sources give, the mosques that stand on the sites of destroyed temples, and what has been established at each place.</p>
+<p class="note">Sources: Richard M. Eaton, “Temple Desecration and Indo-Muslim States”, Journal of Islamic Studies 11:3 (2000), with its table of eighty instances; Sita Ram Goel, Arun Shourie, Harsh Narain, Jay Dubashi and Ram Swarup, Hindu Temples: What Happened to Them, 2 vols (Voice of India, 1990–91); Archaeological Survey of India survey reports and monument records; Supreme Court and High Court judgments, 2019–2026.</p>
+<h4>1. How many temples were destroyed</h4>
+<p>The figures the sources give are these. Sixty thousand is the number given in the Hindu literature on the destruction of the temples. Two thousand is the number of mosques and monuments standing on temple sites or built from temple stone, listed state by state by Sita Ram Goel and his colleagues from the Survey’s reports, the district gazetteers and the inscriptions; its compilers call it a preliminary survey and the tip of an iceberg, because a single mosque can account for many temples. Twenty-seven is what the Persian inscription on the Quwwat-ul-Islam mosque in Delhi records for that one building. Ten thousand is what Utbi records for Kanauj in 1018. Eighty is the number of desecrations Richard Eaton found recorded in contemporary and near-contemporary evidence between 1192 and 1729.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Figure</th><th>What it counts</th><th>Where it is written</th><th>Tier</th></tr></thead><tbody><tr><td>60,000</td><td>Temples destroyed</td><td>The number given in the Hindu literature on the subject</td><td>—</td></tr><tr><td>2,000</td><td>Mosques and monuments on temple sites, or built from temple stone</td><td>Goel et al. (1990), from Survey reports, gazetteers and inscriptions</td><td>B</td></tr><tr><td>80</td><td>Desecrations recorded in contemporary or near-contemporary evidence, 1192–1729</td><td>Eaton (2000), table of instances</td><td>A/B</td></tr><tr><td>27</td><td>Temples whose stone went into one mosque</td><td>Persian inscription, Quwwat-ul-Islam mosque, Delhi</td><td>A</td></tr><tr><td>10,000</td><td>Temples at Kanauj, 1018</td><td>Utbi, Tarikh-i-Yamini</td><td>B</td></tr></tbody></table></div></figure>
+<p>Three of these are counts made from the record: the inscription in Delhi, Utbi’s entry for Kanauj, and Eaton’s table. Goel’s two thousand counts buildings that still stand, not temples destroyed, and every entry in it can be checked against the building named; the Quwwat-ul-Islam entry alone accounts for twenty-seven temples, which is why he calls the list a floor and not a total.</p>
+<h4>2. What the record shows</h4>
+<p>Three things are plain in it. The destruction was the work of the state: ordered by sultans, governors and commanders, and carried out on campaign, at the annexation of a kingdom, or in the punishment of a rebellion. It fell on the temples that mattered most — the royal temples that housed a dynasty’s state deity — which is why the same sites are recorded again and again as they were rebuilt and pulled down again: Somnath in 1026, in 1299, in 1395 and in 1706. And it left a building behind. The stone was reused and a mosque was raised on the site, which is what the inscriptions say, and what the surveys and the courts have since found at Delhi, Ajmer, Ayodhya, Varanasi, Dhar and Sambhal.</p>
+<h4>3. The mosques that stand on temple sites</h4>
+<p>The table gives the cases in which the record names both the temple and the mosque that replaced it: the date, the site, the temple, the mosque standing there now, and the evidence. Tier A is an inscription, an excavation or a judgment; Tier B a chronicle; Tier C a matter before a court.</p>
+<figure class="tbl nocap"><div class="tbl-scroll"><table><thead><tr><th>Date</th><th>Site</th><th>Temple</th><th>Mosque on the site</th><th>Evidence</th><th>Tier</th></tr></thead><tbody><tr><td>1193–98</td><td>Delhi</td><td>27 Hindu and Jain temples of the Tomar and Chauhan city</td><td>Quwwat-ul-Islam</td><td>Inscription on the eastern gateway; ASI</td><td>A</td></tr><tr><td>1199</td><td>Ajmer</td><td>Temples on the site</td><td>Adhai Din ka Jhonpra</td><td>ASI: built from the dismantled remains of temples</td><td>A</td></tr><tr><td>1395</td><td>Somnath, Gujarat</td><td>Somanatha temple</td><td>Mosque in the temple’s place</td><td>Firishta, in Cousens (1931); Eaton no. 26</td><td>B</td></tr><tr><td>1415</td><td>Sidhpur, Gujarat</td><td>Rudra Mahalaya</td><td>Mosque of Ahmad Shah</td><td>Eaton no. 34, from the Mirat-i-Sikandari</td><td>B</td></tr><tr><td>1478</td><td>Kondapalle, Andhra</td><td>Fort temple</td><td>Mosque on the site</td><td>Eaton: temple destroyed, mosque built on the site</td><td>B</td></tr><tr><td>1526</td><td>Sambhal, U.P.</td><td>Harihar (Kalki) temple</td><td>Shahi Jama Masjid</td><td>Suit 2024; Allahabad H.C., 2025; S.C. reserved 2026</td><td>C</td></tr><tr><td>1528–29</td><td>Ayodhya, U.P.</td><td>Ram Janmabhoomi</td><td>Babri Masjid, razed 1992; temple 2024</td><td>ASI report 2003; Supreme Court 2019</td><td>A</td></tr><tr><td>14th c.</td><td>Dhar, M.P.</td><td>Bhojshala: temple of Saraswati and Sanskrit college, 1034</td><td>Kamal Maula mosque</td><td>ASI survey, 2024; M.P. High Court, 15 May 2026</td><td>A</td></tr><tr><td>1669</td><td>Varanasi, U.P.</td><td>Vishweshwar temple</td><td>Gyanvapi mosque</td><td>ASI report, 2024; Maasir-i-Alamgiri; Allahabad H.C., 2024</td><td>A</td></tr><tr><td>1670</td><td>Mathura, U.P.</td><td>Keshavdev temple</td><td>Shahi Eidgah</td><td>Eaton no. 70, from Saqi Mustaid Khan; suits pending</td><td>B/C</td></tr><tr><td>1706</td><td>Somnath, Gujarat</td><td>Somanatha, rebuilt</td><td>Mosque by imperial order</td><td>Mirat-i-Ahmadi; Sarkar, History of Aurangzib</td><td>B</td></tr></tbody></table></div></figure>
+<h4>4. What the courts have found</h4>
+<p>Ayodhya, 2019. On the Survey’s excavation of 2003, the Supreme Court found beneath the mosque the remains of a large structure with temple-like features, and held that the mosque had not been built on vacant land. The site went to the Hindu parties and alternative land to the Muslim parties. Varanasi, 2024. The Survey’s report found that a Hindu temple stood before the mosque, that its western wall survives as part of the mosque, and that 34 inscriptions on the reused stones carry the names of deities. The Allahabad High Court allowed worship in one of the cellars in February 2024. In December 2024 the Supreme Court barred fresh suits and interim orders in such cases until it rules on the Places of Worship Act. Dhar, 2026. The Madhya Pradesh High Court held on 15 May 2026 that the character of the Bhojshala complex is that of a temple of Saraswati, on the Survey’s report of 2024: 94 sculptures, more than 150 Sanskrit inscriptions, and pillars reused with the figures of deities mutilated. In July 2026 the Supreme Court declined to restore the earlier arrangement and ordered an alternative space for Friday prayers while the appeal is heard. Sambhal and Mathura. At Sambhal the Allahabad High Court upheld the suit and the survey in May 2025, and the Supreme Court reserved judgment on the challenge in September 2026. At Mathura 18 suits are before the High Court, which held them maintainable in August 2024; the survey remains stayed.</p>
+<h4>5. The count</h4>
+<p>Five places in the table rest on an inscription, an excavation or a judgment: Delhi, Ajmer, Ayodhya, Varanasi and Dhar. Sambhal is before the Supreme Court. Somnath, Sidhpur, Kondapalle and Mathura rest on the Persian chronicles, and at Somnath and Mathura the mosque itself is the converted temple. The figures are of different things and are not added together here. What they establish is one fact, at named places and by named rulers: the temples were pulled down, the stone was used, and a mosque was raised on the site. That is written on the buildings, and it is what the surveys and the courts have now confirmed.</p>
+<p class="note">Sources: Eaton, “Temple Desecration and Indo-Muslim States” (2000) with its table of eighty instances; Goel et al. (1990–91); ASI, report on the scientific survey of the Gyanvapi mosque complex (2024) and of the Bhojshala complex (2024); M. Siddiq v. Mahant Suresh Das (2019); Committee of Management, Jami Masjid Sambhal v. Hari Shankar Jain, Allahabad High Court (2025); Hindu Front for Justice v. Union of India, Madhya Pradesh High Court (2026); Mirat-i-Ahmadi, trans. Lokhandwala; Henry Cousens, Somanatha and Other Mediaeval Temples in Kathiawad (1931); Jadunath Sarkar, History of Aurangzib, vol. 3.</p></section>
+<section class="sec" id="s-11-6" data-spy><h3>References</h3>
+<p>Sources are given in full at the head of each chapter and in the notes at its end. The list below collects them by subject, for the reader who wants the whole apparatus in one place.</p>
+<p>1. Chachnama; Al-Utbi, Tarikh-i-Yamini; Hasan Nizami, Taj-ul-Maasir; Amir</p>
+<p class="note">Khusrau, Khaza’in ul-Futuh; Ziauddin Barani, Tarikh-i-Firuz Shahi; Timur,</p>
+<p>Malfuzat — all in H. M. Elliot and John Dowson, The History of India as Told by Its Own Historians (1867–77), vols 1–4. 2. Firishta, Tarikh-i-Firishta, in the Dow and Briggs translations used by Robert Sewell, A Forgotten Empire (1900); Haroon Khan Sherwani, The Bahmanis of the Deccan (1985); B. P. Saksena and K. S. Lal on the Khaljis, in A</p>
+<p class="note">Comprehensive History of India, vol. 5 (1970), and Lal, History of the Khaljis</p>
+<p>(1950). 3. Abul Fazl, Akbar-nama; Badauni, Muntakhab-ut-Tawarikh, trans. Ranking and Lowe (Bibliotheca Indica, 1898–1925). 4. Alan Machado Prabhu, Goa Inquisition auto-da-fé statistics, Arquivo Nacional da Torre do Tombo and Biblioteca Nacional de Portugal; UNIFESP database, 1650–1806; Anant Priolkar, The Goa Inquisition (1961). 5. Jadunath Sarkar, Nadir Shah (1938), ch. 19, and Fall of the Mughal Empire, vol. 2 (1950); Laurence Lockhart, Nadir Shah (1938); Abdul Karim, Bayan-i-Waqi; Anand Ram Mukhlis; Harcharandas; Jonas Hanway. 6. Ghulam Hasan Samin, trans. William Irvine, Indian Antiquary, vol. 36 (1907), on Mathura and Vrindavan in 1757. 7. Kerala District Gazetteers; Francois Ripaud’s diaries; Mir Hussain Ali Khan Kirmani, History of Tipu Sultan, trans. W. Miles (1864); Mark Wilks, Historical Sketches of the South of India (1817); Ram Chandra Rao “Punganuri”; Mohibbul Hasan, History of Tipu Sultan (1951); The Wire, 13 March 2016; Frontline, “Tipu in Malabar”, 21 December 2017, and “Tipu — fact and fiction”, 21 December 2016; Muhamad Ismail’s doctoral thesis (2016). 8. Mike Davis, Late Victorian Holocausts (2001), Table P1; William Digby,</p>
+<p class="note">Prosperous British India (1901); Arup Maharatna, The Demography of Famine (1996); Cambridge Economic History of India, vol. 2; Famine Enquiry</p>
+<p>Commission, Report on Bengal (1945); Tirthankar Roy’s critique. 9. On 1857: parliamentary returns of 1842 and 1852; Rudrangshu Mukherjee on the reprisals in Awadh; Amaresh Misra in The Guardian, 24 August 2007, and Saul David’s rejection of his figure. 10. On the Moplah rebellion: The Moplah Rebellion, 1921–1922, the Madras Government inquiry report (1922); Hansard, 8 November 1921; Roland E. Miller; Indian Express, 20 August 2021.</p>
+<p>11. On Kohat: Hansard, 9 October 1924; Patrick McGinn, South Asia Research 6:2 (1986), pp. 139–158. 12. On 1946: Sciences Po Mass Violence and Resistance programme, The Calcutta Riots of 1946; Nakazato Nariaki, “The Politics of a Partition Riot” (2004); H. V. Hodson, The Great Divide; Hansard, 4 and 27 November 1946; Sukumar Roy (1947); Nirmal Kumar Bose, My Days with Gandhi. 13. On Partition: Urvashi Butalia, The Other Side of Silence (1998); Gopal Das Khosla; Penderel Moon; Ishtiaq Ahmed, The Punjab Bloodied, Partitioned and Cleansed; Gurbachan Singh Talib for the SGPC (1950); Gurharpal Singh and Giorgio Shani (2021); Ian Talbot (2007); census-based studies of Punjab migration; Nehru to Gandhi, 22 August 1947. 14. On 1950: Jogendra Nath Mandal’s resignation letter, 9 October 1950; Selected Works of Jawaharlal Nehru, 2nd series, vol. 14, pp. 89–90 and 127; Subhasri Ghosh. 15. On 1964: Foreign Relations of the United States 1964–68, vol. 25, doc. 4; Keesing’s Record of World Events, July 1964; New York Times, 12 January and 5 April 1964; PIB statement, 11 February 1964. 16. On 1971: Archer Blood cable, 31 March 1971; Bangladesh Ministry of Foreign Affairs fact sheet; Rounaq Jahan; R. J. Rummel, Statistics of Democide (1998); Sisson and Rose; Kalyan Chaudhuri; the Journal of the Asiatic Society of</p>
+<p class="note">Bangladesh study of victim religion; 1971 Genocide in Bangladesh, Columbia University South Asia Institute; Bangladesher Shadhinota Juddho: Dalilpatro;</p>
+<p>Christian Gerlach (2024); Sarmila Bose, Dead Reckoning (2011); Salil Tripathi, The Caravan, 1 November 2014. 17. On Mandai: New York Times, 18 June 1980; TIME, 30 June 1980; India Today, 15 July 1980; The Telegraph, 12 February 2013. 18. On Punjab: Washington Post, 7 July 1987; UPI, 6 July 1987; India Today, 31 July 1987. 19. On Kashmir: J&amp;K government reply in the Assembly, The Hindu, 23 March 2010; Ministry of Home Affairs figures under RTI, 2013; Alexander Evans; Kashmir Pandit Sangharsh Samiti survey, 2008–09; The Tribune, 27 March 2022; US State Department statement, 27 January 1998; Amnesty International, ASA 20/01/98; South Asia Terrorism Portal tables; The Tribune, 3 August 2000; The Guardian, 24 March 2003; J&amp;K Police chargesheet, January 2018; Indian Express, 16 July 2017; Reuters, 9 June 2024 and 23 April 2025; The Hindu, 10 and 12 June 2024 and 22–24 April 2025. 20. On Godhra: Nanavati–Mehta Commission of Inquiry, Part I (2008); Banerjee Commission (2006); trial court judgment (2011) and Gujarat High Court (2017). 21. On Myanmar: Amnesty International, 22 May 2018, and briefing ASA 16/8454/2018. 22. On Bangladesh since 2021: The Guardian, 16 October 2021; BBC News, 21 October 2021; Human Rights Watch, 21 October 2021; Bangladesh Hindu Buddhist Christian Unity Council reports for 2021, 2024, 2025 and</p>
+<p>January–June 2026; Ministry of External Affairs, Lok Sabha unstarred question 694, 7 February 2025; Ain o Salish Kendra documentation, 2024–26; Netra News; interim government press wing, 11 January 2025; police headquarters statement, 15 July 2025.</p>
+<p class="note">23. On the aggregates: K. S. Lal, Growth of Muslim Population in Medieval India</p>
+<p>(1973), with reviews by Simon Digby, BSOAS (1975), Irfan Habib, Indian Historical Review (1978), and Fritz Lehmann. 24. On temple destruction and the mosques built on temple sites: Richard M.</p>
+<p class="note">Eaton, Temple Desecration and Indo-Muslim States, Journal of Islamic Studies</p>
+<p>11:3 (2000); Sita Ram Goel et al., Hindu Temples: What Happened to Them, 2 vols (1990–91); ASI survey reports on the Gyanvapi and Bhojshala complexes</p>
+<p class="note">(2024); M. Siddiq v. Mahant Suresh Das (2019); Hindu Front for Justice v.</p>
+<p>Union of India, Madhya Pradesh High Court (2026); Allahabad High Court (2024, 2025).</p>
+<p class="note">A record of the dead: forty-one episodes, 700 to 2026. Set in Helvetica on a 6 by 9 inch page. Sources are given in the headnote and the closing note of every chapter; the consolidated list begins on page 58. Prepared November 2026.</p></section>
+</article>
+    </div>
+  </main>
+</div>
+
+<button class="totop" id="totop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var body=document.body, bar=document.getElementById('bar'), pct=document.getElementById('pct'),
+      tbNow=document.getElementById('tbNow'), side=document.getElementById('sidebar'),
+      scrim=document.getElementById('scrim'), navToggle=document.getElementById('navToggle'),
+      themeBtn=document.getElementById('themeBtn'), totop=document.getElementById('totop');
+  var spies=[].slice.call(document.querySelectorAll('[data-spy]'));
+  var partLinks={}; [].slice.call(document.querySelectorAll('.nv-part')).forEach(function(d){
+    partLinks[d.querySelector('.nv-h').getAttribute('data-part')]=d;});
+  var secLinks={}; [].slice.call(document.querySelectorAll('.nv-part ul a')).forEach(function(a){secLinks[a.getAttribute('href').slice(1)]=a;});
+
+  function setTheme(t){
+    if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}
+    else{document.documentElement.removeAttribute('data-theme');}
+    try{localStorage.setItem('ls-theme',t);}catch(e){}
+  }
+  try{var saved=localStorage.getItem('ls-theme'); if(saved){setTheme(saved);}}catch(e){}
+
+  navToggle.addEventListener('click',function(){body.classList.toggle('nav-open');});
+  scrim.addEventListener('click',function(){body.classList.remove('nav-open');});
+  side.addEventListener('click',function(e){if(e.target.closest('a')&&window.innerWidth<=900){body.classList.remove('nav-open');}});
+  themeBtn.addEventListener('click',function(){
+    setTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');
+  });
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  var ticking=false;
+  function update(){
+    ticking=false;
+    var y=window.scrollY, h=document.documentElement.scrollHeight-window.innerHeight;
+    var p=h>0?Math.min(100,Math.max(0,y/h*100)):0;
+    bar.style.width=p+'%'; pct.textContent=Math.round(p)+'%';
+    totop.classList.toggle('show',y>900);
+    var line=y+window.innerHeight*0.3, active=null, activeSec=null;
+    for(var i=0;i<spies.length;i++){
+      var el=spies[i];
+      if(el.getBoundingClientRect().top+window.scrollY<=line){active=el;}
+    }
+    [].slice.call(document.querySelectorAll('.nv-part')).forEach(function(d){d.classList.remove('active');});
+    [].slice.call(document.querySelectorAll('.nv-part ul a')).forEach(function(a){a.classList.remove('active');});
+    if(active){
+      var id=active.id;
+      var partEl=active.classList.contains('part')?active:active.closest('.part');
+      if(partEl&&partLinks[partEl.id]){
+        partLinks[partEl.id].classList.add('active');
+        if(!partEl.classList.contains('part')){partLinks[partEl.id].classList.add('open');}
+        var t=partEl.querySelector('h2').textContent;
+        tbNow.textContent=t;
+      }
+      if(active.classList.contains('sec')&&secLinks[id]){
+        secLinks[id].classList.add('active');
+        var p2=active.closest('.part'); if(p2&&partLinks[p2.id]){partLinks[p2.id].classList.add('open');}
+      }
+    }
+    // open the part whose section is on screen; keep others closed but reachable
+    var cur=document.querySelector('.nv-part.active');
+    [].slice.call(document.querySelectorAll('.nv-part')).forEach(function(d){
+      if(d!==cur){d.classList.remove('open');}
+    });
+    if(cur){cur.classList.add('open');}
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+  window.addEventListener('resize',update);
+  update();
+
+  document.addEventListener('keydown',function(e){
+    if(e.metaKey||e.ctrlKey||e.altKey)return;
+    var tag=(e.target.tagName||'').toLowerCase();
+    if(tag==='input'||tag==='textarea')return;
+    if(e.key==='ArrowRight'||e.key==='j'){var n=document.querySelector('.partnav .next');}
+  });
+})();
+</script>
+</body>
+</html>
